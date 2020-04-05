@@ -14,7 +14,7 @@ Fue propuesto en 2005 por el físico argentino Jorge Hirsch, docente de la Unive
 * Cómo calcularlo con registro imporados
 * Cómo establecer el corte
 * Cómo se incremementa el H
-* Véase en el siguiente ejemplo [[ver imagen]](https://drive.google.com/open?id=18RXNmxK6IlpRCg6nXGzsnipxjvFcS3K3)como se cálcula el índice H. Dos investigadores con las mismas citas pero con diferente H-Index
+* Véase en el siguiente ejemplo [[ver imagen]](https://github.com/torressalinas/torressalinas/blob/master/h%20index.PNG)como se cálcula el índice H. Dos investigadores con las mismas citas pero con diferente H-Index
 
 
 # Cálculo del índice H en diferentes plataformas
