@@ -9,8 +9,8 @@ Fue propuesto en 2005 por el físico argentino Jorge Hirsch, docente de la Unive
 * Autores con muchos trabajos y pocas citas se ver perjudicados
 * Autores con pocos trabajos pero altamente citados se ven perjudicados
 
-# Cálculo manual del Índice 
-* Ejemplo a partir de una spreedsheet
+# Ejemplos de cálculo
+* [Hoja de cálculo con diferentes ejemplos](https://docs.google.com/spreadsheets/d/1K8AebJ0JBpr1cuk2Rgb5SodN-57djF-Cc6xTsjzk6C4/edit#gid=0)
 * Cómo calcularlo con registro imporados
 * Cómo establecer el corte
 * Cómo se incremementa el H
