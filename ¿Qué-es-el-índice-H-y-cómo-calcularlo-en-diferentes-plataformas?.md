@@ -16,6 +16,7 @@ Fue propuesto en 2005 por el físico argentino Jorge Hirsch, docente de la Unive
 * Cómo se incremementa el H
 * [Véase en el siguiente ejemplo](https://github.com/torressalinas/torressalinas/blob/master/h%20index.PNG)como se cálcula el índice H. Dos investigadores con las mismas citas pero con diferente H-Index
 * [Véase en el siguiente ejemplo](https://github.com/torressalinas/torressalinas/blob/master/h%20index%20investigador%20joven.PNG) como un supuesto investigador Posdoc con pocos trabajos nunca podrá un índice H elevado
+* [Véase en el siguiente ejemplo ](https://github.com/torressalinas/torressalinas/blob/master/Indice%20h%20manipulacion.PNG)la facilidad con la que se puede manipular. En este caso con solo tres citas bien dirigidas a la publicación 12 y 13 conseguimos subir dos puntos nuestro índice H hasta 13
 
 # Cálculo del índice H en diferentes plataformas
 Importante cada plataforma nos da un valor diferente
