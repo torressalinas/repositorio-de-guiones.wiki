@@ -1,0 +1,1 @@
+Welcome to the torressalinas wiki! utilizo esta wiki como repositorio de guiones (RG) que empleo como material básico para los cursos y conferencias que voy dando. Los comparto ya que habitualmente además del guión comparto enlaces y otros materiales que podrían ser aprovechados por otros profesores para sus cursos
