@@ -43,3 +43,5 @@ Identificadores relacionados
 * Comunidad del [Coronavirus](https://zenodo.org/communities/covid-19/?page=1&size=20)
 * Comunidad [Proyecto Concha](https://zenodo.org/communities/concha/?page=1&size=20)
 
+# Impartido
+1. 31 de Marzo de 2020 para #yosigopublicando - Universidad de Granada
