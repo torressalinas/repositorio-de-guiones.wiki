@@ -7,7 +7,7 @@ Fue propuesto en 2005 por el físico argentino Jorge Hirsch, docente de la Unive
 * Puede no ser útil para valorar carreras científicas tempranas
 * No es equiparable entre disciplinas
 * Autores con muchos trabajos y pocas citas se ver perjudicados
-* Autores con pocos trabajos también se ve perjudicados
+* Autores con pocos trabajos pero altamente citados se ven perjudicados
 
 # Cálculo manual del Índice 
 * Ejemplo a partir de una spreedsheet
@@ -15,14 +15,15 @@ Fue propuesto en 2005 por el físico argentino Jorge Hirsch, docente de la Unive
 * Cómo establecer el corte
 * Cómo se incremementa el H
 
+
 # Cálculo del índice H en diferentes plataformas
 Importante cada plataforma nos da un valor diferente
 Importante si referenciamos el índice H en nuestro cv hay que indicar con que plataforma lo calculamos y la fecha de cálculo
 Cálculo con Google Scholar
 A través de los perfiles, a través de Publish o Perish
 Con las bases de datos Web of Science y Scopus
-
+![](https://drive.google.com/file/d/18RXNmxK6IlpRCg6nXGzsnipxjvFcS3K3/view?usp=sharing)
 Fuentes de información para comparar nuestro H
-El ranking de investigadores de la UGR 
-El índice h de webcindario
-El ranking de Isidro Aguillo
+* El ranking de investigadores de la UGR 
+* [Índice H de los Mejores investigadores en España](http://indice-h.webcindario.com/)
+* El ranking de Isidro Aguillo
