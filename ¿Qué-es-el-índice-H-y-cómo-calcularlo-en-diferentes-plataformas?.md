@@ -28,7 +28,7 @@
 
 # Cálculo del índice H en diferentes plataformas
 ### El Índice H se ofrece precalculado en las principales bases de datos, pero...
-* Importante cada plataforma nos da un valor diferente debido a la cobertura, por ejemplo Web of Science tiene 12.000 y Scopus 22.000, una mayor cobertura implica indicadores más elevados en todos lo indicadores y por ende en el H. La escala de menor a mayor es: Web of Science, Scopus y Google Scholar (en GS siempre encontraremos más citas y nuestros indicadores serán más)
+* Importante cada plataforma nos da un valor diferente debido a la cobertura, por ejemplo Web of Science tiene 12.000 y Scopus 22.000, una mayor cobertura implica indicadores más elevados en todos lo indicadores y por ende en el H. La escala de menor a mayor es: Web of Science, Scopus y Google Scholar (en GS siempre encontraremos más citas y nuestros indicadores serán más). [Un ejemplo aplicado lo encontramos aquí](https://github.com/torressalinas/repositorio-de-guiones/blob/master/comparaci%C3%B3n%20h.JPG), es el Índice h de investigadores destacados en medicina intensiva (n = 20) en Web of Science, Scopus y Google Scholar(2007-2011) (Cabezas y Delgado, 2013)
 * Asimismo si referenciamos el índice H en nuestro currículum científica hay que indicar siempre con que plataforma, bases de datos o programa lo calculamos y la fecha de cálculo
 ### 
 ### A continuación veamos algunos ejempos de como calcularlo:
