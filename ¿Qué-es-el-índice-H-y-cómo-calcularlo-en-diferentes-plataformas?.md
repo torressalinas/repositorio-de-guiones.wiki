@@ -31,10 +31,9 @@ Cálculo con Google Scholar
 * Con las bases de datos Web of Science y Scopus
 
 # Fuentes de información para comparar nuestro H
-* [Ejemplo de baselines de referencia con los rankings UGR](https://github.com/torressalinas/repositorio-de-guiones/blob/master/Ranking%20UGR%20INFO.pdf)
-* [Rankings de investigadores UGR Investiga según citación](https://github.com/torressalinas/repositorio-de-guiones/blob/master/ranking8ed.2019%20(1).xlsx)
-* [Índice H de los Mejores investigadores en España](http://indice-h.webcindario.com/)
-* [Ranking of researchers in Spain and Spaniards abroad](https://www.webometrics.info/en/GoogleScholar/Spain)
+* [Ejemplo de baselines de referencia con los rankings UGR.](https://github.com/torressalinas/repositorio-de-guiones/blob/master/Ranking%20UGR%20INFO.pdf); * [Rankings de investigadores UGR Investiga según citación.](https://github.com/torressalinas/repositorio-de-guiones/blob/master/ranking8ed.2019%20(1).xlsx). 8ª edición de los Rankings de investigadores UGRinvestiga según citación del Vicerrectorado de Investigación y Transferencia tras la revisión realizada por la comunidad investigadora de la UGR. En esta nueva edición el ranking cuenta con 2373 investigadores y hemos marcado con (*) aquellos perfiles incluye alguna obra incorrectamente asignada y con () aquellos perfiles que incluye un número significativo de obras mal asignadas. fecha actualización: (28/05/2019)
+* [Índice H de los Mejores investigadores en España.](http://indice-h.webcindario.com/)"En esta página pretendemos ofrecer listas de los más importantes investigadores de distintas áreas científicas y provincias españolas atendiendo a su índices h. Nuestra base de datos contiene, en este momento, información sobre 3971 investigadores que trabajan en España, de los cuales 2382 aparecen en los rankings de 178 áreas de investigación"
+* [Ranking of researchers in Spain and Spaniards abroad.](https://www.webometrics.info/en/GoogleScholar/Spain)14th Edition: Ranking of Spanish researchers, researchers working in Spanish Institutions (Spain) and Spaniards working abroad according to their Google Scholar Citations public profiles.This edition data was collected during the second week of February 2020. The list consists of the Top 76 000 profiles ranked first by h-index in decreasing order and then by the total number of citations. In the near future we intend to add rankings by discipline, genre or academic age.
 
 # Bibliografía
 * Bornmann, L., & Hans Dieter, D (2005). Does the h-index for ranking of scientists really work?. Scientometrics, 65(3), 391-392.
