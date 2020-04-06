@@ -25,13 +25,17 @@
 * [Véase en el siguiente ejemplo ](https://github.com/torressalinas/torressalinas/blob/master/Indice%20h%20manipulacion.PNG)la facilidad con la que se puede manipular. En este caso con solo tres citas bien dirigidas a la publicación 12 y 13 conseguimos subir dos puntos nuestro índice H hasta 13
 
 # Cálculo del índice H en diferentes plataformas
-* Importante cada plataforma nos da un valor diferente. Asimismo si referenciamos el índice H en nuestro cv hay que indicar con que plataforma lo calculamos y la fecha de cálculo
-Cálculo con Google Scholar
-* A través de los perfiles, a través de Publish o Perish
-* Con las bases de datos Web of Science y Scopus
+### El Índice H se ofrece precalculado en las principales bases de datos, pero...
+* Importante cada plataforma nos da un valor diferente debido a la cobertura, por ejemplo Web of Science tiene 12.000 y Scopus 22.000, una mayor cobertura implica indicadores más elevados en todos lo indicadores y por ende en el H. La escala de menor a mayor es: Web of Science, Scopus y Google Scholar (en GS siempre encontraremos más citas y nuestros indicadores serán más)
+* Asimismo si referenciamos el índice H en nuestro currículum científica hay que indicar siempre con que plataforma, bases de datos o programa lo calculamos y la fecha de cálculo
+### 
+### A continuación veamos algunos ejempos de como calcularlo:
+* Con Google Scholar: a) [Perfiles de Google Scholar](https://scholar.google.com/citations?user=wQUrJIoAAAAJ&hl=es); b) [Con el software Publish or Perish](https://harzing.com/resources/publish-or-perish)
+* Con las bases de datos: a) [Web of Science](https://www.recursoscientificos.fecyt.es/) y [Publons](https://publons.com/researcher/531390/daniel-torres-salinas/); b) [Scopus](https://www.recursoscientificos.fecyt.es/) y [Scopus id](https://www.scopus.com/authid/detail.uri?authorId=55665562600)
 
 # Fuentes de información para comparar nuestro H
-* [Ejemplo de baselines de referencia con los rankings UGR.](https://github.com/torressalinas/repositorio-de-guiones/blob/master/Ranking%20UGR%20INFO.pdf); * [Rankings de investigadores UGR Investiga según citación.](https://github.com/torressalinas/repositorio-de-guiones/blob/master/ranking8ed.2019%20(1).xlsx). 8ª edición de los Rankings de investigadores UGRinvestiga según citación del Vicerrectorado de Investigación y Transferencia tras la revisión realizada por la comunidad investigadora de la UGR. En esta nueva edición el ranking cuenta con 2373 investigadores y hemos marcado con (*) aquellos perfiles incluye alguna obra incorrectamente asignada y con () aquellos perfiles que incluye un número significativo de obras mal asignadas. fecha actualización: (28/05/2019)
+### Todas las herramientas que referencio a continuación te permitirá conocer el índice H de otros investigadores así como contextualizar y comparar tu índice H
+* [Ejemplo de baselines de referencia con los rankings UGR.](https://github.com/torressalinas/repositorio-de-guiones/blob/master/Ranking%20UGR%20INFO.pdf); * [Rankings de investigadores UGR Investiga según citación.](https://github.com/torressalinas/repositorio-de-guiones/blob/master/ranking8ed.2019%20(1).xlsx). 8ª edición de los Rankings de investigadores UGRinvestiga según citación del Vicerrectorado de Investigación y Transferencia. Esta edición cuenta con 2373 investigadores. fecha actualización: (28/05/2019)
 * [Índice H de los Mejores investigadores en España.](http://indice-h.webcindario.com/)"En esta página pretendemos ofrecer listas de los más importantes investigadores de distintas áreas científicas y provincias españolas atendiendo a su índices h. Nuestra base de datos contiene, en este momento, información sobre 3971 investigadores que trabajan en España, de los cuales 2382 aparecen en los rankings de 178 áreas de investigación"
 * [Ranking of researchers in Spain and Spaniards abroad.](https://www.webometrics.info/en/GoogleScholar/Spain)14th Edition: Ranking of Spanish researchers, researchers working in Spanish Institutions (Spain) and Spaniards working abroad according to their Google Scholar Citations public profiles.This edition data was collected during the second week of February 2020. The list consists of the Top 76 000 profiles ranked first by h-index in decreasing order and then by the total number of citations. In the near future we intend to add rankings by discipline, genre or academic age.
 
