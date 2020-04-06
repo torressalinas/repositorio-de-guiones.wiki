@@ -7,12 +7,17 @@
  en un temprano artículo de 2005
 
 # ¿Qué significa y como se interpreta?
+* Es un indicador que mide dos variables número de citas y número de documentos, por tanto de una manera fácil combina indicadores de producción e impacto
+* Se define como: ".....
+* Se interpreta como 
+* Es altamente dependiente de los documentos: un investigador con 16 documentos nunca podrá tener un índice H superior a 16
 
 # ¿Qué limitaciones tiene?
-* Puede no ser útil para valorar carreras científicas tempranas
-* No es equiparable entre disciplinas
-* Autores con muchos trabajos y pocas citas se ver perjudicados
-* Autores con pocos trabajos pero altamente citados se ven perjudicados
+* Puede no ser útil para valorar carreras científicas tempranas. Esto implica que es buen medidor de carreras dilatadas pero no temprana.
+* No es equiparable entre disciplinas, algo que ocurre con todos los indicadores, Costas y Bordons indican lo siguientes: "Un ejemplo de ello es que los investigadores más relevantes en biología doblan en sus valores de índice h a los de otras áreas como la física, y éstos a su vez se sitúan muy por encima de las matemáticas"
+* Autores con muchos trabajos y pocas citas (cantidad Vs Calidad) se ven perjudicados y presentarán Índices H con valores muy bajos y también ocurre que autores con pocos trabajos pero altamente citados se ven perjudicados. Según Costas "alguien con  20 documentos con 20 citas cada uno tendría un índice h de 20, mientras que otro con 20 artículos de 40 citas cada  uno lo tendría igual, y otro con 10 trabajos y 100 citas cada uno solamente lo tendría de 10"
+* Para una correcta interpretación recomendamos su utilización conjunto con otros indicadores
+
 
 # Ejemplos de cálculo
 * [Hoja de cálculo con diferentes ejemplos](https://docs.google.com/spreadsheets/d/1K8AebJ0JBpr1cuk2Rgb5SodN-57djF-Cc6xTsjzk6C4/edit#gid=0)
@@ -21,7 +26,7 @@
 * [Véase en el siguiente ejemplo ](https://github.com/torressalinas/torressalinas/blob/master/Indice%20h%20manipulacion.PNG)la facilidad con la que se puede manipular. En este caso con solo tres citas bien dirigidas a la publicación 12 y 13 conseguimos subir dos puntos nuestro índice H hasta 13
 
 # Cálculo del índice H en diferentes plataformas
-Importante cada plataforma nos da un valor diferente. Asimismo si referenciamos el índice H en nuestro cv hay que indicar con que plataforma lo calculamos y la fecha de cálculo
+* Importante cada plataforma nos da un valor diferente. Asimismo si referenciamos el índice H en nuestro cv hay que indicar con que plataforma lo calculamos y la fecha de cálculo
 Cálculo con Google Scholar
 * A través de los perfiles, a través de Publish o Perish
 * Con las bases de datos Web of Science y Scopus
@@ -33,3 +38,4 @@ Cálculo con Google Scholar
 
 # Bibliografía
 * Bornmann, L., & Hans Dieter, D (2005). Does the h-index for ranking of scientists really work?. Scientometrics, 65(3), 391-392.
+* Costas Comesaña, R., & Bordons, M. (2007). Una visión crítica del índice h: algunas consideraciones derivadas de su aplicación práctica.
