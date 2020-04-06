@@ -1,11 +1,14 @@
 ![Jorge hirsch ](https://github.com/torressalinas/repositorio-de-guiones/blob/master/jorgehirsch_200x225_jpg_medium_3.jpg)
-# ¿Qué es el índice H?
+# Introducción
 * Fue propuesto en 2005 por el físico argentino Jorge Hirsch, docente de la Universidad de California en San Diego
 * Está orientado a la evaluación de investigadores
+* Muy utilizado en procesos de selección, por ejemplo Bormann [nos ofrece un ejemplo sencillo](https://doc.rero.ch/record/318869/files/11192_2005_Article_281.pdf) e indica lo siguiente: "All in all, the results suggest that the h-index is a promising rough measurement of  the quality of a young scientistís work as it is judged by internationally renowned scientists in the field of biomedical sciences."
+
+ en un temprano artículo de 2005
 
 # ¿Qué significa y como se interpreta?
 
-¿Qué limitaciones tiene?
+# ¿Qué limitaciones tiene?
 * Puede no ser útil para valorar carreras científicas tempranas
 * No es equiparable entre disciplinas
 * Autores con muchos trabajos y pocas citas se ver perjudicados
@@ -27,3 +30,6 @@ Cálculo con Google Scholar
 * El ranking de investigadores de la UGR 
 * [Índice H de los Mejores investigadores en España](http://indice-h.webcindario.com/)
 * El ranking de Isidro Aguillo
+
+# Bibliografía
+* Bornmann, L., & Hans Dieter, D (2005). Does the h-index for ranking of scientists really work?. Scientometrics, 65(3), 391-392.
