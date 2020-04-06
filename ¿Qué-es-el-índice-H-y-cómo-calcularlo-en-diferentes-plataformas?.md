@@ -32,7 +32,7 @@ Cálculo con Google Scholar
 
 # Fuentes de información para comparar nuestro H
 * El ranking de investigadores de la UGR 
-** [Descarga el ranking de la UGR] (
+** [Descarga el ranking de la UGR] (ranking8ed.2019 (1).xlsx)
 * [Índice H de los Mejores investigadores en España](http://indice-h.webcindario.com/)
 * [Ranking of researchers in Spain and Spaniards abroad](https://www.webometrics.info/en/GoogleScholar/Spain)
 
