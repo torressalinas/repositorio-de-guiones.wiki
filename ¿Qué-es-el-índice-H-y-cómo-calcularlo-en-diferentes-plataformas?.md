@@ -12,11 +12,13 @@
 * Se interpreta como 
 * Es altamente dependiente de los documentos: un investigador con 16 documentos nunca podrá tener un índice H superior a 16
 
-# ¿Qué limitaciones tiene?
+# ¿Qué características y limitaciones tiene?
 * Puede no ser útil para valorar carreras científicas tempranas. Esto implica que es buen medidor de carreras dilatadas pero no temprana.
 * No es equiparable entre disciplinas, algo que ocurre con todos los indicadores, Costas y Bordons indican lo siguientes: "Un ejemplo de ello es que los investigadores más relevantes en biología doblan en sus valores de índice h a los de otras áreas como la física, y éstos a su vez se sitúan muy por encima de las matemáticas"
 * Autores con muchos trabajos y pocas citas (cantidad Vs Calidad) se ven perjudicados y presentarán Índices H con valores muy bajos y también ocurre que autores con pocos trabajos pero altamente citados se ven perjudicados. Según Costas "alguien con  20 documentos con 20 citas cada uno tendría un índice h de 20, mientras que otro con 20 artículos de 40 citas cada  uno lo tendría igual, y otro con 10 trabajos y 100 citas cada uno solamente lo tendría de 10"
+* Según Cabezas y Delgado (2013): "Se trata de un indicador progresivo, que solo puede ir en aumento a lo largo de la carrera de un científico, creciendo exponencialmente la dificultad para alcanzar magnitudes más altas cuanto más alto sea el propio valor. Esto le confiere robustez, ya que los índices h de los investigadores crecerán de forma sostenida en el tiempo se mantendrán estables"
 * Para una correcta interpretación recomendamos su utilización conjunto con otros indicadores
+* Para su cálculo las autocitas se consideran 
 
 # Ejemplos aplicaciones del índice H
 * [Hoja de cálculo con diferentes ejemplos](https://docs.google.com/spreadsheets/d/1K8AebJ0JBpr1cuk2Rgb5SodN-57djF-Cc6xTsjzk6C4/edit#gid=0)
@@ -42,4 +44,4 @@
 # Bibliografía
 * Bornmann, L., & Hans Dieter, D (2005). Does the h-index for ranking of scientists really work?. Scientometrics, 65(3), 391-392.
 * Costas Comesaña, R., & Bordons, M. (2007). Una visión crítica del índice h: algunas consideraciones derivadas de su aplicación práctica.
-* Cabezas-Clavijo, A., & Delgado-López-Cózar, E. (2013). Google Scholar e índice h en biomedicina: la popularización de la evaluación bibliométrica. Medicina intensiva, 37(5), 343-354.
+* Cabezas-Clavijo, A., & Delgado-López-Cózar, E. (2013). Google Scholar e índice h en biomedicina: la popularización de la evaluación bibliométrica. Medicina intensiva, 37(5), 343-354. [Enlace](https://reader.elsevier.com/reader/sd/pii/S0210569113000120?token=42D2348ACAB236EE00F1DBA824560A38B33038F4BA475D9D4A67D6066C528D241172282D41781BFAAE318212AA520721)
