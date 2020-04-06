@@ -1,22 +1,17 @@
 ![Jorge hirsch ](https://github.com/torressalinas/repositorio-de-guiones/blob/master/jorgehirsch_200x225_jpg_medium_3.jpg)
 # Introducción
 * Fue propuesto en 2005 por el físico argentino Jorge Hirsch, docente de la Universidad de California en San Diego
-* Está orientado a la evaluación de investigadores
-* Muy utilizado en procesos de selección, por ejemplo Bormann [nos ofrece un ejemplo sencillo](https://doc.rero.ch/record/318869/files/11192_2005_Article_281.pdf) e indica lo siguiente: "All in all, the results suggest that the h-index is a promising rough measurement of  the quality of a young scientistís work as it is judged by internationally renowned scientists in the field of biomedical sciences."
-
- en un temprano artículo de 2005
-
-# ¿Qué significa y como se interpreta?
-* Es un indicador que mide dos variables número de citas y número de documentos, por tanto de una manera fácil combina indicadores de producción e impacto
-* Se define como: ".....
-* Se interpreta como 
-* Es altamente dependiente de los documentos: un investigador con 16 documentos nunca podrá tener un índice H superior a 16
+* Definición: Un investigador tiene un índice h cuando h de sus publicaciones han recibido al menos h citas cada una, y el resto tiene h o menos citas por trabajo (Hirsch, 2005). Traducido al cristiando: Un investigador tiene, por ejemplo, un índice h de 5 cuando al menos 5 de sus publicaciones han recibido cinco citas
+* Está orientado a la evaluación de investigadores. Muy utilizado en procesos de selección, por ejemplo Bormann [nos ofrece un ejemplo sencillo](https://doc.rero.ch/record/318869/files/11192_2005_Article_281.pdf) e indica lo siguiente: "All in all, the results suggest that the h-index is a promising rough measurement of  the quality of a young scientistís work as it is judged by internationally renowned scientists in the field of biomedical sciences."
+* Existe correlación entre el índice y el éxito de un investigador apreciado por sus pares (Hirsch, 2005) y tiene, además, valor predictivo del éxito futuro (Hirsch, 2007)
+* Es por tanto un indicador que mide dos variables número de citas y número de documentos, por tanto de una manera fácil combina indicadores de producción e impacto
 
 # ¿Qué características y limitaciones tiene?
 * Puede no ser útil para valorar carreras científicas tempranas. Esto implica que es buen medidor de carreras dilatadas pero no temprana.
 * No es equiparable entre disciplinas, algo que ocurre con todos los indicadores, Costas y Bordons indican lo siguientes: "Un ejemplo de ello es que los investigadores más relevantes en biología doblan en sus valores de índice h a los de otras áreas como la física, y éstos a su vez se sitúan muy por encima de las matemáticas"
 * Autores con muchos trabajos y pocas citas (cantidad Vs Calidad) se ven perjudicados y presentarán Índices H con valores muy bajos y también ocurre que autores con pocos trabajos pero altamente citados se ven perjudicados. Según Costas "alguien con  20 documentos con 20 citas cada uno tendría un índice h de 20, mientras que otro con 20 artículos de 40 citas cada  uno lo tendría igual, y otro con 10 trabajos y 100 citas cada uno solamente lo tendría de 10"
 * Según Cabezas y Delgado (2013): "Se trata de un indicador progresivo, que solo puede ir en aumento a lo largo de la carrera de un científico, creciendo exponencialmente la dificultad para alcanzar magnitudes más altas cuanto más alto sea el propio valor. Esto le confiere robustez, ya que los índices h de los investigadores crecerán de forma sostenida en el tiempo se mantendrán estables"
+* Es altamente dependiente de los documentos: un investigador con 16 documentos nunca podrá tener un índice H superior a 16
 * Para una correcta interpretación recomendamos su utilización conjunto con otros indicadores
 * Para su cálculo las autocitas se consideran 
 
@@ -43,5 +38,6 @@
 
 # Bibliografía
 * Bornmann, L., & Hans Dieter, D (2005). Does the h-index for ranking of scientists really work?. Scientometrics, 65(3), 391-392.
+* Hirsch, J. E. (2005). An index to quantify an individual's scientific research output. Proceedings of the National academy of Sciences, 102(46), 16569-16572. [Enlace](https://www.pnas.org/content/102/46/16569?cited-by=yes)
 * Costas Comesaña, R., & Bordons, M. (2007). Una visión crítica del índice h: algunas consideraciones derivadas de su aplicación práctica.
 * Cabezas-Clavijo, A., & Delgado-López-Cózar, E. (2013). Google Scholar e índice h en biomedicina: la popularización de la evaluación bibliométrica. Medicina intensiva, 37(5), 343-354. [Enlace](https://reader.elsevier.com/reader/sd/pii/S0210569113000120?token=42D2348ACAB236EE00F1DBA824560A38B33038F4BA475D9D4A67D6066C528D241172282D41781BFAAE318212AA520721)
