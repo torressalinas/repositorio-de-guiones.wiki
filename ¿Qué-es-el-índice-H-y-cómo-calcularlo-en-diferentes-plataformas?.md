@@ -32,8 +32,9 @@ Cálculo con Google Scholar
 
 # Fuentes de información para comparar nuestro H
 * El ranking de investigadores de la UGR 
+** [Descarga el ranking de la UGR] (
 * [Índice H de los Mejores investigadores en España](http://indice-h.webcindario.com/)
-* El ranking de Isidro Aguillo
+* [Ranking of researchers in Spain and Spaniards abroad](https://www.webometrics.info/en/GoogleScholar/Spain)
 
 # Bibliografía
 * Bornmann, L., & Hans Dieter, D (2005). Does the h-index for ranking of scientists really work?. Scientometrics, 65(3), 391-392.
