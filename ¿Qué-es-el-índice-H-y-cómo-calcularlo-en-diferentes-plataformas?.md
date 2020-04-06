@@ -18,8 +18,7 @@
 * Autores con muchos trabajos y pocas citas (cantidad Vs Calidad) se ven perjudicados y presentarán Índices H con valores muy bajos y también ocurre que autores con pocos trabajos pero altamente citados se ven perjudicados. Según Costas "alguien con  20 documentos con 20 citas cada uno tendría un índice h de 20, mientras que otro con 20 artículos de 40 citas cada  uno lo tendría igual, y otro con 10 trabajos y 100 citas cada uno solamente lo tendría de 10"
 * Para una correcta interpretación recomendamos su utilización conjunto con otros indicadores
 
-
-# Ejemplos de cálculo
+# Ejemplos aplicaciones del índice H
 * [Hoja de cálculo con diferentes ejemplos](https://docs.google.com/spreadsheets/d/1K8AebJ0JBpr1cuk2Rgb5SodN-57djF-Cc6xTsjzk6C4/edit#gid=0)
 * [Véase en el siguiente ejemplo](https://github.com/torressalinas/torressalinas/blob/master/h%20index.PNG)como se cálcula el índice H. Dos investigadores con las mismas citas pero con diferente H-Index
 * [Véase en el siguiente ejemplo](https://github.com/torressalinas/torressalinas/blob/master/h%20index%20investigador%20joven.PNG) como un supuesto investigador Posdoc con pocos trabajos nunca podrá un índice H elevado
@@ -39,3 +38,4 @@ Cálculo con Google Scholar
 # Bibliografía
 * Bornmann, L., & Hans Dieter, D (2005). Does the h-index for ranking of scientists really work?. Scientometrics, 65(3), 391-392.
 * Costas Comesaña, R., & Bordons, M. (2007). Una visión crítica del índice h: algunas consideraciones derivadas de su aplicación práctica.
+* Cabezas-Clavijo, A., & Delgado-López-Cózar, E. (2013). Google Scholar e índice h en biomedicina: la popularización de la evaluación bibliométrica. Medicina intensiva, 37(5), 343-354.
