@@ -2,9 +2,10 @@
 # Introducción
 * Fue propuesto en 2005 por el físico argentino Jorge Hirsch, docente de la Universidad de California en San Diego
 * Definición: Un investigador tiene un índice h cuando h de sus publicaciones han recibido al menos h citas cada una, y el resto tiene h o menos citas por trabajo (Hirsch, 2005). Traducido al cristiando: Un investigador tiene, por ejemplo, un índice h de 5 cuando al menos 5 de sus publicaciones han recibido cinco citas
+* Es por tanto un indicador que mide dos variables número de citas y número de documentos, por tanto de una manera fácil combina indicadores de producción (una variable cuantitativa) e impacto (una variable cualitativa)
 * Está orientado a la evaluación de investigadores. Muy utilizado en procesos de selección, por ejemplo Bormann [nos ofrece un ejemplo sencillo](https://doc.rero.ch/record/318869/files/11192_2005_Article_281.pdf) e indica lo siguiente: "All in all, the results suggest that the h-index is a promising rough measurement of  the quality of a young scientistís work as it is judged by internationally renowned scientists in the field of biomedical sciences."
 * Existe correlación entre el índice y el éxito de un investigador apreciado por sus pares (Hirsch, 2005) y tiene, además, valor predictivo del éxito futuro (Hirsch, 2007)
-* Es por tanto un indicador que mide dos variables número de citas y número de documentos, por tanto de una manera fácil combina indicadores de producción e impacto
+
 
 # ¿Qué características y limitaciones tiene?
 * Puede no ser útil para valorar carreras científicas tempranas. Esto implica que es buen medidor de carreras dilatadas pero no temprana.
@@ -37,7 +38,7 @@
 * [Ranking of researchers in Spain and Spaniards abroad.](https://www.webometrics.info/en/GoogleScholar/Spain)14th Edition: Ranking of Spanish researchers, researchers working in Spanish Institutions (Spain) and Spaniards working abroad according to their Google Scholar Citations public profiles.This edition data was collected during the second week of February 2020. The list consists of the Top 76 000 profiles ranked first by h-index in decreasing order and then by the total number of citations. In the near future we intend to add rankings by discipline, genre or academic age.
 
 # Bibliografía
-* Bornmann, L., & Hans Dieter, D (2005). Does the h-index for ranking of scientists really work?. Scientometrics, 65(3), 391-392.
+* Bornmann, L., & Hans Dieter, D (2005). Does the h-index for ranking of scientists really work?. Scientometrics, 65(3), 391-392. [Enlace](https://link.springer.com/article/10.1007/s11192-005-0281-4)
 * Hirsch, J. E. (2005). An index to quantify an individual's scientific research output. Proceedings of the National academy of Sciences, 102(46), 16569-16572. [Enlace](https://www.pnas.org/content/102/46/16569?cited-by=yes)
-* Costas Comesaña, R., & Bordons, M. (2007). Una visión crítica del índice h: algunas consideraciones derivadas de su aplicación práctica.
+* Costas Comesaña, R., & Bordons, M. (2007). Una visión crítica del índice h: algunas consideraciones derivadas de su aplicación práctica. El Profesional de la Información. [Enlace](https://digital.csic.es/bitstream/10261/137822/1/Costas_Bordons_Profesional_2007.pdf)
 * Cabezas-Clavijo, A., & Delgado-López-Cózar, E. (2013). Google Scholar e índice h en biomedicina: la popularización de la evaluación bibliométrica. Medicina intensiva, 37(5), 343-354. [Enlace](https://reader.elsevier.com/reader/sd/pii/S0210569113000120?token=42D2348ACAB236EE00F1DBA824560A38B33038F4BA475D9D4A67D6066C528D241172282D41781BFAAE318212AA520721)
