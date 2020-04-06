@@ -31,8 +31,8 @@ Cálculo con Google Scholar
 * Con las bases de datos Web of Science y Scopus
 
 # Fuentes de información para comparar nuestro H
-* El ranking de investigadores de la UGR 
-** [Descarga el ranking de la UGR] (ranking8ed.2019 (1).xlsx)
+* [Ejemplo de baselines de referencia con los rankings UGR](https://github.com/torressalinas/repositorio-de-guiones/blob/master/Ranking%20UGR%20INFO.pdf)
+* [Rankings de investigadores UGR Investiga según citación](https://github.com/torressalinas/repositorio-de-guiones/blob/master/ranking8ed.2019%20(1).xlsx)
 * [Índice H de los Mejores investigadores en España](http://indice-h.webcindario.com/)
 * [Ranking of researchers in Spain and Spaniards abroad](https://www.webometrics.info/en/GoogleScholar/Spain)
 
