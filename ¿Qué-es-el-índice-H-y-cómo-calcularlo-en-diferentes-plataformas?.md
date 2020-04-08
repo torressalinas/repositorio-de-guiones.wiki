@@ -41,3 +41,6 @@
 * Hirsch, J. E. (2005). An index to quantify an individual's scientific research output. Proceedings of the National academy of Sciences, 102(46), 16569-16572. [Enlace](https://www.pnas.org/content/102/46/16569?cited-by=yes)
 * Costas Comesaña, R., & Bordons, M. (2007). Una visión crítica del índice h: algunas consideraciones derivadas de su aplicación práctica. El Profesional de la Información. [Enlace](https://digital.csic.es/bitstream/10261/137822/1/Costas_Bordons_Profesional_2007.pdf)
 * Cabezas-Clavijo, A., & Delgado-López-Cózar, E. (2013). Google Scholar e índice h en biomedicina: la popularización de la evaluación bibliométrica. Medicina intensiva, 37(5), 343-354. [Enlace](https://reader.elsevier.com/reader/sd/pii/S0210569113000120?token=42D2348ACAB236EE00F1DBA824560A38B33038F4BA475D9D4A67D6066C528D241172282D41781BFAAE318212AA520721)
+
+# Curso impartido en:
+* Universidad de Granada, #yosigopublicando, 07-04-2020, [Enlace a Youtube](https://www.youtube.com/watch?v=Ha0UiMzLWB0&feature=youtu.be]
