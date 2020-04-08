@@ -43,4 +43,4 @@
 * Cabezas-Clavijo, A., & Delgado-López-Cózar, E. (2013). Google Scholar e índice h en biomedicina: la popularización de la evaluación bibliométrica. Medicina intensiva, 37(5), 343-354. [Enlace](https://reader.elsevier.com/reader/sd/pii/S0210569113000120?token=42D2348ACAB236EE00F1DBA824560A38B33038F4BA475D9D4A67D6066C528D241172282D41781BFAAE318212AA520721)
 
 # Curso impartido en:
-* Universidad de Granada, #yosigopublicando, 07-04-2020, [Enlace a Youtube](https://www.youtube.com/watch?v=Ha0UiMzLWB0&feature=youtu.be]
+* Universidad de Granada, #yosigopublicando, 07-04-2020, [Enlace a Youtube](https://www.youtube.com/watch?v=Ha0UiMzLWB0&feature=youtu.be)
