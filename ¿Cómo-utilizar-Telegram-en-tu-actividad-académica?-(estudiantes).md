@@ -1,4 +1,4 @@
-## Telegram es una herramienta que no ha de ser vista como un simple programa de mensajería sino que  os puede ayudar a mejorar la comunicación con vuestros compañeros de trabajo para la realización de trabajos en grupo, para tomar notas durante las clases, para recopilar y almacenar información permitiendo además su organización eficiente. 
+## Telegram es una herramienta que no ha de ser vista como un simple programa de mensajería sino que  os puede ayudar a mejorar la comunicación con vuestros compañeros de trabajo para la realización de trabajos en grupo, para tomar notas durante las clases y para recopilar/almacenar información permitiendo, además, su organización eficiente. 
 
 # Funcionalidades generales
 * Capacidad de almacenamiento ilimitada
