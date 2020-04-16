@@ -20,7 +20,7 @@
 * Configuración del chat
 
 # Telegram - mi libro de notas
-Una de la opciones más interesantes de Telegram es la carpeta de mensajes "saved messages". Gracias a esta carpeta podemos
+* Una de la opciones más interesantes es la carpeta  "saved messages"
 * Tomar notas rápidas
 * Guardar links mientras navego
 * Enviar información del ordenador al móvil y viceversa
@@ -63,3 +63,7 @@ Una de la opciones más interesantes de Telegram es la carpeta de mensajes "save
 * Creación de [microwebs con Telegraph](https://telegra.ph/AT-Telegraph-02-24)
 
 # Tutoriales recomendados
+* [no entra en examen] [Grupo Aprendiendo Telegram del profesor Carlos Castro Castro](https://t.me/aprendiendoTelegram) 
+* [Cómo crear, unirte y buscar grupos y canales de Telegram](https://computerhoy.com/noticias/apps/como-crear-unirte-buscar-grupos-canales-telegram-74381)
+* [Qué son los bots de Telegram y cómo usarlos](https://computerhoy.com/paso-a-paso/apps/que-son-bots-telegram-como-usarlos-43505)
+* [Cómo usar las nuevas carpetas de Telegram para organizar todas tus conversaciones](https://www.genbeta.com/paso-a-paso/como-usar-nuevas-carpetas-telegram-para-organizar-todas-tus-conversaciones)
