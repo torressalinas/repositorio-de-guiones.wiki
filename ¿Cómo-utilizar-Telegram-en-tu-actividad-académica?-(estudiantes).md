@@ -19,13 +19,15 @@ Una de la opciones más interesantes de Telegram es la carpeta de mensajes "save
 # Listas de difusión 
 
 # Los bots 
+* Los bots son micro-aplicaciones que nos permitirán realizar las tareas más insospechadas en Telegram
+* ¿Dónde puede encontrar bot?
+* Ejemplos aplicados a la traducción
+** [@TranslateBot](https://computerhoy.com/paso-a-paso/apps/que-son-bots-telegram-como-usarlos-43505) 
 
 # las carpetas
 * Las carpetas las podemos utilizar para organizar nuestros contactos
 * Las podemos emplear para gestionar flujos de información
 * Gestión de proyectos y académicos (por ejemplo como contenedor de grupos de trabajo)
 * Creación de carpetas desde configuración o desde la barra lateral
-
-
 
 # las encuestas
