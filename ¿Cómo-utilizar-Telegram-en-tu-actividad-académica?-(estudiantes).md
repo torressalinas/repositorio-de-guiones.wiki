@@ -21,8 +21,8 @@ Una de la opciones más interesantes de Telegram es la carpeta de mensajes "save
 # Los bots 
 * Los bots son micro-aplicaciones que nos permitirán realizar las tareas más insospechadas en Telegram
 * ¿Dónde puede encontrar bot?
-* Ejemplo aplicado a traducción: ** [@TranslateBot](https://computerhoy.com/paso-a-paso/apps/que-son-bots-telegram-como-usarlos-43505) 
-* Ejemplo aplicada a la búsqueda de información: [@scihubot](https://www.xatakamovil.com/aplicaciones/scihubbot-un-nuevo-bot-para-telegram-que-se-convierte-en-un-bibliotecario-cientifico]
+* Ejemplo aplicado a traducción:[@TranslateBot](https://computerhoy.com/paso-a-paso/apps/que-son-bots-telegram-como-usarlos-43505)
+* Ejemplo aplicada a la búsqueda de información: [@scihubot](https://www.xatakamovil.com/aplicaciones/scihubbot-un-nuevo-bot-para-telegram-que-se-convierte-en-un-bibliotecario-cientifico)
 
 # las carpetas
 * Las carpetas las podemos utilizar para organizar nuestros contactos
