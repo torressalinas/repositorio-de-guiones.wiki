@@ -1,4 +1,4 @@
-## Telegram es una herramienta que no ha de ser vista como un simple programa de mensajería si no que como estudiantes de grado os puede ayudar a mejorar la comunicación con vuestro compañeros de trabajo para la realización de trabajos en grupos, para tomar notas durante las clases, para recopilar y almacenar información así permite su organización eficiente. Es algunas de sus características más interesantes desde un punto de vista de la gestión documental
+## Telegram es una herramienta que no ha de ser vista como un simple programa de mensajería sino que  os puede ayudar a mejorar la comunicación con vuestros compañeros de trabajo para la realización de trabajos en grupos, para tomar notas durante las clases, para recopilar y almacenar información así permite su organización eficiente. Es algunas de sus características más interesantes desde un punto de vista de la gestión documental
 
 # Funcionalidades generales
 * Capacidad de almacenamiento ilimitada
@@ -16,7 +16,7 @@
 
 # Opciones básicas de configuración
 * Opciones de privacidad
-* Configuración avanzada: almacenamiento
+* Configuración avanzada (por ejemplo: almacenamiento)
 * Configuración del chat
 
 # Telegram - mi libro de notas
@@ -35,10 +35,10 @@ Una de la opciones más interesantes de Telegram es la carpeta de mensajes "save
 * Utiliza @ para mencionar
 
 # Creación de grupos
-* Nos permiten agregar personas
-* pero también mis grupos unipersonales de trabajo (por ejemplo asignaturas)
+* Nos permiten agregar personas, comunicar e interaccionar
+* Pero me interesan los grupos unipersonales de trabajo (por ejemplo asignaturas)
 * Los grupos unipersonales = mi libro de notas
-* ¿Cómo buscar grupos en telegram?
+* Cómo buscar grupos en Telegram [directorio](https://tlgrm.es/channels)
 
 # Listas de difusión 
 * Nos permiten hacer difusión selectiva de la información
