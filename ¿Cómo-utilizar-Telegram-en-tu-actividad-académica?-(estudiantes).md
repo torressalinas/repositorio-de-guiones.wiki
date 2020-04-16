@@ -58,7 +58,8 @@ Una de la opciones más interesantes de Telegram es la carpeta de mensajes "save
 * Gestión de proyectos y académicos (por ejemplo como contenedor de grupos de trabajo)
 * Creación de carpetas desde configuración o desde la barra lateral
 
-# las encuestas
-* Nos permiten recabar opiniones
+# Otras opciones interesantes
+* Encuestas: nos permiten recabar opiniones
+* Creación de [microwebs con Telegraph](https://telegra.ph/AT-Telegraph-02-24)
 
 # Tutoriales recomendados
