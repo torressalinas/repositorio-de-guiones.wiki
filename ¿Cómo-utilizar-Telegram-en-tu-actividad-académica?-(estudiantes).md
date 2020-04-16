@@ -6,18 +6,18 @@
 * Mejores opciones de privacidad 
 * No es necesario número de teléfono
 * Se pueden utilizar dos número de teléfono
-* Chat secretos 
+
+# Funcionalidades específicas
 * Eliminación de mensajes 
 * Edición de mensajes
 * Búsqueda por día 
 * Mensajes de voz, videomensajes
-* Stickers
+* Stickers cachondos
 
 # Opciones básicas de configuración
 * Opciones de privacidad
 * Configuración avanzada: almacenamiento
 * Configuración del chat
-* Utiliza @ para mencionar
 
 # Telegram - mi libro de notas
 Una de la opciones más interesantes de Telegram es la carpeta de mensajes "saved messages". Gracias a esta carpeta podemos
@@ -26,19 +26,19 @@ Una de la opciones más interesantes de Telegram es la carpeta de mensajes "save
 * Enviar información del ordenador al móvil y viceversa
 * Almacenar documentos
 * Búsqueda de archivos con el panel
+* Reenviarte mensajes que quieras conservar
 
 # Etiquetas y menciones
 * Folksonomía para clasificar mensajes
 * Herramienta de recuperación de información
 * Elaboración de microtesauros personales
+* Utiliza @ para mencionar
 
 # Creación de grupos
 * Nos permiten agregar personas
 * pero también mis grupos unipersonales de trabajo (por ejemplo asignaturas)
 * Los grupos unipersonales = mi libro de notas
 * ¿Cómo buscar grupos en telegram?
-
-
 
 # Listas de difusión 
 * Nos permiten hacer difusión selectiva de la información
