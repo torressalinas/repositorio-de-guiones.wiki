@@ -1,4 +1,4 @@
-## Telegram es una herramienta que no ha de ser vista como un simple programa de mensajería sino que  os puede ayudar a mejorar la comunicación con vuestros compañeros de trabajo para la realización de trabajos en grupos, para tomar notas durante las clases, para recopilar y almacenar información así permite su organización eficiente. Es algunas de sus características más interesantes desde un punto de vista de la gestión documental
+## Telegram es una herramienta que no ha de ser vista como un simple programa de mensajería sino que  os puede ayudar a mejorar la comunicación con vuestros compañeros de trabajo para la realización de trabajos en grupo, para tomar notas durante las clases, para recopilar y almacenar información así permite su organización eficiente. Es algunas de sus características más interesantes desde un punto de vista de la gestión documental
 
 # Funcionalidades generales
 * Capacidad de almacenamiento ilimitada
