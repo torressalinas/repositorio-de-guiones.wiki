@@ -31,6 +31,8 @@ Una de la opciones más interesantes de Telegram es la carpeta de mensajes "save
 # Listas de difusión 
 * Nos permiten hacer difusión selectiva de la información
 * Mantenernos informados de temas de interés
+* Listas de difusión privadas vs públicas
+* También se pueden emplear como los grupos unipersonales
 
 # Los bots 
 * Los bots son micro-aplicaciones que nos permitirán realizar las tareas más insospechadas
