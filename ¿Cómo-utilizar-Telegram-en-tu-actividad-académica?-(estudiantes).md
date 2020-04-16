@@ -3,6 +3,9 @@
 # ¿Por qué utilizar Telegram
 Capacidad de almacenamiento ilimitada
 [Versión de Escritorio](https://desktop.telegram.org/) con gran potencia
+Mejores opciones de privacidad
+
+# Opciones básicas de configuración
 
 # Telegram - mi libro de notas
 Una de la opciones más interesantes de Telegram es la carpeta de mensajes "saved messages". Gracias a esta c
