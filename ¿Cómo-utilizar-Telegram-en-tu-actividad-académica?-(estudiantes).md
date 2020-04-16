@@ -67,4 +67,6 @@
 * [no entra en examen] [Grupo Aprendiendo Telegram del profesor Carlos Castro Castro](https://t.me/aprendiendoTelegram) 
 * [Cómo crear, unirte y buscar grupos y canales de Telegram](https://computerhoy.com/noticias/apps/como-crear-unirte-buscar-grupos-canales-telegram-74381)
 * [Qué son los bots de Telegram y cómo usarlos](https://computerhoy.com/paso-a-paso/apps/que-son-bots-telegram-como-usarlos-43505)
-* [Cómo usar las nuevas carpetas de Telegram para organizar todas tus conversaciones](https://www.genbeta.com/paso-a-paso/como-usar-nuevas-carpetas-telegram-para-organizar-todas-tus-conversaciones)
+
+# Agradecimientos
+* A mi compañero de despacho Carlos Castro Castro que me descubrió Telegram como herramienta docente y académica
