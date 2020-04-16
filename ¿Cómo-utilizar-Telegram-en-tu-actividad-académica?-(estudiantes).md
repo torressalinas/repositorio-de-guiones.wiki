@@ -11,12 +11,26 @@ Opciones de privacidad
 
 
 # Telegram - mi libro de notas
-Una de la opciones más interesantes de Telegram es la carpeta de mensajes "saved messages". Gracias a esta c
+Una de la opciones más interesantes de Telegram es la carpeta de mensajes "saved messages". Gracias a esta carpeta podemos
+* Tomar notas rápidas
+* Guardar links mientras navego
+* Enviar información del ordenador al móvil y viceversa
+* Almacenar documentos
 
 # Creación de grupos
+* Nos permiten agregar personas
+* pero también mis grupos unipersonales de trabajo (por ejemplo asignaturas)
+* Los grupos unipersonales = mi libro de notas
+* ¿Cómo buscar grupos en telegram?
 
+# Etiquetas
+* Folksonomía para clasificar mensajes
+* Herramienta de recuperación de información
+* Elaboración de microtesauros personales
 
 # Listas de difusión 
+* Nos permiten hacer difusión selectiva de la información
+* Mantenernos informados de temas de interés
 
 # Los bots 
 * Los bots son micro-aplicaciones que nos permitirán realizar las tareas más insospechadas en Telegram
@@ -31,3 +45,6 @@ Una de la opciones más interesantes de Telegram es la carpeta de mensajes "save
 * Creación de carpetas desde configuración o desde la barra lateral
 
 # las encuestas
+* Nos permiten recabar opiniones
+
+# Tutoriales recomendados
