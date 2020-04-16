@@ -4,18 +4,28 @@
 Capacidad de almacenamiento ilimitada
 [Versión de Escritorio](https://desktop.telegram.org/) con gran potencia
 Mejores opciones de privacidad
+No es necesario número de teléfono
 
 # Opciones básicas de configuración
+Opciones de privacidad
+
 
 # Telegram - mi libro de notas
 Una de la opciones más interesantes de Telegram es la carpeta de mensajes "saved messages". Gracias a esta c
 
 # Creación de grupos
 
+
 # Listas de difusión 
 
 # Los bots 
 
 # las carpetas
+* Las carpetas las podemos utilizar para organizar nuestros contactos
+* Las podemos emplear para gestionar flujos de información
+* Gestión de proyectos y académicos (por ejemplo como contenedor de grupos de trabajo)
+* Creación de carpetas desde configuración o desde la barra lateral
+
+
 
 # las encuestas
