@@ -51,6 +51,7 @@
 * ¿Dónde puede encontrar bot?
 * Ejemplo aplicado a traducción:[@TranslateBot](https://computerhoy.com/paso-a-paso/apps/que-son-bots-telegram-como-usarlos-43505)
 * Ejemplo aplicada a la búsqueda de información: [@scihubot](https://www.xatakamovil.com/aplicaciones/scihubbot-un-nuevo-bot-para-telegram-que-se-convierte-en-un-bibliotecario-cientifico)
+* Ejemplo de robot para aprender inglés: @andyrobot
 
 # las carpetas
 * Las carpetas las podemos utilizar para organizar nuestros contactos
