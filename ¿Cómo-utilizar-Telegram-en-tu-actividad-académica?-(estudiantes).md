@@ -1,14 +1,23 @@
 ## Telegram es una herramienta que no ha de ser vista como un simple programa de mensajería si no que como estudiantes de grado os puede ayudar a mejorar la comunicación con vuestro compañeros de trabajo para la realización de trabajos en grupos, para tomar notas durante las clases, para recopilar y almacenar información así permite su organización eficiente. Es algunas de sus características más interesantes desde un punto de vista de la gestión documental
 
-# ¿Por qué utilizar Telegram
-Capacidad de almacenamiento ilimitada
-[Versión de Escritorio](https://desktop.telegram.org/) con gran potencia
-Mejores opciones de privacidad
-No es necesario número de teléfono
+# Funcionalidades generales
+* Capacidad de almacenamiento ilimitada
+* [Versión de Escritorio](https://desktop.telegram.org/) con gran potencia
+* Mejores opciones de privacidad 
+* No es necesario número de teléfono
+* Se pueden utilizar dos número de teléfono
+* Chat secretos 
+* Eliminación de mensajes 
+* Edición de mensajes
+* Búsqueda por día 
+* Mensajes de voz, videomensajes
+* Stickers
 
 # Opciones básicas de configuración
-Opciones de privacidad
-
+* Opciones de privacidad
+* Configuración avanzada: almacenamiento
+* Configuración del chat
+* Utiliza @ para mencionar
 
 # Telegram - mi libro de notas
 Una de la opciones más interesantes de Telegram es la carpeta de mensajes "saved messages". Gracias a esta carpeta podemos
@@ -16,6 +25,12 @@ Una de la opciones más interesantes de Telegram es la carpeta de mensajes "save
 * Guardar links mientras navego
 * Enviar información del ordenador al móvil y viceversa
 * Almacenar documentos
+* Búsqueda de archivos con el panel
+
+# Etiquetas y menciones
+* Folksonomía para clasificar mensajes
+* Herramienta de recuperación de información
+* Elaboración de microtesauros personales
 
 # Creación de grupos
 * Nos permiten agregar personas
@@ -23,10 +38,7 @@ Una de la opciones más interesantes de Telegram es la carpeta de mensajes "save
 * Los grupos unipersonales = mi libro de notas
 * ¿Cómo buscar grupos en telegram?
 
-# Etiquetas
-* Folksonomía para clasificar mensajes
-* Herramienta de recuperación de información
-* Elaboración de microtesauros personales
+
 
 # Listas de difusión 
 * Nos permiten hacer difusión selectiva de la información
