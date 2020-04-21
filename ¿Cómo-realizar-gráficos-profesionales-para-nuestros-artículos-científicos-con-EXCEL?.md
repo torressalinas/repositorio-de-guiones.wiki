@@ -3,9 +3,12 @@
 * Activación del complemento de análisis 
 * Importación de datos desde diferentes fuentes
 * Importación de datos desde internet
-* Tablas y gráficos dinámicos
 
-# Gráficos de Excel
+# Conociendo los datos
+* Tablas dinámicas
+* Gráficos dinámicas
+
+# Ejemplos prácticos
 
 # Edición de gráfico
 
