@@ -12,6 +12,10 @@
 [Guía de ayuda de la ANECA](http://www.aneca.es/content/download/14437/178332/file/pep_guiadeayuda_200407.pdf)
 * Ver justificación de los méritos
 
+Indicios de calidad como redactarlos
+
+Cómo organizar la documentación
+
 
 
 
