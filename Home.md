@@ -1,1 +1,4 @@
 Welcome to the torressalinas wiki! utilizo esta wiki como **repositorio de guiones que empleo como material básico para los cursos y conferencias que voy dando**. Los comparto ya que habitualmente además del guión que me sirve para no divagar demasiado incluyo enlaces, materiales y recursos que podrían ser aprovechados por otros profesores para sus cursos, además me da mucha pereza a mi edad estar todo el día preparando power points. Por tanto encontrarás guiones de los distintos temas de mis cursos, asignaturas, etc... desde la publicación a la evaluación pasando por la comunicación. Esta wiki es personal y tiene un carácter informal y de apoyo así que tampoco esperes gran cosa.
+
+[¿Cómo difundir mis publicaciones en acceso abierto con Zenodo?](https://github.com/torressalinas/repositorio-de-guiones/wiki/%C2%BFC%C3%B3mo-difundir-mis-publicaciones-en-acceso-abierto-con-Zenodo%3F)
+
