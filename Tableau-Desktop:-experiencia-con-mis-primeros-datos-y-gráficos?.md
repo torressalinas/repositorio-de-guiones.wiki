@@ -1,3 +1,5 @@
+## El otro comencé a utilizar Tableau para hacer un par de gráficos en diferentes artículos. Te cuento mi experiencia de novato y mis primeros pasos con este software de visualización de datos
+
 # ¿Qué elegir para mis datos?
 * Excel, R, Python, Tableau, SPSS. Algunas claves para decidirte
 * Factor TIPP ¿tengo conocimientos de programación? (TIPP=torpeza innata para programar)
@@ -15,3 +17,5 @@
 * Prueba de 14 días gratuita
 * [Obtener Tableau para investigadores / profesores](https://www.tableau.com/academic/teaching?_ga=2.204759826.320778376.1589295065-1294310745.1589295065)
 * [Obtener Tableau para estudiantes](https://www.tableau.com/es-es/academic/students)
+
+# ¿Qué pienso de Tableau tras la primera prueba?
