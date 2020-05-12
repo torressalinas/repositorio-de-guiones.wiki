@@ -1,10 +1,9 @@
 # ¿Qué elegir para mis datos?
-* Excel, R, Python, Tableau, SPSS
-* Factor deadline ¿Cuánto tiempo dispongo?
-* Factor complejidad del análisis ¿
-* Factor programación ¿tengo conocimientos de programación?
-* Factor visualización ¿sé de ciencia de datos?
-* Factor bicicleta ¿A dónde quiero llegar?
+* Excel, R, Python, Tableau, SPSS. Algunas claves para decidirte
+* Factor TIPP ¿tengo conocimientos de programación? (TIPP=torpeza innata para programar)
+* Factor visualización ¿sé de ciencia de datos para explotar al máximo R y Phyton?
+* Factor bicicleta ¿a dónde quiero llegar? ¿Qué complejidad tiene mi análisis? ¿Cuánto tiempo dispongo?
+* Factor olvido ¿se te olvida lo que aprendiste de R y cada nuevo paper tienes que empezar desde el principio?
 
 # Los productos de Tableau
 * [Tableau Prep](https://www.tableau.com/es-es/products/prep)
