@@ -19,15 +19,23 @@
 * [Obtener Tableau para estudiantes](https://www.tableau.com/es-es/academic/students)
 
 
-# Ejemplo 1: Boxplot y burbujas
+# Introduccion muuy básisca
 ### Primeros pasos con Tableau Desktop
 * Formatos de trabajos
-* Hojas de datos 
-* Hojas de gráficos
+* Hojas de trabajos (ejemplo tablas mundiales) - Datos y Análisis - Columnas y Filas - Dimensiones / Medidas
+* Dashboard (E1)
+### Ejemplo 1: boxplot y burbujas
 * [Artículo con los gráficos de ejemplo](https://www.biorxiv.org/content/10.1101/2020.04.23.057307v1)
-* 
-
-# Ejemplo 2: Gráficos bivariantes
+* Ver fichero excel, hacer preanálisis
+* Importar, información del importador
+* Elaboración de gráficos
+* Elaboración de Boxplot
+* Inclusión de análisis (pestaña)
+* Ediciones de EJE - transformar a logaritmo
+* Formatear Cajas
+* Gráfico de burbujas
+* Editor de marcas (tamaño, color, etc...)
+### Ejemplo 2: Gráficos bivariantes
 
 
 # ¿Qué pienso de Tableau tras la primera prueba?
