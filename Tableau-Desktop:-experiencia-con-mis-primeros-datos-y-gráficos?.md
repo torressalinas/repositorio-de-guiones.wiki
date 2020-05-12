@@ -18,4 +18,18 @@
 * [Obtener Tableau para investigadores / profesores](https://www.tableau.com/academic/teaching?_ga=2.204759826.320778376.1589295065-1294310745.1589295065)
 * [Obtener Tableau para estudiantes](https://www.tableau.com/es-es/academic/students)
 
+# Primeros pasos con Tableau Desktop
+* 
+* 
+
+# Ejemplo 1: Boxplot y burbujas
+* 
+* 
+
+# Ejemplo 2: Gráficos bivariantes
+
+
 # ¿Qué pienso de Tableau tras la primera prueba?
+* Atención y servicio 100% happy
+* Curva de aprendizaje se supera rápidamente
+* Frente a otros productos: modelación y experimentación
