@@ -18,11 +18,12 @@
 * [Obtener Tableau para investigadores / profesores](https://www.tableau.com/academic/teaching?_ga=2.204759826.320778376.1589295065-1294310745.1589295065)
 * [Obtener Tableau para estudiantes](https://www.tableau.com/es-es/academic/students)
 
-# Primeros pasos con Tableau Desktop
-* 
-* 
 
 # Ejemplo 1: Boxplot y burbujas
+### Primeros pasos con Tableau Desktop
+* Formatos de trabajos
+* Hojas de datos 
+* Hojas de gráficos
 * [Artículo con los gráficos de ejemplo](https://www.biorxiv.org/content/10.1101/2020.04.23.057307v1)
 * 
 
