@@ -23,7 +23,7 @@
 * 
 
 # Ejemplo 1: Boxplot y burbujas
-* 
+* [Artículo con los gráficos de ejemplo](https://www.biorxiv.org/content/10.1101/2020.04.23.057307v1)
 * 
 
 # Ejemplo 2: Gráficos bivariantes
