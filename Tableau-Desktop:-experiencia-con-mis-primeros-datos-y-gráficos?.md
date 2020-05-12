@@ -36,7 +36,11 @@
 * Gráfico de burbujas
 * Editor de marcas (tamaño, color, etc...)
 ### Ejemplo 2: Gráficos bivariantes
-
+* [Artículo con el gráfico de ejemplo](https://docs.google.com/document/d/1LZrzknuk4pesGj4jB5x3CCDb-Ja5wbPtzkzJQsOlCkM/edit#heading=h.v6h1n79d2604)
+* [[Mostrar mis penosos resultados en R]](C:\Users\34657\Desktop\Trabajo Yoga\1. Investigación\4-BK Holdings analysis)
+* Elaboración de bivariante
+* Edición del bivariante
+* Edición con líneas de tendencia y análisis (contexto de los datos)
 
 # ¿Qué pienso de Tableau tras la primera prueba?
 * Atención y servicio 100% happy
