@@ -5,8 +5,11 @@
 * Factor bicicleta ¿a dónde quiero llegar? ¿Qué complejidad tiene mi análisis? ¿Cuánto tiempo dispongo?
 * Factor olvido ¿se te olvida lo que aprendiste de R y cada nuevo paper tienes que empezar desde el principio?
 
-# Los productos de Tableau
-* [Tableau Prep](https://www.tableau.com/es-es/products/prep)
+# Los productos más populares de Tableau
+* Ojo Tableau > orientado 100% a dataviz, nada de análisis estadísticos avanzados
+* [Tableau Prep](https://www.tableau.com/es-es/products/prep) Tablas condicionales
+* [Tableau Online](https://www.tableau.com/es-es/products/cloud-bi). Periodismo de datos, Portales 
+* [Tableau Deskstop](https://www.tableau.com/es-es/products/desktop)
 
 # Obtención de Tableau Desktop
 * Prueba de 14 días gratuita
