@@ -46,3 +46,6 @@
 * Atención y servicio 100% happy
 * Curva de aprendizaje se supera rápidamente
 * Frente a otros productos: modelación y experimentación
+
+# Materiales 
+* [ (link)](https://github.com/torressalinas/repositorio-de-guiones/blob/master/Curso%20Tableau%20Materiales.rar)
