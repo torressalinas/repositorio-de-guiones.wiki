@@ -4,6 +4,13 @@
 * Si tiene Chrome instala [Zotero Connector for Chrome](https://chrome.google.com/webstore/detail/zotero-connector/ekhagklcjbdpajgpjgmbionohlpdbjgc)
 
 # Ingresando nuevos elementos
+* Añadiendo nuevos elementos - Tipos documentales
+* Añadir manualmente: [Añade enciclopedia](https://es.wikipedia.org/wiki/James_Joyce), [Añade Libro](https://www.worldcat.org/title/james-joyce-la-vita-le-lettere/oclc/799999116&referer=brief_results) y [añade artículo](https://muse.jhu.edu/article/736677/pdf)
+
+# Organizando mis publicaciones
+* Las etiquetas
+* Contenidos relacionados
+* Carpetas / Colecciones
 
 Zotero en Google Drive
 
