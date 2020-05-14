@@ -7,6 +7,8 @@
 * Añadiendo nuevos elementos - Tipos documentales
 * Añadir manualmente: [Añade enciclopedia](https://es.wikipedia.org/wiki/James_Joyce), [Añade Libro](https://www.worldcat.org/title/james-joyce-la-vita-le-lettere/oclc/799999116&referer=brief_results) y [añade artículo](https://muse.jhu.edu/article/736677/pdf)
 * Añadir elementos por identificador (botón varita): [Añadir por ISBN](https://tinyurl.com/y7q7uac4), [Añadir por DOI](https://tinyurl.com/y7z39kfo)
+* Añadir elementos locales - arrastrando
+* Almacenamiento local
 
 # Organizando mis publicaciones
 * El botón derecho sobre la publicación
@@ -28,5 +30,5 @@
 # Extensiones y plugins
 * Registrarse en Zotero - [Register](https://www.zotero.org/user/register/)
 * Activación de la sincronización: Ir a preferencias de Zotero/sincronizar
-
+* Añadir elementos con connector
 * [Otros Plugings para zotero](https://www.zotero.org/support/plugins)
