@@ -16,10 +16,13 @@
 
 # Generar bibliografías
 * Generar referencias bibliográficas a partir de colección
-* * Opciones del menú emergente 
+* Opciones del menú emergente crear cita/bibliografía - generar varios tipos
 * Generar referencias a partir de un item concreto (bd)
 
-Zotero en Google Drive
+# Trabajando desde el editor de textos
+* El add-on o complemento de word ¿cómo instalarlo?
+* Citando mientras escribo y generando mi bibliografía cuando termino (word)
+
 
 # Extensiones y plugins
 * Registrarse en Zotero - [Register](https://www.zotero.org/user/register/)
