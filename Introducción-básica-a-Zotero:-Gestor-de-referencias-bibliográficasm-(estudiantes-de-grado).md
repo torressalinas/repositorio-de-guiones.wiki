@@ -22,10 +22,11 @@
 # Trabajando desde el editor de textos
 * El add-on o complemento de word ¿cómo instalarlo?
 * Citando mientras escribo y generando mi bibliografía cuando termino (word)
-
+* El add-on o complemento de Google Docs ¿cómo instalarlo? Connector for Chrome 
+* Citando mientras escribo y generando mi bibliografía cuando termino (google docs)
 
 # Extensiones y plugins
 * Registrarse en Zotero - [Register](https://www.zotero.org/user/register/)
 * Activación de la sincronización: Ir a preferencias de Zotero/sincronizar
-* Zotero Connector for Chrome - Ctrl + Mayus + 
+
 * [Otros Plugings para zotero](https://www.zotero.org/support/plugins)
