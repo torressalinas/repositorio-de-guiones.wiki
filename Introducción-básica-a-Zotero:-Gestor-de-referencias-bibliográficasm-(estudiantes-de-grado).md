@@ -8,12 +8,16 @@
 * Añadir manualmente: [Añade enciclopedia](https://es.wikipedia.org/wiki/James_Joyce), [Añade Libro](https://www.worldcat.org/title/james-joyce-la-vita-le-lettere/oclc/799999116&referer=brief_results) y [añade artículo](https://muse.jhu.edu/article/736677/pdf)
 * Añadir elementos por identificador (botón varita): [Añadir por ISBN](https://tinyurl.com/y7q7uac4), [Añadir por DOI](https://tinyurl.com/y7z39kfo)
 
-
 # Organizando mis publicaciones
 * El botón derecho sobre la publicación
 * Las etiquetas
 * Contenidos relacionados
 * Carpetas / Colecciones
+
+# Generar bibliografías
+* Generar referencias bibliográficas a partir de colección
+* * Opciones del menú emergente 
+* Generar referencias a partir de un item concreto (bd)
 
 Zotero en Google Drive
 
