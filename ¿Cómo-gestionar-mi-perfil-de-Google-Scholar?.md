@@ -3,7 +3,7 @@
 * Los artículos bajo dominio institucional (por ejemplo mi web bajo dominio UGR)
 * Los artículos en un repositorio: digibug, (**ojo no zenodo no lo indexa**)
 * Los artículos que subamos debe tener estructura de artículo
-* Las diferentes versiones del artículo [Ejemplo de trabajo con cinco versiones](https://scholar.google.es/scholar?hl=es&as_sdt=0%2C5&q=Open+Access+and+Altmetrics+in+the+pandemic+age%3A+Forescast+analysis+on+COVID-19+related+literature&btnG=)
+* Las diferentes versiones del artículo. [(ejemplo 5 versiones=](https://scholar.google.es/scholar?hl=es&as_sdt=0%2C5&q=Open+Access+and+Altmetrics+in+the+pandemic+age%3A+Forescast+analysis+on+COVID-19+related+literature&btnG=)
 * Incluir descripciones los más exactas posibles en los repositorios
 
 # Datos de configuración y afiliación 
