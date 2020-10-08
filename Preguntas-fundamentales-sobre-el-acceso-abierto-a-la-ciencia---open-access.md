@@ -1,13 +1,16 @@
-¿Cuál es el origen del movimiento Open Access?
+## ¿Cuál es el origen del movimiento Open Access?
 
 
 ¿Cuáles son sus principales logros y manifiestos?
 
 ¿Cuáles son los diferentes tipos de acceso abierto?
 
-¿Nos obliga la ley a depositar nuestros trabajos en acceso abierto?
+## ¿Nos obliga la ley a depositar nuestros trabajos en acceso abierto?
+* [Ley de la Ciencia, la Tecnología y la Innovación de 2011](https://www.boe.es/boe/dias/2011/06/02/pdfs/BOE-A-2011-9617.pdf) . Difusión en acceso abierto (Artículo 37): obligación de hacer públicos en repositorios los resultados de la investigación financiada con fondos públicos, estableciendo para ello un plazo de 12 meses.
+* [Plan Estatal de Política Científica  y Técnica y de Innovación 2017-2020](http://www.ciencia.gob.es/stfls/MICINN/Prensa/FICHEROS/2018/PlanEstatalIDI.pdf). Los trabajos publicados en revistas científicas financiados a través del Plan Estatal se depositarán en repositorios, institucionales y/o internacionales, en abierto, en cumplimiento de lo establecido en el Artículo 37 de la Ley 14/2011 y las recomendaciones vinculadas a la agenda europea en materia de acceso abierto y ciencia abierta.
 
-¿Podemos depositar la tesis en acceso abierto?
+## ¿Podemos depositar la tesis en acceso abierto?
+* Este aspecto está totalmente regulado en al [Real Decreto 99/2011, de 28 de enero, por el que se regulan las enseñanzas oficiales de doctorado](https://www.boe.es/boe/dias/2011/02/10/pdfs/BOE-A-2011-2541.pdf). Una vez aprobada la tesis doctoral, la universidad se ocupará de su archivo en formato electrónico abierto en un repositorio institucional y remitirá, en formato electrónico, un ejemplar de la misma así como toda la información complementaria que fuera necesaria al Ministerio de Educación a los efectos oportunos.
 
 ¿Cómo puedo depositar mi trabajo en acceso abierto?
 
@@ -16,3 +19,7 @@
 ¿Qué ocurre con el acceso y los libros?
 
 ¿Qué iniciativas se están llevando a cabo a nivel europeo?
+
+
+Versión 1. 08/10/20202
+Impartido en #yosigopublicando
