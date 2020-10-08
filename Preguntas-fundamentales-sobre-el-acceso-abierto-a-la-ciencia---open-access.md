@@ -38,18 +38,8 @@
 * Todos hemos recibido alguna vez un correo de este - [Ejemplo](https://bokhove.net/2015/08/28/mailpredatory/)
 * El sr Bealls y su listado de revistas: [Beall's List](https://beallslist.net/)
 ### Otras formas de engarñarnos
-* Los Hijacked Journals [Paper con ejemplos](https://link.springer.com/article/10.1007/s12024-016-9785-x/) - ver Tabla 2
+* Los Hijacked Journals / websites [Paper con ejemplos](https://link.springer.com/article/10.1007/s12024-016-9785-x/) - ver Tabla 2
 * Las Misleading metrics: [SJIFactor Project](http://sjifactor.com/) o [Global Impact Factor](http://globalimpactfactor.com/)
-
-
-
-***
-
-
-
- megajournals
-
-
 
 ***
 
@@ -68,9 +58,11 @@
 
 ¿Cómo puedo depositar mi trabajo en acceso abierto?
 
+
 ***
 
 ¿Cuál es la diferencia entre un pre-print y un postprint?
+
 
 ***
 
@@ -82,7 +74,7 @@
 ¿Qué iniciativas se están llevando a cabo a nivel europeo?
 
  «Hay que dejar de esconder la ciencia en revistas caras y compartirla con todo el mundo - Robert-Jan Smits»
-
+***
 ¿Cómo puedo conseguir y consultar en acceso abierto?
 * La vía Web of Science & Scopus (mediante filtrado)
 * La vía Google Scholar
