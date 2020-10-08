@@ -1,5 +1,6 @@
 ## ¿Cuál es el origen del movimiento Open Access?
 
+> «Hay que dejar de esconder la ciencia en revistas caras y compartirla con todo el mundo»
 
 ¿Cuáles son sus principales logros y manifiestos?
 
