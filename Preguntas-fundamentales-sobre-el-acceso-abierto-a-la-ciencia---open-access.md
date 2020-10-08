@@ -1,10 +1,17 @@
 ## ¿Cuál es el origen del movimiento Open Access?
+* Concetranción editorial
 
-> «Hay que dejar de esconder la ciencia en revistas caras y compartirla con todo el mundo»
 
 ¿Cuáles son sus principales logros y manifiestos?
 
 ¿Cuáles son los diferentes tipos de acceso abierto?
+
+¿Qué pasan con los megajournale?
+
+
+¿Debo fiarme de todas las revistas, los predatory journals?
+
+
 
 ## ¿Nos obliga la ley a depositar nuestros trabajos en acceso abierto?
 * [Ley de la Ciencia, la Tecnología y la Innovación de 2011](https://www.boe.es/boe/dias/2011/06/02/pdfs/BOE-A-2011-9617.pdf) . Difusión en acceso abierto (Artículo 37): obligación de hacer públicos en repositorios los resultados de la investigación financiada con fondos públicos, estableciendo para ello un plazo de 12 meses.
@@ -12,6 +19,8 @@
 
 ## ¿Podemos depositar la tesis en acceso abierto?
 * Este aspecto está totalmente regulado en al [Real Decreto 99/2011, de 28 de enero, por el que se regulan las enseñanzas oficiales de doctorado](https://www.boe.es/boe/dias/2011/02/10/pdfs/BOE-A-2011-2541.pdf). Una vez aprobada la tesis doctoral, la universidad se ocupará de su archivo en formato electrónico abierto en un repositorio institucional y remitirá, en formato electrónico, un ejemplar de la misma así como toda la información complementaria que fuera necesaria al Ministerio de Educación a los efectos oportunos.
+* [Tesis doctorales en la Universidad de Granada](https://biblioteca.ugr.es/pages/investigacion/tesis-doctorales). [Procedimientos para la publicación de tesis leídas y procedimiento de consulta](https://biblioteca.ugr.es/pages/investigacion/tesis-doctorales). 
+
 
 ¿Cómo puedo depositar mi trabajo en acceso abierto?
 
@@ -20,6 +29,8 @@
 ¿Qué ocurre con el acceso y los libros?
 
 ¿Qué iniciativas se están llevando a cabo a nivel europeo?
+
+> «Hay que dejar de esconder la ciencia en revistas caras y compartirla con todo el mundo - Robert-Jan Smits»
 
 
 Versión 1. 08/10/20202
