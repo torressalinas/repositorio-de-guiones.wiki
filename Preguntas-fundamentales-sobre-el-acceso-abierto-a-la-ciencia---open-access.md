@@ -15,10 +15,16 @@
 * Diamante = modelo de gestión editorial a cargo voluntarios
 ### Otras tipologías interesantes
 * Bronce = Artículos de libre lectura en páginas de editores, sin licencia explicita
-* Ruta Híbrida = El autor paga por liberar artículos individuales **(ejemplo aquí)** - El concepto de APCs
+* Ruta Híbrida = El autor paga por liberar artículos individuales **(ejemplo aquí)**
+
+## ¿Qué es eso de las **Article Processing Charges (APCs)**?
+
+## ¿Debo fiarme de todas las revistas, los predatory journals?
 
 
-¿Debo fiarme de todas las revistas, los predatory journals?
+
+
+
 ¿Qué pasan con los megajournals?
 
 
