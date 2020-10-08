@@ -1,7 +1,7 @@
 ## ¿Cuál es el origen del movimiento Open Access?
 * Concentración editorial
 * La guerra de las universidades
-* [https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0127502](The oligopoly of academic publishers in the digital era)
+* [The oligopoly of academic publishers in the digital era](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0127502)
 
 ## ¿Cuáles son sus principales logros y manifiestos?
 
