@@ -56,8 +56,8 @@
 
 ***
 
-¿Cómo puedo depositar mi trabajo en acceso abierto?
-
+## ¿Cómo puedo depositar mi trabajo en acceso abierto?
+* Vamos a seguir para esta pregunta la información del curso anterior - [Enlace](https://github.com/torressalinas/repositorio-de-guiones/wiki/%C2%BFC%C3%B3mo-difundir-mis-publicaciones-en-acceso-abierto-con-Zenodo%3F)
 
 ***
 
