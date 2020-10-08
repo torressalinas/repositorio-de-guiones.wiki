@@ -49,17 +49,17 @@
 
 ***
 
+## ¿Cómo puedo depositar mi trabajo en acceso abierto?
+* Vamos a seguir para esta pregunta la información del curso anterior - [Enlace](https://github.com/torressalinas/repositorio-de-guiones/wiki/%C2%BFC%C3%B3mo-difundir-mis-publicaciones-en-acceso-abierto-con-Zenodo%3F). Veremos en que consiste esto de los repositorios (es decir la ruta verde del acceso abierto y veremos algunas recomendaciones
+
+***
+
 ## ¿Podemos depositar la tesis en acceso abierto?
 * Este aspecto está totalmente regulado en al [Real Decreto 99/2011, de 28 de enero, por el que se regulan las enseñanzas oficiales de doctorado](https://www.boe.es/boe/dias/2011/02/10/pdfs/BOE-A-2011-2541.pdf). Una vez aprobada la tesis doctoral, la universidad se ocupará de su archivo en formato electrónico abierto en un repositorio institucional y remitirá, en formato electrónico, un ejemplar de la misma así como toda la información complementaria que fuera necesaria al Ministerio de Educación a los efectos oportunos.
 * [Tesis doctorales en la Universidad de Granada](https://biblioteca.ugr.es/pages/investigacion/tesis-doctorales). [Procedimientos para la publicación de tesis leídas y procedimiento de consulta](https://biblioteca.ugr.es/pages/investigacion/tesis-doctorales). [Tesis doctorales en el DIGIBUG](https://digibug.ugr.es/handle/10481/63682)
 * OJO, para las tesis con artículos: para su inclusión en la tesis, NO DEBE UTILIZAR EL PDF GENERADO POR LA REVISTA dado que podría resultar en violación de derechos de copyright. En su lugar debe utilizar el manuscrito enviado a la revista (puede distribuir las figuras y tablas a lo largo del texto) aportando en la cabecera los datos de la publicación (revista, volumen, páginas, etc) y dirección URL (a ser posible, URL del DOI).
 
-***
 
-## ¿Cómo puedo depositar mi trabajo en acceso abierto?
-* Vamos a seguir para esta pregunta la información del curso anterior - [Enlace](https://github.com/torressalinas/repositorio-de-guiones/wiki/%C2%BFC%C3%B3mo-difundir-mis-publicaciones-en-acceso-abierto-con-Zenodo%3F)
-
-***
 
 ¿Cuál es la diferencia entre un pre-print y un postprint?
 
@@ -74,18 +74,21 @@
 ¿Qué iniciativas se están llevando a cabo a nivel europeo?
 
  «Hay que dejar de esconder la ciencia en revistas caras y compartirla con todo el mundo - Robert-Jan Smits»
+
 ***
-¿Cómo puedo conseguir y consultar en acceso abierto?
-* La vía Web of Science & Scopus (mediante filtrado)
+## ¿Cómo puedo conseguir artículos en acceso abierto?
+* La vía Web of Science (mediante filtrado)
 * La vía Google Scholar
 * La vía pirata 
+***
+## ¿Qué plataformas nos recomiendas para sobrevivir en este mundo?
+* Para saber las políticas de las revistas: [Sherpa - Romeo](https://v2.sherpa.ac.uk/id/publication/17112) - **Nueva web!**
+* Para conocer revistas en OA: [Directory of Open Acces Journals](https://doaj.org/)
+* Para conocer revistas en OA y su impacto: [Scimago Journal Rank](https://www.scimagojr.com/)
+* Para conocer algunos repositorios:  [Registry of Open Access Repositories](http://roar.eprints.org/)
 
 ***
 
-¿Qué plataformas nos recomiendas para sobrevivir en este mundo?
 
-***
-
-
-Versión 1. 08/10/20202
-Impartido en #yosigopublicando
+* Versión 1. 08/10/20202
+* Impartido en #yosigopublicando
