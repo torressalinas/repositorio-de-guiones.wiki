@@ -1,17 +1,32 @@
 ## ¿Cuál es el origen del movimiento Open Access?
-* Concetranción editorial
+* Concentración editorial
+* La guerra de las universidades
+* [https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0127502](The oligopoly of academic publishers in the digital era)
 
+## ¿Cuáles son sus principales logros y manifiestos?
 
-¿Cuáles son sus principales logros y manifiestos?
+## ¿Está siendo importante en la crisis del COVID-19?
 
-¿Cuáles son los diferentes tipos de acceso abierto?
+## ¿Cuáles son los diferentes tipos de acceso abierto?
 
-¿Qué pasan con los megajournale?
+# La dos vías tradicionales que se mencionado del acceso abierto
+* Ruta Verde = Repositorio (ejemplo de repositorio ARXIV)
+* Ruta Dorada = Revistas abiertas
 
+Otras tipologías interesantes
+
+* Bronce = Artículos de libre lectura en páginas de editores, sin licencia explicita
+* Ruta Híbrida = El autor paga por liberar artículos individuales **(ejemplo aquí)** - El concepto de APCs
+* Diamante
 
 ¿Debo fiarme de todas las revistas, los predatory journals?
+¿Qué pasan con los megajournals?
 
 
+¿Qué plataformas nos recomiendas para sobrevivir en este mundo?
+
+## ¿Pero, tengo que pagar por publicar?
+* [How Much Do Top Publishers Charge for Open Access?](https://openscience.com/how-much-do-top-publishers-charge-for-open-access/)
 
 ## ¿Nos obliga la ley a depositar nuestros trabajos en acceso abierto?
 * [Ley de la Ciencia, la Tecnología y la Innovación de 2011](https://www.boe.es/boe/dias/2011/06/02/pdfs/BOE-A-2011-9617.pdf) . Difusión en acceso abierto (Artículo 37): obligación de hacer públicos en repositorios los resultados de la investigación financiada con fondos públicos, estableciendo para ello un plazo de 12 meses.
@@ -35,6 +50,11 @@ Para su inclusión en la tesis, NO DEBE UTILIZAR EL PDF GENERADO POR LA REVISTA 
 ¿Qué iniciativas se están llevando a cabo a nivel europeo?
 
  «Hay que dejar de esconder la ciencia en revistas caras y compartirla con todo el mundo - Robert-Jan Smits»
+
+¿Cómo puedo conseguir y consultar en acceso abierto?
+* La vía Web of Science & Scopus (mediante filtrado)
+* La vía Google Scholar
+* La vía pirata 
 
 
 Versión 1. 08/10/20202
