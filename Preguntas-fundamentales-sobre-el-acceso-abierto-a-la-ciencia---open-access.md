@@ -30,9 +30,16 @@
 * [Ejemplo de las APCs de Elsevier](https://www.elsevier.com/about/policies/pricing), [Ejemplo de las APCs de Springer-Nature](https://www.springernature.com/gp/open-research/journals-books/journals)
 
 ***
+## ¿Cómo consigo el dinero para publicar en acceso abierto?
 
-
-## ¿Debo fiarme de todas las revistas, los predatory journals?
+***
+## ¿Cómo nos engañan para sacarnos la pasta?
+### Las revistas predators 
+* Todos hemos recibido alguna vez un correo de este - [Ejemplo](https://bokhove.net/2015/08/28/mailpredatory/)
+* El sr Bealls y su listado de revistas: [Beall's List](https://beallslist.net/)
+### Otras formas de engarñarnos
+* Los Hijacked Journals [Paper con ejemplos](https://link.springer.com/article/10.1007/s12024-016-9785-x/) - ver Tabla 2
+* Las Misleading metrics: [SJIFactor Project](http://sjifactor.com/) o [Global Impact Factor](http://globalimpactfactor.com/)
 
 
 
