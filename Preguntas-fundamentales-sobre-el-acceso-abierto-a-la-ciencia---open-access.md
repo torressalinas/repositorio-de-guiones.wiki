@@ -18,6 +18,9 @@
 * Ruta Híbrida = El autor paga por liberar artículos individuales **(ejemplo aquí)**
 
 ## ¿Qué es eso de las **Article Processing Charges (APCs)**?
+* El autor paga el artículo por tanto paga en revistas Doradas como en revistas Híbridas
+* [Ejemplo de Open Access Publishing in the Physical Review Journals](https://journals.aps.org/authors/apcs). Podemos apreciar claramente en la tabla los diferentes tipos de revistas que hemos visto anteriormente y el coste de cada una de ellas
+* [Ejemplo de las APCs de Elsevier](https://www.elsevier.com/about/policies/pricing)
 
 ## ¿Debo fiarme de todas las revistas, los predatory journals?
 
