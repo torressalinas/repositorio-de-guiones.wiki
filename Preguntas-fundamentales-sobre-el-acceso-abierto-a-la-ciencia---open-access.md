@@ -3,9 +3,13 @@
 * La guerra de las universidades
 * [The oligopoly of academic publishers in the digital era](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0127502)
 
+***
+
 ## ¿Cuáles son sus principales logros y manifiestos?
 
 ## ¿Está siendo importante en la crisis del COVID-19?
+
+***
 
 ## ¿Cuáles son los diferentes tipos de acceso abierto?
 
@@ -17,10 +21,16 @@
 * Bronce = Artículos de libre lectura en páginas de editores, sin licencia explicita
 * Ruta Híbrida = El autor paga por liberar artículos individuales **(ejemplo aquí)**
 
+***
+
 ## ¿Qué es eso de las **Article Processing Charges (APCs)**?
 * El autor paga el artículo por tanto paga en revistas Doradas como en revistas Híbridas
+* Una visión general_ [How Much Do Top Publishers Charge for Open Access?](https://openscience.com/how-much-do-top-publishers-charge-for-open-access/)
 * [Ejemplo de Open Access Publishing in the Physical Review Journals](https://journals.aps.org/authors/apcs). Podemos apreciar claramente en la tabla los diferentes tipos de revistas que hemos visto anteriormente y el coste de cada una de ellas
-* [Ejemplo de las APCs de Elsevier](https://www.elsevier.com/about/policies/pricing)
+* [Ejemplo de las APCs de Elsevier](https://www.elsevier.com/about/policies/pricing), [Ejemplo de las APCs de Springer-Nature](https://www.springernature.com/gp/open-research/journals-books/journals)
+
+***
+
 
 ## ¿Debo fiarme de todas las revistas, los predatory journals?
 
@@ -34,11 +44,15 @@
 ¿Qué plataformas nos recomiendas para sobrevivir en este mundo?
 
 ## ¿Pero, tengo que pagar por publicar?
-* [How Much Do Top Publishers Charge for Open Access?](https://openscience.com/how-much-do-top-publishers-charge-for-open-access/)
+
+
+***
 
 ## ¿Nos obliga la ley a depositar nuestros trabajos en acceso abierto?
 * [Ley de la Ciencia, la Tecnología y la Innovación de 2011](https://www.boe.es/boe/dias/2011/06/02/pdfs/BOE-A-2011-9617.pdf) . Difusión en acceso abierto (Artículo 37): obligación de hacer públicos en repositorios los resultados de la investigación financiada con fondos públicos, estableciendo para ello un plazo de 12 meses.
 * [Plan Estatal de Política Científica  y Técnica y de Innovación 2017-2020](http://www.ciencia.gob.es/stfls/MICINN/Prensa/FICHEROS/2018/PlanEstatalIDI.pdf). Los trabajos publicados en revistas científicas financiados a través del Plan Estatal se depositarán en repositorios, institucionales y/o internacionales, en abierto, en cumplimiento de lo establecido en el Artículo 37 de la Ley 14/2011 y las recomendaciones vinculadas a la agenda europea en materia de acceso abierto y ciencia abierta.
+
+***
 
 ## ¿Podemos depositar la tesis en acceso abierto?
 * Este aspecto está totalmente regulado en al [Real Decreto 99/2011, de 28 de enero, por el que se regulan las enseñanzas oficiales de doctorado](https://www.boe.es/boe/dias/2011/02/10/pdfs/BOE-A-2011-2541.pdf). Una vez aprobada la tesis doctoral, la universidad se ocupará de su archivo en formato electrónico abierto en un repositorio institucional y remitirá, en formato electrónico, un ejemplar de la misma así como toda la información complementaria que fuera necesaria al Ministerio de Educación a los efectos oportunos.
