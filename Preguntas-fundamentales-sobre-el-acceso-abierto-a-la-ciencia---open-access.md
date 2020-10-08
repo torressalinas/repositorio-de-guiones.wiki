@@ -9,15 +9,14 @@
 
 ## ¿Cuáles son los diferentes tipos de acceso abierto?
 
-# La dos vías tradicionales que se mencionado del acceso abierto
+### La dos vías tradicionales que se mencionado del acceso abierto
 * Ruta Verde = Repositorio (ejemplo de repositorio ARXIV)
-* Ruta Dorada = Revistas abiertas
-
-Otras tipologías interesantes
-
+* Ruta Dorada = Revistas abiertas gratis / Revistas abiertas de Pago
+* Diamante = modelo de gestión editorial a cargo voluntarios
+### Otras tipologías interesantes
 * Bronce = Artículos de libre lectura en páginas de editores, sin licencia explicita
 * Ruta Híbrida = El autor paga por liberar artículos individuales **(ejemplo aquí)** - El concepto de APCs
-* Diamante
+
 
 ¿Debo fiarme de todas las revistas, los predatory journals?
 ¿Qué pasan con los megajournals?
