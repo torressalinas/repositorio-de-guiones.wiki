@@ -4,10 +4,6 @@
 * El gran timo del Big Deal [Presentación](https://www.slideshare.net/torressalinas/traspasando-el-muro-acceso-abierto-a-la-ciencia) (diapositivas 8-11); [Spending on Journals](https://www.vox.com/the-highlight/2019/6/3/18271538/open-access-elsevier-california-sci-hub-academic-paywalls); [75% del gasto europeo](https://www.chemistryworld.com/news/75-of-european-spending-on-scientific-journals-goes-to-big-five-publishers/4010616.article)
 * [The oligopoly of academic publishers in the digital era](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0127502)
 * La cancelación como solución: [Ejemplo USA](https://www.the-scientist.com/news-opinion/north-american-universities-increasingly-cancel-publisher-packages-64324); SPARC Cancelation Tracker: [Web](https://sparcopen.org/our-work/big-deal-knowledge-base/); [Cost of Knowledge](http://thecostofknowledge.com/)
-### Decenas de hitos del OA, pero me quedo con estos tipos
-* [Ginsparg](https://physics.cornell.edu/paul-ginsparg) - Creación del repositorio [ARXIV](https://arxiv.org/help/stats/2018_by_area)
-* [Lessing](https://creativecommons.org/author/lessig/) - Creación de las Licencias Creative Commons 
-* [Swartz](https://medium.com/@delfinomachin/documental-the-internet-s-own-boy-the-story-of-aaron-swartz-15a41377658a) - El internet's own boy
 ***
 ## ¿Cuáles son los diferentes tipos de acceso abierto?
 ### La dos vías tradicionales que se mencionado del acceso abierto
@@ -27,15 +23,6 @@ Porcentaje de trabajos en OA
 * [Ejemplo de las APCs de Elsevier](https://www.elsevier.com/about/policies/pricing), [Ejemplo de las APCs de Springer-Nature](https://www.springernature.com/gp/open-research/journals-books/journals)
 * Los nuevos "big deals" - ¿Otra vez nos están timando? - [El caso holandés](https://www.openaccess.nl/en/in-the-netherlands/publisher-deals)
 * Infórmate de los descuentos alcanzados por tu Biblioteca - [Acuerdos UGR](https://biblioteca.ugr.es/pages/investigacion/apoyo-a-la-publicacion-cientifica)
-***
-## ¿Qué es eso de las revistas predators?
-### Las revistas predators 
-* El correo nuestro de cada día... [Correo original](https://mail.google.com/mail/u/1/#all/FMfcgxwKhqdfPwtXFhzdwSncDGXNHlKr); [Screenshot](https://github.com/torressalinas/repositorio-de-guiones/blob/master/Correo%20Predator.png)
-* Anatomía de los corres de revistas spammers - [Ejemplo](https://bokhove.net/2015/08/28/mailpredatory/)
-* El sr Bealls y su listado de revistas: [Beall's List](https://beallslist.net/)
-### Otras formas de engarñarnos
-* Los Hijacked Journals / websites [Paper con ejemplos](https://link.springer.com/article/10.1007/s12024-016-9785-x/) - ver Tabla 2
-* Las Misleading metrics: [SJIFactor Project](http://sjifactor.com/) o [Global Impact Factor](http://globalimpactfactor.com/)
 ***
 ## ¿Nos obliga la ley a depositar nuestros trabajos en acceso abierto?
 * [Ley de la Ciencia, la Tecnología y la Innovación de 2011](https://www.boe.es/boe/dias/2011/06/02/pdfs/BOE-A-2011-9617.pdf) . Difusión en acceso abierto (Artículo 37): obligación de hacer públicos en repositorios los resultados de la investigación financiada con fondos públicos, estableciendo para ello un plazo de 12 meses.
@@ -62,8 +49,21 @@ Porcentaje de trabajos en OA
 * Para conocer algunos repositorios:  [Registry of Open Access Repositories](http://roar.eprints.org/)
 * Para conocer libros en OA: [Directory of Open Access Books](https://www.doabooks.org/)
 ***
-## More
-[Open Access Explained](https://www.youtube.com/watch?v=L5rVH1KGBCY&feature=emb_title)
+# EXTRA
+## ¿Qué es eso de las revistas predators?
+### Las revistas predators 
+* El correo nuestro de cada día... [Correo original](https://mail.google.com/mail/u/1/#all/FMfcgxwKhqdfPwtXFhzdwSncDGXNHlKr); [Screenshot](https://github.com/torressalinas/repositorio-de-guiones/blob/master/Correo%20Predator.png)
+* Anatomía de los corres de revistas spammers - [Ejemplo](https://bokhove.net/2015/08/28/mailpredatory/)
+* El sr Bealls y su listado de revistas: [Beall's List](https://beallslist.net/)
+### Otras formas de engarñarnos
+* Los Hijacked Journals / websites [Paper con ejemplos](https://link.springer.com/article/10.1007/s12024-016-9785-x/) - ver Tabla 2
+* Las Misleading metrics: [SJIFactor Project](http://sjifactor.com/) o [Global Impact Factor](http://globalimpactfactor.com/)
+***
+## More: [Open Access Explained](https://www.youtube.com/watch?v=L5rVH1KGBCY&feature=emb_title)
+### Decenas de hitos del OA, pero me quedo con estos tipos
+* [Ginsparg](https://physics.cornell.edu/paul-ginsparg) - Creación del repositorio [ARXIV](https://arxiv.org/help/stats/2018_by_area)
+* [Lessing](https://creativecommons.org/author/lessig/) - Creación de las Licencias Creative Commons 
+* [Swartz](https://medium.com/@delfinomachin/documental-the-internet-s-own-boy-the-story-of-aaron-swartz-15a41377658a) - El internet's own boy
 ***
 
 * Versión 1. 08/10/20202
