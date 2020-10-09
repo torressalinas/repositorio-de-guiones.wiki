@@ -1,6 +1,6 @@
 ## ¿Cuál el origen y los principales hitos del movimiento OA?
 ### Una batalla contra los editores académicos
-* El gran timo del Big Deal [Presentación](https://www.slideshare.net/torressalinas/traspasando-el-muro-acceso-abierto-a-la-ciencia) diapositivas 8-11)
+* El gran timo del Big Deal [Presentación](https://www.slideshare.net/torressalinas/traspasando-el-muro-acceso-abierto-a-la-ciencia) (diapositivas 8-11)
 * [The oligopoly of academic publishers in the digital era](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0127502)
 * La cancelación como solución: [Ejemplo USA](https://www.the-scientist.com/news-opinion/north-american-universities-increasingly-cancel-publisher-packages-64324); SPARC Cancelation Tracker: [Web](https://docs.google.com/spreadsheets/d/1brXHnANwLBCHYo5b79hF6vGF63fdOCSOSiPxCScf0hc/edit#gid=0) y [Datasheet](https://docs.google.com/spreadsheets/d/1brXHnANwLBCHYo5b79hF6vGF63fdOCSOSiPxCScf0hc/edit#gid=0)
 ### Decenas de hitos del OA, pero me quedo con estos tipos
@@ -17,7 +17,7 @@
 * Bronce = Artículos de libre lectura en páginas de editores, sin licencia explicita
 * Ruta Híbrida = El autor paga por liberar artículos individuales **(ejemplo aquí)**
 Porcentaje de trabajos en OA
-* [The state of OA: a large-scale analysis] (https://peerj.com/articles/4375/#table-3)
+* [The state of OA: a large-scale analysis](https://peerj.com/articles/4375/#table-3)
 ***
 ## ¿Qué es eso de las **Article Processing Charges (APCs)**?
 * El autor paga el artículo por tanto paga en revistas Doradas como en revistas Híbridas
@@ -40,7 +40,7 @@ Porcentaje de trabajos en OA
 * [Plan Estatal de Política Científica  y Técnica y de Innovación 2017-2020](http://www.ciencia.gob.es/stfls/MICINN/Prensa/FICHEROS/2018/PlanEstatalIDI.pdf). Los trabajos publicados en revistas científicas financiados a través del Plan Estatal se depositarán en repositorios, institucionales y/o internacionales, en abierto, en cumplimiento de lo establecido en el Artículo 37 de la Ley 14/2011 y las recomendaciones vinculadas a la agenda europea en materia de acceso abierto y ciencia abierta.
 ***
 ## ¿Cómo puedo depositar mi trabajo en acceso abierto?
-* El pre-print. [Ejemplo](https://arxiv.org/ftp/arxiv/papers/1907/1907.12992.pdf]
+* El pre-print. [Ejemplo](https://arxiv.org/ftp/arxiv/papers/1907/1907.12992.pdf)
 * Página web personal / Repositorios
 * Recordad que os recomendé Zenodo - [Enlace](https://github.com/torressalinas/repositorio-de-guiones/wiki/%C2%BFC%C3%B3mo-difundir-mis-publicaciones-en-acceso-abierto-con-Zenodo%3F). Veremos en que consiste esto de los repositorios (es decir la ruta verde del acceso abierto y veremos algunas recomendaciones
 ***
