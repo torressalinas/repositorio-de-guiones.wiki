@@ -1,11 +1,14 @@
 ## ¿Cuál es el origen del movimiento Open Access?
-* Concentración editorial
-* La guerra de las universidades
+* Una batalla contra la concentración editorial [Presentación](https://www.slideshare.net/torressalinas/traspasando-el-muro-acceso-abierto-a-la-ciencia) diapositvas 8-11)
 * [The oligopoly of academic publishers in the digital era](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0127502)
-
+* 
 ***
 
 ## ¿Cuáles son sus principales logros y manifiestos?
+### Existen decenas de hitos del OA, pero me quedo con estos tipos
+* Creación del repositorio ARXIV - Ginsparg
+* Creación de las Licencias Creative Commons - Lessing
+* Proceso JSTOR - Swartz
 
 ## ¿Está siendo importante en la crisis del COVID-19?
 
@@ -28,12 +31,15 @@
 * Una visión general_ [How Much Do Top Publishers Charge for Open Access?](https://openscience.com/how-much-do-top-publishers-charge-for-open-access/)
 * [Ejemplo de Open Access Publishing in the Physical Review Journals](https://journals.aps.org/authors/apcs). Podemos apreciar claramente en la tabla los diferentes tipos de revistas que hemos visto anteriormente y el coste de cada una de ellas
 * [Ejemplo de las APCs de Elsevier](https://www.elsevier.com/about/policies/pricing), [Ejemplo de las APCs de Springer-Nature](https://www.springernature.com/gp/open-research/journals-books/journals)
+* Los nuevos "big deals" - ¿Otra vez nos están timando? - [El caso holandés](https://www.openaccess.nl/en/in-the-netherlands/publisher-deals)
 
 ***
 ## ¿Cómo consigo el dinero para publicar en acceso abierto?
+* Normalmente financiado a través de proyectos de investigación
+* Infórmate de los descuentos alcanzados por tu Biblioteca - [Acuerdos UGR](https://biblioteca.ugr.es/pages/investigacion/apoyo-a-la-publicacion-cientifica)
 
 ***
-## ¿Cómo nos engañan para sacarnos la pasta?
+## ¿Qué es eso de las revistas predators?
 ### Las revistas predators 
 * Todos hemos recibido alguna vez un correo de este - [Ejemplo](https://bokhove.net/2015/08/28/mailpredatory/)
 * El sr Bealls y su listado de revistas: [Beall's List](https://beallslist.net/)
