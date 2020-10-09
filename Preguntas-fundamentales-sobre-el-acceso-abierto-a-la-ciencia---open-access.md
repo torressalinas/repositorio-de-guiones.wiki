@@ -6,7 +6,7 @@
 * La cancelación como solución: [Ejemplo USA](https://www.the-scientist.com/news-opinion/north-american-universities-increasingly-cancel-publisher-packages-64324); SPARC Cancelation Tracker: [Web](https://sparcopen.org/our-work/big-deal-knowledge-base/); [Cost of Knowledge](http://thecostofknowledge.com/)
 ### Decenas de hitos del OA, pero me quedo con estos tipos
 * [Ginsparg](https://physics.cornell.edu/paul-ginsparg) - Creación del repositorio [ARXIV](https://arxiv.org/help/stats/2018_by_area)
-* [Lessing](https://creativecommons.org/author/lessig/) - Creación de las Licencias Creative Commons - 
+* [Lessing](https://creativecommons.org/author/lessig/) - Creación de las Licencias Creative Commons 
 * [Swartz](https://medium.com/@delfinomachin/documental-the-internet-s-own-boy-the-story-of-aaron-swartz-15a41377658a) - El internet's own boy
 ***
 ## ¿Cuáles son los diferentes tipos de acceso abierto?
@@ -16,7 +16,7 @@
 * Diamante = modelo de gestión editorial a cargo voluntarios
 ### Otras tipologías interesantes
 * Bronce = Artículos de libre lectura en páginas de editores, sin licencia explicita
-* Ruta Híbrida = El autor paga por liberar artículos individuales **(ejemplo aquí)**
+* Ruta Híbrida = El autor paga por liberar artículos individuales; [Ejemplo 3 Biotech](https://www.springer.com/journal/13205?gclid=CjwKCAjwlID8BRAFEiwAnUoK1UdrM3RqHxgYp3P-KoVvXZQOYFP0kzdRy7XtgRKVTAu1j6wdmfoM_hoCmnkQAvD_BwE)
 Porcentaje de trabajos en OA
 * [The state of OA: a large-scale analysis](https://peerj.com/articles/4375/#table-3)
 ***
