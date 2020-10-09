@@ -30,8 +30,8 @@ Porcentaje de trabajos en OA
 ***
 ## ¿Qué es eso de las revistas predators?
 ### Las revistas predators 
-* El correo nuestro de cada día... [Correo original](https://mail.google.com/mail/u/1/#all/FMfcgxwKhqdfPwtXFhzdwSncDGXNHlKr)
-* Todos hemos recibido alguna vez un correo de éste - [Ejemplo](https://bokhove.net/2015/08/28/mailpredatory/)
+* El correo nuestro de cada día... [Correo original](https://mail.google.com/mail/u/1/#all/FMfcgxwKhqdfPwtXFhzdwSncDGXNHlKr); [Screenshot](https://github.com/torressalinas/repositorio-de-guiones/blob/master/Correo%20Predator.png)
+* Anatomía de los corres de revistas spammers - [Ejemplo](https://bokhove.net/2015/08/28/mailpredatory/)
 * El sr Bealls y su listado de revistas: [Beall's List](https://beallslist.net/)
 ### Otras formas de engarñarnos
 * Los Hijacked Journals / websites [Paper con ejemplos](https://link.springer.com/article/10.1007/s12024-016-9785-x/) - ver Tabla 2
