@@ -47,21 +47,19 @@
 * [Tesis doctorales en la Universidad de Granada](https://biblioteca.ugr.es/pages/investigacion/tesis-doctorales). [Procedimientos para la publicación de tesis leídas y procedimiento de consulta](https://biblioteca.ugr.es/pages/investigacion/tesis-doctorales). [Tesis doctorales en el DIGIBUG](https://digibug.ugr.es/handle/10481/63682)
 * Nota de la EIP (UGR) > "OJO, para las tesis con artículos: para su inclusión en la tesis, NO DEBE UTILIZAR EL PDF GENERADO POR LA REVISTA dado que podría resultar en violación de derechos de copyright. En su lugar debe utilizar el manuscrito enviado a la revista (puede distribuir las figuras y tablas a lo largo del texto) aportando en la cabecera los datos de la publicación (revista, volumen, páginas, etc) y dirección URL (a ser posible, URL del DOI)"
 ***
-¿Qué ocurre con el acceso y los libros?
-***
 ## ¿Cómo puedo conseguir artículos en acceso abierto?
 * La vía Web of Science (mediante filtrado)
 * La vía Google Scholar
-* La vía pirata 
+* La vía pirata - [SciHub](https://sci-hub.se/)
 ***
 ## ¿Qué plataformas nos recomiendas para sobrevivir en este mundo?
 * Para saber las políticas de las revistas: [Sherpa - Romeo](https://v2.sherpa.ac.uk/id/publication/17112) - **Nueva web!**
 * Para conocer revistas en OA: [Directory of Open Acces Journals](https://doaj.org/)
 * Para conocer revistas en OA y su impacto: [Scimago Journal Rank](https://www.scimagojr.com/)
 * Para conocer algunos repositorios:  [Registry of Open Access Repositories](http://roar.eprints.org/)
+* Para conocer libros en OA: [Directory of Open Access Books](https://www.doabooks.org/)
 
 ***
-
 
 * Versión 1. 08/10/20202
 * Impartido en #yosigopublicando
