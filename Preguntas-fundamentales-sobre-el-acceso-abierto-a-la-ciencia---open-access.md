@@ -16,6 +16,8 @@
 ### Otras tipologías interesantes
 * Bronce = Artículos de libre lectura en páginas de editores, sin licencia explicita
 * Ruta Híbrida = El autor paga por liberar artículos individuales **(ejemplo aquí)**
+Porcentaje de trabajos en OA
+* [The state of OA: a large-scale analysis] (https://peerj.com/articles/4375/#table-3)
 ***
 ## ¿Qué es eso de las **Article Processing Charges (APCs)**?
 * El autor paga el artículo por tanto paga en revistas Doradas como en revistas Híbridas
@@ -38,7 +40,7 @@
 * [Plan Estatal de Política Científica  y Técnica y de Innovación 2017-2020](http://www.ciencia.gob.es/stfls/MICINN/Prensa/FICHEROS/2018/PlanEstatalIDI.pdf). Los trabajos publicados en revistas científicas financiados a través del Plan Estatal se depositarán en repositorios, institucionales y/o internacionales, en abierto, en cumplimiento de lo establecido en el Artículo 37 de la Ley 14/2011 y las recomendaciones vinculadas a la agenda europea en materia de acceso abierto y ciencia abierta.
 ***
 ## ¿Cómo puedo depositar mi trabajo en acceso abierto?
-* Saber distinguir entre versiones Pre-Postprint / Submitted
+* El pre-print. [Ejemplo](https://arxiv.org/ftp/arxiv/papers/1907/1907.12992.pdf]
 * Página web personal / Repositorios
 * Recordad que os recomendé Zenodo - [Enlace](https://github.com/torressalinas/repositorio-de-guiones/wiki/%C2%BFC%C3%B3mo-difundir-mis-publicaciones-en-acceso-abierto-con-Zenodo%3F). Veremos en que consiste esto de los repositorios (es decir la ruta verde del acceso abierto y veremos algunas recomendaciones
 ***
@@ -48,9 +50,8 @@
 * Nota de la EIP (UGR) > "OJO, para las tesis con artículos: para su inclusión en la tesis, NO DEBE UTILIZAR EL PDF GENERADO POR LA REVISTA dado que podría resultar en violación de derechos de copyright. En su lugar debe utilizar el manuscrito enviado a la revista (puede distribuir las figuras y tablas a lo largo del texto) aportando en la cabecera los datos de la publicación (revista, volumen, páginas, etc) y dirección URL (a ser posible, URL del DOI)"
 ***
 ## ¿Cómo puedo conseguir artículos en acceso abierto?
-* La vía Web of Science (mediante filtrado)
-* La vía Google Scholar
 * La vía pirata - [SciHub](https://sci-hub.se/)
+* La vía unpaywall - [Browser extension](https://unpaywall.org/products/extension); [Paper Ejemplo](https://www.sciencedirect.com/science/article/abs/pii/S1751157718302955]
 ***
 ## ¿Qué plataformas nos recomiendas para sobrevivir en este mundo?
 * Para saber las políticas de las revistas: [Sherpa - Romeo](https://v2.sherpa.ac.uk/id/publication/17112) - **Nueva web!**
