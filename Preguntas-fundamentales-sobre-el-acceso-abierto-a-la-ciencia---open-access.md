@@ -59,7 +59,9 @@ Porcentaje de trabajos en OA
 * Para conocer revistas en OA y su impacto: [Scimago Journal Rank](https://www.scimagojr.com/)
 * Para conocer algunos repositorios:  [Registry of Open Access Repositories](http://roar.eprints.org/)
 * Para conocer libros en OA: [Directory of Open Access Books](https://www.doabooks.org/)
-
+***
+## More
+[Open Access Explained](https://www.youtube.com/watch?v=L5rVH1KGBCY&feature=emb_title)
 ***
 
 * Versión 1. 08/10/20202
