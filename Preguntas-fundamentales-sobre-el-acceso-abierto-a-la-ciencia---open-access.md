@@ -1,3 +1,4 @@
+![OA](https://github.com/torressalinas/repositorio-de-guiones/blob/master/what-is-open-access-listing.jpg)
 ## ¿Cuál el origen y los principales hitos del movimiento OA?
 ### Una batalla contra los editores académicos
 * El gran timo del Big Deal [Presentación](https://www.slideshare.net/torressalinas/traspasando-el-muro-acceso-abierto-a-la-ciencia) (diapositivas 8-11)
