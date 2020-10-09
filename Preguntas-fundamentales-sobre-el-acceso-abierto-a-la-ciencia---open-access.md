@@ -1,21 +1,14 @@
 ## ¿Cuál es el origen del movimiento Open Access?
-* Una batalla contra la concentración editorial [Presentación](https://www.slideshare.net/torressalinas/traspasando-el-muro-acceso-abierto-a-la-ciencia) diapositvas 8-11)
+* Una batalla contra la concentración editorial [Presentación](https://www.slideshare.net/torressalinas/traspasando-el-muro-acceso-abierto-a-la-ciencia) diapositivas 8-11)
 * [The oligopoly of academic publishers in the digital era](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0127502)
-* 
 ***
-
 ## ¿Cuáles son sus principales logros y manifiestos?
-### Existen decenas de hitos del OA, pero me quedo con estos tipos
-* Creación del repositorio ARXIV - Ginsparg
-* Creación de las Licencias Creative Commons - Lessing
-* Proceso JSTOR - Swartz
-
-## ¿Está siendo importante en la crisis del COVID-19?
-
+### Decenas de hitos del OA, pero me quedo con estos tipos
+* [Ginsparg](https://physics.cornell.edu/paul-ginsparg) - Creación del repositorio [ARXIV](https://arxiv.org/help/stats/2018_by_area)
+* [Lessing](https://creativecommons.org/author/lessig/) - Creación de las Licencias Creative Commons - 
+* [Swartz](https://medium.com/@delfinomachin/documental-the-internet-s-own-boy-the-story-of-aaron-swartz-15a41377658a) - El internet's own boy
 ***
-
 ## ¿Cuáles son los diferentes tipos de acceso abierto?
-
 ### La dos vías tradicionales que se mencionado del acceso abierto
 * Ruta Verde = Repositorio (ejemplo de repositorio ARXIV)
 * Ruta Dorada = Revistas abiertas gratis / Revistas abiertas de Pago
@@ -23,21 +16,14 @@
 ### Otras tipologías interesantes
 * Bronce = Artículos de libre lectura en páginas de editores, sin licencia explicita
 * Ruta Híbrida = El autor paga por liberar artículos individuales **(ejemplo aquí)**
-
 ***
-
 ## ¿Qué es eso de las **Article Processing Charges (APCs)**?
 * El autor paga el artículo por tanto paga en revistas Doradas como en revistas Híbridas
 * Una visión general_ [How Much Do Top Publishers Charge for Open Access?](https://openscience.com/how-much-do-top-publishers-charge-for-open-access/)
 * [Ejemplo de Open Access Publishing in the Physical Review Journals](https://journals.aps.org/authors/apcs). Podemos apreciar claramente en la tabla los diferentes tipos de revistas que hemos visto anteriormente y el coste de cada una de ellas
 * [Ejemplo de las APCs de Elsevier](https://www.elsevier.com/about/policies/pricing), [Ejemplo de las APCs de Springer-Nature](https://www.springernature.com/gp/open-research/journals-books/journals)
 * Los nuevos "big deals" - ¿Otra vez nos están timando? - [El caso holandés](https://www.openaccess.nl/en/in-the-netherlands/publisher-deals)
-
-***
-## ¿Cómo consigo el dinero para publicar en acceso abierto?
-* Normalmente financiado a través de proyectos de investigación
 * Infórmate de los descuentos alcanzados por tu Biblioteca - [Acuerdos UGR](https://biblioteca.ugr.es/pages/investigacion/apoyo-a-la-publicacion-cientifica)
-
 ***
 ## ¿Qué es eso de las revistas predators?
 ### Las revistas predators 
@@ -46,41 +32,22 @@
 ### Otras formas de engarñarnos
 * Los Hijacked Journals / websites [Paper con ejemplos](https://link.springer.com/article/10.1007/s12024-016-9785-x/) - ver Tabla 2
 * Las Misleading metrics: [SJIFactor Project](http://sjifactor.com/) o [Global Impact Factor](http://globalimpactfactor.com/)
-
 ***
-
 ## ¿Nos obliga la ley a depositar nuestros trabajos en acceso abierto?
 * [Ley de la Ciencia, la Tecnología y la Innovación de 2011](https://www.boe.es/boe/dias/2011/06/02/pdfs/BOE-A-2011-9617.pdf) . Difusión en acceso abierto (Artículo 37): obligación de hacer públicos en repositorios los resultados de la investigación financiada con fondos públicos, estableciendo para ello un plazo de 12 meses.
 * [Plan Estatal de Política Científica  y Técnica y de Innovación 2017-2020](http://www.ciencia.gob.es/stfls/MICINN/Prensa/FICHEROS/2018/PlanEstatalIDI.pdf). Los trabajos publicados en revistas científicas financiados a través del Plan Estatal se depositarán en repositorios, institucionales y/o internacionales, en abierto, en cumplimiento de lo establecido en el Artículo 37 de la Ley 14/2011 y las recomendaciones vinculadas a la agenda europea en materia de acceso abierto y ciencia abierta.
-
 ***
-
 ## ¿Cómo puedo depositar mi trabajo en acceso abierto?
-* Vamos a seguir para esta pregunta la información del curso anterior - [Enlace](https://github.com/torressalinas/repositorio-de-guiones/wiki/%C2%BFC%C3%B3mo-difundir-mis-publicaciones-en-acceso-abierto-con-Zenodo%3F). Veremos en que consiste esto de los repositorios (es decir la ruta verde del acceso abierto y veremos algunas recomendaciones
-
+* Saber distinguir entre versiones Pre-Postprint / Submitted
+* Página web personal / Repositorios
+* Recordad que os recomendé Zenodo - [Enlace](https://github.com/torressalinas/repositorio-de-guiones/wiki/%C2%BFC%C3%B3mo-difundir-mis-publicaciones-en-acceso-abierto-con-Zenodo%3F). Veremos en que consiste esto de los repositorios (es decir la ruta verde del acceso abierto y veremos algunas recomendaciones
 ***
-
 ## ¿Podemos depositar la tesis en acceso abierto?
 * Este aspecto está totalmente regulado en al [Real Decreto 99/2011, de 28 de enero, por el que se regulan las enseñanzas oficiales de doctorado](https://www.boe.es/boe/dias/2011/02/10/pdfs/BOE-A-2011-2541.pdf). Una vez aprobada la tesis doctoral, la universidad se ocupará de su archivo en formato electrónico abierto en un repositorio institucional y remitirá, en formato electrónico, un ejemplar de la misma así como toda la información complementaria que fuera necesaria al Ministerio de Educación a los efectos oportunos.
 * [Tesis doctorales en la Universidad de Granada](https://biblioteca.ugr.es/pages/investigacion/tesis-doctorales). [Procedimientos para la publicación de tesis leídas y procedimiento de consulta](https://biblioteca.ugr.es/pages/investigacion/tesis-doctorales). [Tesis doctorales en el DIGIBUG](https://digibug.ugr.es/handle/10481/63682)
-* OJO, para las tesis con artículos: para su inclusión en la tesis, NO DEBE UTILIZAR EL PDF GENERADO POR LA REVISTA dado que podría resultar en violación de derechos de copyright. En su lugar debe utilizar el manuscrito enviado a la revista (puede distribuir las figuras y tablas a lo largo del texto) aportando en la cabecera los datos de la publicación (revista, volumen, páginas, etc) y dirección URL (a ser posible, URL del DOI).
-
-
-
-¿Cuál es la diferencia entre un pre-print y un postprint?
-
-
+* Nota de la EIP (UGR) > "OJO, para las tesis con artículos: para su inclusión en la tesis, NO DEBE UTILIZAR EL PDF GENERADO POR LA REVISTA dado que podría resultar en violación de derechos de copyright. En su lugar debe utilizar el manuscrito enviado a la revista (puede distribuir las figuras y tablas a lo largo del texto) aportando en la cabecera los datos de la publicación (revista, volumen, páginas, etc) y dirección URL (a ser posible, URL del DOI)"
 ***
-
 ¿Qué ocurre con el acceso y los libros?
-
-***
-
-
-¿Qué iniciativas se están llevando a cabo a nivel europeo?
-
- «Hay que dejar de esconder la ciencia en revistas caras y compartirla con todo el mundo - Robert-Jan Smits»
-
 ***
 ## ¿Cómo puedo conseguir artículos en acceso abierto?
 * La vía Web of Science (mediante filtrado)
