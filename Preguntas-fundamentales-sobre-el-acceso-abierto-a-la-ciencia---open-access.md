@@ -3,7 +3,7 @@
 ### Una batalla contra los editores académicos
 * El gran timo del Big Deal [Presentación](https://www.slideshare.net/torressalinas/traspasando-el-muro-acceso-abierto-a-la-ciencia) (diapositivas 8-11); [Spending on Journals](https://www.vox.com/the-highlight/2019/6/3/18271538/open-access-elsevier-california-sci-hub-academic-paywalls); [75% del gasto europeo](https://www.chemistryworld.com/news/75-of-european-spending-on-scientific-journals-goes-to-big-five-publishers/4010616.article)
 * [The oligopoly of academic publishers in the digital era](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0127502)
-* La cancelación como solución: [Ejemplo USA](https://www.the-scientist.com/news-opinion/north-american-universities-increasingly-cancel-publisher-packages-64324); SPARC Cancelation Tracker: [Web](https://docs.google.com/spreadsheets/d/1brXHnANwLBCHYo5b79hF6vGF63fdOCSOSiPxCScf0hc/edit#gid=0) y [Datasheet](https://docs.google.com/spreadsheets/d/1brXHnANwLBCHYo5b79hF6vGF63fdOCSOSiPxCScf0hc/edit#gid=0)
+* La cancelación como solución: [Ejemplo USA](https://www.the-scientist.com/news-opinion/north-american-universities-increasingly-cancel-publisher-packages-64324); SPARC Cancelation Tracker: [Web](https://docs.google.com/spreadsheets/d/1brXHnANwLBCHYo5b79hF6vGF63fdOCSOSiPxCScf0hc/edit#gid=0) y [Datasheet](https://docs.google.com/spreadsheets/d/1brXHnANwLBCHYo5b79hF6vGF63fdOCSOSiPxCScf0hc/edit#gid=0); [Cost of Knowledge]
 ### Decenas de hitos del OA, pero me quedo con estos tipos
 * [Ginsparg](https://physics.cornell.edu/paul-ginsparg) - Creación del repositorio [ARXIV](https://arxiv.org/help/stats/2018_by_area)
 * [Lessing](https://creativecommons.org/author/lessig/) - Creación de las Licencias Creative Commons - 
