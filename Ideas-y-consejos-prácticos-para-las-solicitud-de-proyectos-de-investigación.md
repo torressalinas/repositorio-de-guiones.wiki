@@ -6,21 +6,22 @@
 * Es una opción para la realización de tesis doctorales 
 
 ## Tener clara cuál es la contribución al área científica 
-### * Comprueba si se está financiando el tema: 
-1) Chequea títulos financiados en otras convocatorias, comprobarás se existe interés político/social por el tema 2) Dale un repaso a la base de datos proyectos europeos Cordis. Te puede ayudar incluso a tomar ideas y enfocarlas
+### Comprueba si se está financiando el tema: 
+* Chequea títulos financiados en otras convocatorias, comprobarás se existe interés político/social por el tema 
+* Dale un repaso a la base de datos proyectos europeos Cordis. Te puede ayudar incluso a tomar ideas y enfocarlas
 
-Elige un tema científicamente relevante y activo
-Por ejemplo realiza una búsqueda en Web of Science o Scopus. Verifica si existen artículos altamente citados o hot papers
-Utiliza las informaciones anteriores para justificar el proyecto
+### Elige un tema científicamente relevante y activo
+* Por ejemplo realiza una búsqueda en Web of Science o Scopus. Verifica si existen artículos altamente citados o hot papers
+* Utiliza las informaciones anteriores para justificar el proyecto
 
-# 3. No te olvides nunca de los evaluadores
-Los evaluadores no siempre son expertos de tu área
-Ayúdales a ver el valor de la propuesta
-Preguntáte: ¿Cuánto minutos le debe dedicar un experto a mí propuesta para entederla y valorarla?
-Emplea un lenguaje no altamente especializado
+### No te olvides nunca de los evaluadores
+* Los evaluadores no siempre son expertos de tu área
+* Ayúdales a ver el valor de la propuesta
+* Preguntáte: ¿Cuánto minutos le debe dedicar un experto a mí propuesta para entenderla y valorarla?
+* Emplea un lenguaje no altamente especializado
 Proyecto visualmente atractivo
-¿Puede entender el proyecto sin leerlo?  intenta reforzar con diagramas, esquemas, fotografías, ...
-Elementros que deberías resumir visualmente:
+¿Puede entender el proyecto sin leerlo?  intenta reforzar con diagramas, esquemas, fotografías, …
+Elementos que deberías resumir visualmente:
 Diagrama resumen de objetivos. 
 Ejemplo de un esquema objetivos
 Ejemplo objetivos + paquetes de trabajo
