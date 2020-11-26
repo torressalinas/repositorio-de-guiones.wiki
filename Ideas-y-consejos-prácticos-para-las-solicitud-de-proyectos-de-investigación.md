@@ -1,9 +1,9 @@
 # 1. Las razones por las que quieres solicitar un proyecto
-Consolidar una línea de investigación existente 
-Iniciar una línea de investigación 
-Obtención de recursos 
-Dotar de recursos económicos a mi equipo
-Es una opción para la realización de tesis doctorales 
+* Consolidar una línea de investigación existente 
+* Iniciar una línea de investigación 
+* Obtención de recursos 
+* Dotar de recursos económicos a mi equipo
+* Es una opción para la realización de tesis doctorales 
 
 # 2. Tener clara cuál es la contribución al área científica 
 Comprueba si se está financiando el tema
