@@ -21,7 +21,7 @@
 ### Emplea un lenguaje no altamente especializado
 ### Proyecto visualmente atractivo
 * ¿Puede entender el proyecto sin leerlo?  intenta reforzar con diagramas, esquemas, fotografías, … Elementos que deberías resumir visualmente:
-* Diagrama resumen de objetivos: Ejemplo de un esquema objetivos, Ejemplo objetivos + paquetes de trabajo
+* Diagrama resumen de objetivos: [Ejemplo de un esquema de objetivos](https://drive.google.com/file/d/1T-Ldbt8Z_QRX96rTr2TDZOgv8AT6i2Ae/view?usp=sharing), [Ejemplo objetivos + paquetes de trabajo](https://drive.google.com/file/d/1aJtoeAT3m9lT7waRVta_MaqqNVUReRBU/view?usp=sharing)
 * Diagrama con la metodología: Ejemplo metodología 1, Ejemplo metodología 2, Esquema con los tipos de Análisis
 * Ejemplo esquema análisis: Marcadores textuales (parece obvio, usadlos!) Negritas, cursivas, listas...
 
