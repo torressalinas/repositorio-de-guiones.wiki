@@ -7,8 +7,9 @@
 
 ## Tener clara cuál es la contribución al área científica 
 * Comprueba si se está financiando el tema
-** Chequea títulos financiados en otras convocatorias, comprobarás se existe interés político/social por el tema 
-** Dale un repaso a la base de datos proyectos europeos Cordis. Te puede ayudar incluso a tomar ideas y enfocarlas
+1. 1. Chequea títulos financiados en otras convocatorias, comprobarás se existe interés político/social por el tema 
+1. 1. Dale un repaso a la base de datos proyectos europeos Cordis. Te puede ayudar incluso a tomar ideas y enfocarlas
+
 Elige un tema científicamente relevante y activo
 Por ejemplo realiza una búsqueda en Web of Science o Scopus. Verifica si existen artículos altamente citados o hot papers
 Utiliza las informaciones anteriores para justificar el proyecto
