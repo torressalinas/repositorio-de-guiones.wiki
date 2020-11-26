@@ -1,8 +1,12 @@
 ## #**Introducción**
 
-* El proyecto 
-
-
+### ¿Qué tienes que demostrar en tu proyecto?
+* Detectar problemas y qué tienes buenas ideas
+* Eres capaz de trazar un planes y ver caminos
+* Capacidad para coordinador equipo (personas, talento, ...)
+* recursos equipos
+* En definitiva combinación de un proceso creativo + gestión (NO es un paper!!)
+* Siéntete como Coppola, [vas a producir tu propia película](https://drive.google.com/file/d/1xwnaJUHdZPl4c4MyQZMa39-YZSujEvY3/view?usp=sharing)
 
 ### Razones por las que quieres solicitar un proyecto
 * Consolidar una línea de investigación existente
@@ -55,6 +59,9 @@
 ## #Un par de referencias 
 * [¿Cómo elaborar y redactar un proyecto de investigación en Ciencias de la Computación e Informática?](https://drive.google.com/file/d/1oNMQCkRS1OWTf49thIDIIX28_NQ4nbZL/view?usp=sharing) (Francisco Herrera)
 * [Cómo elaborar un proyecto en ciencias de la salud](https://www.esteve.org/capitulos/elaborar-proyecto-ciencias-la-salud/) (F Esteve)
+
+* Te cuidado no acabes como [Coppola en Apocalysis Now](https://www.youtube.com/watch?v=G3L3QuFGXdE)
+
 
 
 
