@@ -40,3 +40,17 @@
 * Intenta incluir material de investigación 
 * [Detalla y explica cada concepto](https://drive.google.com/file/d/15Y4vdvK6xo7N9TVGunTDhJeHk8xswiFn/view)
 
+
+## #Muestra que quieres contribuir a la sociedad y difundir 
+* Préstale más caso a tu plan de difusión
+* Páginas web tipo proyectos europeos
+* Resultados en forma de plataformas
+* [Dale un vistazo a nuestro curso sobre planes de difusión](https://zenodo.org/record/1443340#.XZcGJEYzaMp)
+
+## #Un par de referencias 
+* [¿Cómo elaborar y redactar un proyecto de investigación en Ciencias de la Computación e Informática?](https://drive.google.com/file/d/1oNMQCkRS1OWTf49thIDIIX28_NQ4nbZL/view?usp=sharing) (Francisco Herrera)
+* [Cómo elaborar un proyecto en ciencias de la salud](https://www.esteve.org/capitulos/elaborar-proyecto-ciencias-la-salud/) (F Esteve)
+
+
+
+
