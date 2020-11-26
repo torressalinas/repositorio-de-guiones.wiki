@@ -1,12 +1,12 @@
-# 1. Las razones por las que quieres solicitar un proyecto
-* Consolidar una línea de investigación existente 
-* Iniciar una línea de investigación 
-* Obtención de recursos 
-* Dotar de recursos económicos a mi equipo
-* Es una opción para la realización de tesis doctorales 
+# Razones por las que quieres solicitar un proyecto
+### * Consolidar una línea de investigación existente 
+### * Iniciar una línea de investigación 
+### * Obtención de recursos 
+### * Dotar de recursos económicos a mi equipo
+### * Es una opción para la realización de tesis doctorales 
 
-# 2. Tener clara cuál es la contribución al área científica 
-Comprueba si se está financiando el tema
+# Tener clara cuál es la contribución al área científica 
+## Comprueba si se está financiando el tema
 Chequea títulos financiados en otras convocatorias, comprobarás se existe interés político/social por el tema 
 Dale un repaso a la base de datos proyectos europeos Cordis. Te puede ayudar incluso a tomar ideas y enfocarlas
 Elige un tema científicamente relevante y activo
