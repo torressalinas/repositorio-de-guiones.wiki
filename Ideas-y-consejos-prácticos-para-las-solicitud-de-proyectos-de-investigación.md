@@ -14,22 +14,14 @@
 * Por ejemplo realiza una búsqueda en Web of Science o Scopus. Verifica si existen artículos altamente citados o hot papers
 * Utiliza las informaciones anteriores para justificar el proyecto
 
-### No te olvides nunca de los evaluadores
-* Los evaluadores no siempre son expertos de tu área
+## No te olvides nunca de los evaluadores
+### Los evaluadores no siempre son expertos de tu área
 * Ayúdales a ver el valor de la propuesta
 * Preguntáte: ¿Cuánto minutos le debe dedicar un experto a mí propuesta para entenderla y valorarla?
-* Emplea un lenguaje no altamente especializado
-Proyecto visualmente atractivo
-¿Puede entender el proyecto sin leerlo?  intenta reforzar con diagramas, esquemas, fotografías, …
-Elementos que deberías resumir visualmente:
-Diagrama resumen de objetivos. 
-Ejemplo de un esquema objetivos
-Ejemplo objetivos + paquetes de trabajo
-Diagrama con la metodología
-Ejemplo metodología 1
-Ejemplo metodología 2
-Esquema con los tipos de Análisis
-Ejemplo esquema análisis 
-Marcadores textuales (parece obvio, usadlos!)
-Negritas, cursivas, listas...
+### Emplea un lenguaje no altamente especializado
+### Proyecto visualmente atractivo
+* ¿Puede entender el proyecto sin leerlo?  intenta reforzar con diagramas, esquemas, fotografías, … Elementos que deberías resumir visualmente:
+* Diagrama resumen de objetivos: Ejemplo de un esquema objetivos, Ejemplo objetivos + paquetes de trabajo
+* Diagrama con la metodología: Ejemplo metodología 1, Ejemplo metodología 2, Esquema con los tipos de Análisis
+* Ejemplo esquema análisis: Marcadores textuales (parece obvio, usadlos!) Negritas, cursivas, listas...
 
