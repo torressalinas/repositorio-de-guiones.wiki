@@ -26,3 +26,17 @@
 * Esquema con los tipos de Análisis: [Esquema con los tipos de Análisis](https://drive.google.com/file/d/17wFq9WVrynX1o4PK-sArOF1Z1uTWHI4G/view?usp=sharing)
 * Ejemplo esquema análisis: Marcadores textuales (parece obvio, usadlos!) Negritas, cursivas, listas...
 
+## #Ofrecer sensación de una planificación absoluta y precisa
+### ¿Puedo satisfacer realmente los objetivos?
+* Refuerza bien tus publicaciones y las equipo sobre el tema
+* [Presume de tu equipo de investigación con un resumen](https://drive.google.com/file/d/1fpdUYL5OLY0hNX-nwSXCtCbzxdHbM5OZ/view?usp=sharing)
+* [… o utiliza un mapa](https://drive.google.com/file/d/1MgfUL7jr8mlWRhOXVrL_hfjUVojaDxL0/view?usp=sharing)
+### Cronograma preciso, reflejando tareas e implicados
+* muy mal: [Típico cronograma de una mental secuencial](https://drive.google.com/file/d/11TVIGPEc0-bWG0zUK_voG0Mz0UuyEsfy/view?usp=sharing)
+* muy bien: [Ghant que promete un gran proyecto](https://drive.google.com/file/d/1vkiKzkRQ7we4UkBCnAYweAxUlE5G0wuY/view?usp=sharing)
+* [… y mejor añade paquetes de trabajo](https://drive.google.com/file/d/18XU0wKLsQRRONnLtUcy5YqNonTjrarl8/view?usp=sharing)
+### Gestiona el dinero como si fuera tuyo
+* Todos los ordenadores no valen 2500 euros
+* Intenta incluir material de investigación 
+* [Detalla y explica cada concepto](https://drive.google.com/file/d/15Y4vdvK6xo7N9TVGunTDhJeHk8xswiFn/view)
+
