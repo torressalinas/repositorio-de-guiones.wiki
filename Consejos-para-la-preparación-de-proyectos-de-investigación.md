@@ -61,11 +61,16 @@
 * 
 *
 ### Plan de Gestión de Datos
-
+* 
+*
 
 ## #Cuestiones específicas del Plan Nacional
-### Petición de contrato
-* Los proyectos del PN incluyen la opción 
+### Petición de contrato FPI
+* Desde el principio tienes que tener claro si quieres contar con un becario
+* Es fundamental que aparezca integrado en la planificación del proyecto, qué cuente con tareas asignadas dentro de los cronogramas y paquetes de trabajo y que se le asigne un trabajo nuclear dentro del proyecto
+* Recuerda, es un contrato de FORMACIÓN, tendrás que demostrar a) que tú, el equipo y la UGR tenéis capacidad de formar INVESTIGADORES y b) qué tienes un plan perfecto para conseguir un superinvestigador
+* Éstos son los criterios que se utilizan para conceder un contrato FPI [(ver criterios)](https://drive.google.com/file/d/1dnWUFskeP_1cyueq35XJ5-HnTHGkOuIQ/view?usp=sharing) [cortesía de D. Antonio Osuna]
+
 
 
 
