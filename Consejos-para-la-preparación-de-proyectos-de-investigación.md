@@ -1,4 +1,4 @@
-## ## Cuestiones generales 
+## #Cuestiones generales 
 
 ### ¿Qué tienes que demostrar en tu proyecto?
 * Detectar problemas y qué tienes buenas ideas
