@@ -96,13 +96,14 @@
 * [Cómo elaborar un proyecto en ciencias de la salud](https://www.esteve.org/capitulos/elaborar-proyecto-ciencias-la-salud/) (F Esteve)
 
 
-`Ten cuidado no acabes como [Coppola en Apocalysis Now](https://www.youtube.com/watch?v=G3L3QuFGXdE)`
+
 
 
 ****
 Historia del guión
 * Versión 1. 3 de Octubre de 2019. Presentada en: Preparación de propuestas de la convocatoria 2020 de Proyectos de Investigación del Plan Estatal. 27 de Noviembre 2020, Universidad de Granada, Vicerrectorado de Investigación y Transferencia. [(enlace)](https://digibug.ugr.es/handle/10481/57213)
 * Versión 2. 27 de Noviembre de 2020. Presentada en: Preparación de propuestas de la convocatoria 2020 de Proyectos de Investigación del Plan Estatal. 27 de Noviembre 2020, Universidad de Granada, Vicerrectorado de Investigación y Transferencia.
-
+****
+Ten cuidado no acabes como [Coppola en Apocalysis Now](https://www.youtube.com/watch?v=G3L3QuFGXdE)
 
 
