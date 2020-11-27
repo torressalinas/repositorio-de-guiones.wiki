@@ -7,28 +7,28 @@
 * recursos equipos
 * En definitiva combinación de un proceso creativo + gestión (NO es un paper!!)
 * Siéntete como Coppola, [vas a producir tu propia película](https://drive.google.com/file/d/1xwnaJUHdZPl4c4MyQZMa39-YZSujEvY3/view?usp=sharing)
-
+***
 ### Razones por las que quieres solicitar un proyecto
 * Consolidar una línea de investigación existente
 * Iniciar una línea de investigación 
 * Dotar de recursos económicos/materiales a mi equipo
 * Es una opción para la realización de tesis doctorales 
-
-
+***
 ## #Tener clara cuál es la contribución al área científica 
 ### Comprueba si se está financiando el tema: 
 * Chequea títulos financiados en otras convocatorias, comprobarás se existe interés político/social por el tema 
 * Dale un repaso a la base de datos proyectos europeos Cordis. Te puede ayudar incluso a tomar ideas y enfocarlas
-
+***
 ### Elige un tema científicamente relevante y activo
 * Por ejemplo realiza una búsqueda en Web of Science o Scopus. Verifica si existen artículos altamente citados o hot papers
 * Utiliza las informaciones anteriores para justificar el proyecto
-
+***
 ## #No te olvides nunca de los evaluadores
 ### Los evaluadores no siempre son expertos de tu área
 * Ayúdales a ver el valor de la propuesta
 * Preguntáte: ¿Cuánto minutos le debe dedicar un experto a mí propuesta para entenderla y valorarla?
-### Emplea un lenguaje no altamente especializado
+* Emplea un lenguaje no altamente especializado
+***
 ### Proyecto visualmente atractivo
 * ¿Puede entender el proyecto sin leerlo?  intenta reforzar con diagramas, esquemas, fotografías, … Elementos que deberías resumir visualmente:
 * Diagrama resumen de objetivos: [Ejemplo de un esquema de objetivos](https://drive.google.com/file/d/1T-Ldbt8Z_QRX96rTr2TDZOgv8AT6i2Ae/view?usp=sharing), [Ejemplo objetivos + paquetes de trabajo](https://drive.google.com/file/d/1aJtoeAT3m9lT7waRVta_MaqqNVUReRBU/view?usp=sharing)
@@ -41,10 +41,12 @@
 * Refuerza bien tus publicaciones y las equipo sobre el tema
 * [Presume de tu equipo de investigación con un resumen](https://drive.google.com/file/d/1fpdUYL5OLY0hNX-nwSXCtCbzxdHbM5OZ/view?usp=sharing)
 * [… o utiliza un mapa](https://drive.google.com/file/d/1MgfUL7jr8mlWRhOXVrL_hfjUVojaDxL0/view?usp=sharing)
+***
 ### Cronograma preciso, reflejando tareas e implicados
 * muy mal: [Típico cronograma de una mental secuencial](https://drive.google.com/file/d/11TVIGPEc0-bWG0zUK_voG0Mz0UuyEsfy/view?usp=sharing)
 * muy bien: [Ghant que promete un gran proyecto](https://drive.google.com/file/d/1vkiKzkRQ7we4UkBCnAYweAxUlE5G0wuY/view?usp=sharing)
 * [… y mejor añade paquetes de trabajo](https://drive.google.com/file/d/18XU0wKLsQRRONnLtUcy5YqNonTjrarl8/view?usp=sharing)
+***
 ### Gestiona el dinero como si fuera tuyo
 * Todos los ordenadores no valen 2500 euros
 * Intenta incluir material de investigación 
@@ -58,11 +60,11 @@
 * Otra opción muy interesante son los repositorios de proyectos de ZENODO
 * Resultados en forma de plataformas
 * [Dale un vistazo a nuestro curso sobre planes de difusión](https://zenodo.org/record/1443340#.XZcGJEYzaMp)
-
+***
 ### Plan de Contingencia
 * Reflexiona seriamente de los puntos débiles de tu proyecto
 * Una vez detec
-
+***
 ### Plan de Gestión de Datos
 * Es fundamental incorporarlo a tus proyectos
 * [Esta guía de los proyectos europeos](https://ec.europa.eu/research/participants/data/ref/h2020/grants_manual/hi/oa_pilot/h2020-hi-oa-data-mgt_en.pdf) te ayudará a entenderlo (Página 7. Data Summary)
