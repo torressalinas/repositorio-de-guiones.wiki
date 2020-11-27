@@ -57,9 +57,10 @@
 * [… y mejor añade paquetes de trabajo](https://drive.google.com/file/d/18XU0wKLsQRRONnLtUcy5YqNonTjrarl8/view?usp=sharing)
 
 ### Gestiona el dinero como si fuera tuyo
-* Todos los ordenadores no valen 2500 euros
-* Intenta incluir material de investigación 
-* [Detalla y explica cada concepto](https://drive.google.com/file/d/15Y4vdvK6xo7N9TVGunTDhJeHk8xswiFn/view)
+* Todos los ordenadores no valen 2500 euros. [ejemplo justificación inventariable](https://github.com/torressalinas/repositorio-de-guiones/blob/master/ordenador.PNG)
+* Intenta incluir material y equipamiento científico y de investigación, parece evidentemente. 
+* [Detalla y explica cada concepto](https://drive.google.com/file/d/15Y4vdvK6xo7N9TVGunTDhJeHk8xswiFn/view). 
+* [Más ejemplos de como elaborar un presupuesto](https://github.com/torressalinas/repositorio-de-guiones/blob/master/ejemplosjustifacion.PNG)
 ***
 ## #Tenemos un plan 
 ### Plan de Difusión
