@@ -54,15 +54,21 @@
 ### Plan de Difusión
 * Préstale más caso a tu plan de difusión
 * Páginas web tipo proyectos europeos
+* Acceso abierto a las publicaciones marcado y subrayado, indícalo específicamente incluyendo repositorios (DIGIGUG, ZENODO)
+* Otra opción muy interesante son los repositorios de proyectos de ZENODO
 * Resultados en forma de plataformas
 * [Dale un vistazo a nuestro curso sobre planes de difusión](https://zenodo.org/record/1443340#.XZcGJEYzaMp)
 
 ### Plan de Contingencia
-* 
-*
+* Reflexiona seriamente de los puntos débiles de tu proyecto
+* Una vez detec
+
 ### Plan de Gestión de Datos
-* 
-*
+* Es fundamental incorporarlo a tus proyectos
+* [Esta guía de los proyectos europeos](https://ec.europa.eu/research/participants/data/ref/h2020/grants_manual/hi/oa_pilot/h2020-hi-oa-data-mgt_en.pdf) te ayudará a entenderlo (Página 7. Data Summary)
+* Decide qué datos puedes compartir de tu proyecto
+* Habilita espacios de descargas en la web de tu proyecto o bien....
+* utiliza un repositorio como [Figshare](https://figshare.com/). [Mira este ejemplo de un proyecto] (https://figshare.com/projects/Automatic_3D_behaviour_analysis_for_confined_animals/14525) con diferentes tipos de datos 
 
 ## #Cuestiones específicas del Plan Nacional
 ### Petición de contrato FPI
@@ -80,7 +86,7 @@
 * [Cómo elaborar un proyecto en ciencias de la salud](https://www.esteve.org/capitulos/elaborar-proyecto-ciencias-la-salud/) (F Esteve)
 
 * Te cuidado no acabes como [Coppola en Apocalysis Now](https://www.youtube.com/watch?v=G3L3QuFGXdE)
-
+* Historia de la charla
 
 
 
