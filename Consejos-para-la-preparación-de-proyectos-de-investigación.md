@@ -1,3 +1,5 @@
+![](https://github.com/torressalinas/repositorio-de-guiones/blob/master/Coppola.jpg)
+
 ## #Cuestiones generales 
 
 ### ¿Qué tienes que demostrar en tu proyecto?
