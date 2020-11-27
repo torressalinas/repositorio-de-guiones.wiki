@@ -6,32 +6,34 @@
 ## #Cuestiones generales 
 
 ### ¿Qué tienes que demostrar en tu proyecto?
-* El IP cómo productor no como un actor secundario: siéntete como Coppola, [vas a producir tu propia película](https://drive.google.com/file/d/1xwnaJUHdZPl4c4MyQZMa39-YZSujEvY3/view?usp=sharing)
-* Detectar problemas y qué tienes buenas ideas
-* Eres capaz de trazar un planes y ver caminos
-* Capacidad para coordinador equipo (personas, talento, ...)
-* recursos equipos
-* En definitiva combinación de un proceso creativo + gestión (NO es un paper!!)
+* Cuando eres IP te pareces más a un productor que a un actor de reparto (NO es un paper!!)
+* Siéntete como Coppola, [vas a producir tu propia película](https://drive.google.com/file/d/1xwnaJUHdZPl4c4MyQZMa39-YZSujEvY3/view?usp=sharing)
+* Tienes que demostrar: identificas problemas [sociales] y qué tienes buenas soluciones
+* Tienes que demostrar: eres capaz de trazar un plan complejo y de exponerlo
+* Tienes que demostrar: tienes capacidad para coordinar equipos y personas (personas, talento, ...)
+* Tienes que demostrar: cuentas con capital simbólico (papers) y capital social (red científica)
+* En definitiva: creatividad + gestión 
 
-
-### Razones por las que quieres solicitar un proyecto
+### ¿Porqué quieres solicitar un proyecto? 
 * Consolidar una línea de investigación existente
 * Iniciar una línea de investigación 
 * Dotar de recursos económicos/materiales a mi equipo
-* Es una opción para la realización de tesis doctorales 
+* Es una opción para la realización de tesis doctorales
+* Iniciar mi carrera investigadora senior 
 ***
 ## #Tener clara cuál es la contribución al área científica 
 ### Comprueba si se está financiando el tema: 
 * Chequea títulos financiados en otras convocatorias, comprobarás se existe interés político/social por el tema 
 * Dale un repaso a la base de datos proyectos europeos Cordis. Te puede ayudar incluso a tomar ideas y enfocarlas
+* [Ejemplo en Cordis del frente de las altmetricas](https://cordis.europa.eu/search?q=%27altmetrics%27&p=1&num=10&srt=Relevance:decreasing)
 
 ### Elige un tema científicamente relevante y activo
 * Por ejemplo realiza una búsqueda en Web of Science o Scopus. Verifica si existen artículos altamente citados o hot papers
-* Utiliza las informaciones anteriores para justificar el proyecto
+* Utiliza las informaciones anteriores (interés europeo + interés comunidad científica) para justificar el proyecto
 ***
 ## #No te olvides nunca de los evaluadores
 ### Los evaluadores no siempre son expertos de tu área
-* Ayúdales a ver el valor de la propuesta
+* Ayúdales a ver el valor de la propuesta, se solidario con ellos
 * Preguntáte: ¿Cuánto minutos le debe dedicar un experto a mí propuesta para entenderla y valorarla?
 * Emplea un lenguaje no altamente especializado
 
@@ -55,6 +57,7 @@
 * muy mal: [Típico cronograma de una mental secuencial](https://drive.google.com/file/d/11TVIGPEc0-bWG0zUK_voG0Mz0UuyEsfy/view?usp=sharing)
 * muy bien: [Ghant que promete un gran proyecto](https://drive.google.com/file/d/1vkiKzkRQ7we4UkBCnAYweAxUlE5G0wuY/view?usp=sharing)
 * [… y mejor añade paquetes de trabajo](https://drive.google.com/file/d/18XU0wKLsQRRONnLtUcy5YqNonTjrarl8/view?usp=sharing)
+* Así vinculo mis paquetes a mi crono: [packages](https://github.com/torressalinas/repositorio-de-guiones/blob/master/Paquetes1.PNG), [crono](https://github.com/torressalinas/repositorio-de-guiones/blob/master/Paquetes2.PNG)
 
 ### Gestiona el dinero como si fuera tuyo
 * Todos los ordenadores no valen 2500 euros. [ejemplo justificación inventariable](https://github.com/torressalinas/repositorio-de-guiones/blob/master/ordenador.PNG)
@@ -65,15 +68,11 @@
 ## #Tenemos un plan 
 ### Plan de Difusión
 * Préstale más caso a tu plan de difusión
-* Páginas web tipo proyectos europeos
-* Acceso abierto a las publicaciones marcado y subrayado, indícalo específicamente incluyendo repositorios (DIGIGUG, ZENODO)
-* Otra opción muy interesante son los repositorios de proyectos de ZENODO
+* Bichea páginas web tipo proyectos europeos
+* Acceso abierto a las publicaciones marcado y subrayado, indícalo específicamente incluyendo repositorios (DIGIBUG, ZENODO)
+* Otra opción muy interesante las comunidades de ZENODO. [Proyecto Concha](https://zenodo.org/communities/concha/?page=1&size=20)
 * Resultados en forma de plataformas
 * [Dale un vistazo a nuestro curso sobre planes de difusión](https://zenodo.org/record/1443340#.XZcGJEYzaMp)
-
-### Plan de Contingencia
-* Reflexiona seriamente de los puntos débiles de tu proyecto
-* Una vez detec
 
 ### Plan de Gestión de Datos
 * Es fundamental incorporarlo a tus proyectos
