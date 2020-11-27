@@ -1,3 +1,5 @@
+# Cuestiones generales
+
 ## #**Introducción**
 
 ### ¿Qué tienes que demostrar en tu proyecto?
@@ -13,6 +15,7 @@
 * Iniciar una línea de investigación 
 * Dotar de recursos económicos/materiales a mi equipo
 * Es una opción para la realización de tesis doctorales 
+
 
 ## #Tener clara cuál es la contribución al área científica 
 ### Comprueba si se está financiando el tema: 
@@ -55,6 +58,9 @@
 * Páginas web tipo proyectos europeos
 * Resultados en forma de plataformas
 * [Dale un vistazo a nuestro curso sobre planes de difusión](https://zenodo.org/record/1443340#.XZcGJEYzaMp)
+
+# Cuestiones específicas del Plan Nacional
+
 
 ## #Un par de referencias 
 * [¿Cómo elaborar y redactar un proyecto de investigación en Ciencias de la Computación e Informática?](https://drive.google.com/file/d/1oNMQCkRS1OWTf49thIDIIX28_NQ4nbZL/view?usp=sharing) (Francisco Herrera)
