@@ -3,12 +3,13 @@
 ## #Cuestiones generales 
 
 ### ¿Qué tienes que demostrar en tu proyecto?
+* El IP cómo productor no como un actor secundario: siéntete como Coppola, [vas a producir tu propia película](https://drive.google.com/file/d/1xwnaJUHdZPl4c4MyQZMa39-YZSujEvY3/view?usp=sharing)
 * Detectar problemas y qué tienes buenas ideas
 * Eres capaz de trazar un planes y ver caminos
 * Capacidad para coordinador equipo (personas, talento, ...)
 * recursos equipos
 * En definitiva combinación de un proceso creativo + gestión (NO es un paper!!)
-* Siéntete como Coppola, [vas a producir tu propia película](https://drive.google.com/file/d/1xwnaJUHdZPl4c4MyQZMa39-YZSujEvY3/view?usp=sharing)
+
 
 ### Razones por las que quieres solicitar un proyecto
 * Consolidar una línea de investigación existente
