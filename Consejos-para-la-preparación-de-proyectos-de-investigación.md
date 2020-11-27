@@ -68,7 +68,7 @@
 * [Esta guía de los proyectos europeos](https://ec.europa.eu/research/participants/data/ref/h2020/grants_manual/hi/oa_pilot/h2020-hi-oa-data-mgt_en.pdf) te ayudará a entenderlo (Página 7. Data Summary)
 * Decide qué datos puedes compartir de tu proyecto
 * Habilita espacios de descargas en la web de tu proyecto o bien....
-* utiliza un repositorio como [Figshare](https://figshare.com/). [Mira este ejemplo de un proyecto] (https://figshare.com/projects/Automatic_3D_behaviour_analysis_for_confined_animals/14525) con diferentes tipos de datos 
+* utiliza un repositorio como [Figshare](https://figshare.com/). [Mira este ejemplo de un proyecto](https://figshare.com/projects/Automatic_3D_behaviour_analysis_for_confined_animals/14525) con diferentes tipos de datos 
 
 ## #Cuestiones específicas del Plan Nacional
 ### Petición de contrato FPI
