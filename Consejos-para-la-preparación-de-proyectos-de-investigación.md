@@ -1,7 +1,5 @@
 # Cuestiones generales
 
-## #**Introducción**
-
 ### ¿Qué tienes que demostrar en tu proyecto?
 * Detectar problemas y qué tienes buenas ideas
 * Eres capaz de trazar un planes y ver caminos
@@ -52,14 +50,24 @@
 * Intenta incluir material de investigación 
 * [Detalla y explica cada concepto](https://drive.google.com/file/d/15Y4vdvK6xo7N9TVGunTDhJeHk8xswiFn/view)
 
-
-## #Muestra que quieres contribuir a la sociedad y difundir 
+## #Tenemos un plan 
+### Plan de Difusión
 * Préstale más caso a tu plan de difusión
 * Páginas web tipo proyectos europeos
 * Resultados en forma de plataformas
 * [Dale un vistazo a nuestro curso sobre planes de difusión](https://zenodo.org/record/1443340#.XZcGJEYzaMp)
 
-# Cuestiones específicas del Plan Nacional
+### Plan de Contingencia
+* 
+*
+### Plan de Gestión de Datos
+
+
+## #Cuestiones específicas del Plan Nacional
+### Petición de contrato
+* Los proyectos del PN incluyen la opción 
+
+
 
 
 ## #Un par de referencias 
