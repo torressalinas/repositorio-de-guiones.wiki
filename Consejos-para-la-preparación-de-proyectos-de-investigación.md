@@ -44,7 +44,8 @@
 ***
 ## #Ofrecer sensación de una planificación absoluta y precisa
 ### ¿Puedo satisfacer realmente los objetivos?
-* Refuerza bien tus publicaciones y las equipo sobre el tema
+* Refuerza bien tus publicaciones y las equipo sobre el tema. 
+* [Ejemplo párrafo defensa](https://github.com/torressalinas/repositorio-de-guiones/blob/master/P%C3%A1rrafodefensapublicanciones.PNG). [Ejemplo defensa en la bibliografía)(https://github.com/torressalinas/repositorio-de-guiones/blob/master/ejemplodefensabibliografia.PNG)
 * Selecciona con criterios objetivos a tu equipo, determina su función, justifica su participación. 
 * [Cómo IP debe ser el centro del proyecto](https://github.com/torressalinas/repositorio-de-guiones/blob/master/RedCoautores.PNG). Utiliza tus coautores
 * [Presume de tu equipo de investigación con un resumen](https://drive.google.com/file/d/1fpdUYL5OLY0hNX-nwSXCtCbzxdHbM5OZ/view?usp=sharing)
