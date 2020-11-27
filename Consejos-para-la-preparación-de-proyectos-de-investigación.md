@@ -12,7 +12,7 @@
 * Tienes que demostrar: eres capaz de trazar un plan complejo y de exponerlo
 * Tienes que demostrar: tienes capacidad para coordinar equipos y personas (personas, talento, ...)
 * Tienes que demostrar: cuentas con capital simbólico (papers) y capital social (red científica)
-* En definitiva: creatividad + gestión 
+* En definitiva es un mix: creatividad + gestión 
 
 ### ¿Porqué quieres solicitar un proyecto? 
 * Consolidar una línea de investigación existente
@@ -46,7 +46,7 @@
 ***
 ## #Ofrecer sensación de una planificación absoluta y precisa
 ### ¿Puedo satisfacer realmente los objetivos?
-* Refuerza bien tus publicaciones y las equipo sobre el tema. 
+* Refuerza bien tus publicaciones y las del equipo sobre el tema. 
 * [Ejemplo párrafo defensa](https://github.com/torressalinas/repositorio-de-guiones/blob/master/P%C3%A1rrafodefensapublicanciones.PNG). [Ejemplo defensa en la bibliografía](https://github.com/torressalinas/repositorio-de-guiones/blob/master/ejemplodefensabibliografia.PNG)
 * Selecciona con criterios objetivos a tu equipo, determina su función, justifica su participación. 
 * [Cómo IP debe ser el centro del proyecto](https://github.com/torressalinas/repositorio-de-guiones/blob/master/RedCoautores.PNG). Utiliza tus coautores
@@ -54,20 +54,20 @@
 * [… o utiliza un mapa](https://drive.google.com/file/d/1MgfUL7jr8mlWRhOXVrL_hfjUVojaDxL0/view?usp=sharing)
 
 ### Cronograma preciso, reflejando tareas e implicados
-* muy mal: [Típico cronograma de una mental secuencial](https://drive.google.com/file/d/11TVIGPEc0-bWG0zUK_voG0Mz0UuyEsfy/view?usp=sharing)
+* muy mal: [Típico cronograma de un cerebro sencillo de carácter secuencial](https://drive.google.com/file/d/11TVIGPEc0-bWG0zUK_voG0Mz0UuyEsfy/view?usp=sharing)
 * muy bien: [Ghant que promete un gran proyecto](https://drive.google.com/file/d/1vkiKzkRQ7we4UkBCnAYweAxUlE5G0wuY/view?usp=sharing)
 * [… y mejor añade paquetes de trabajo](https://drive.google.com/file/d/18XU0wKLsQRRONnLtUcy5YqNonTjrarl8/view?usp=sharing)
 * Así vinculo mis paquetes a mi crono: [packages](https://github.com/torressalinas/repositorio-de-guiones/blob/master/Paquetes1.PNG), [crono](https://github.com/torressalinas/repositorio-de-guiones/blob/master/Paquetes2.PNG)
 
 ### Gestiona el dinero como si fuera tuyo
 * Todos los ordenadores no valen 2500 euros. [ejemplo justificación inventariable](https://github.com/torressalinas/repositorio-de-guiones/blob/master/ordenador.PNG)
-* Intenta incluir material y equipamiento científico y de investigación, parece evidentemente. 
+* Intenta incluir material y equipamiento científico y de investigación, parece evidentemente pero se compran muchas tonterías 
 * [Detalla y explica cada concepto](https://drive.google.com/file/d/15Y4vdvK6xo7N9TVGunTDhJeHk8xswiFn/view). 
 * [Más ejemplos de como elaborar un presupuesto](https://github.com/torressalinas/repositorio-de-guiones/blob/master/ejemplosjustifacion.PNG)
 ***
 ## #Tenemos un plan 
 ### Plan de Difusión
-* Préstale más caso a tu plan de difusión
+* Préstale más caso a tu plan de difusión (no sólo científico)
 * Bichea páginas web tipo proyectos europeos
 * Acceso abierto a las publicaciones marcado y subrayado, indícalo específicamente incluyendo repositorios (DIGIBUG, ZENODO)
 * Otra opción muy interesante las comunidades de ZENODO. [Proyecto Concha](https://zenodo.org/communities/concha/?page=1&size=20)
@@ -79,7 +79,7 @@
 * [Esta guía de los proyectos europeos](https://ec.europa.eu/research/participants/data/ref/h2020/grants_manual/hi/oa_pilot/h2020-hi-oa-data-mgt_en.pdf) te ayudará a entenderlo (Página 7. Data Summary)
 * Decide qué datos puedes compartir de tu proyecto
 * Habilita espacios de descargas en la web de tu proyecto o bien....
-* utiliza un repositorio como [Figshare](https://figshare.com/). [Mira este ejemplo de un proyecto](https://figshare.com/projects/Automatic_3D_behaviour_analysis_for_confined_animals/14525) con diferentes tipos de datos 
+* utiliza un repositorio como [Figshare](https://figshare.com/) o también como [Github](https://github.com/) [Mira este ejemplo de un proyecto](https://figshare.com/projects/Automatic_3D_behaviour_analysis_for_confined_animals/14525) con diferentes tipos de datos 
 ***
 ## #Cuestiones específicas del Plan Nacional
 ### Petición de contrato FPI
