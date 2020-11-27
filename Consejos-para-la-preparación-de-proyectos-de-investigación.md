@@ -45,7 +45,8 @@
 ## #Ofrecer sensación de una planificación absoluta y precisa
 ### ¿Puedo satisfacer realmente los objetivos?
 * Refuerza bien tus publicaciones y las equipo sobre el tema
-* Selecciona con criterios objetivos a tu equipo, determina su función, justifica su participación. [Cómo IP debe ser el centro del proyecto](https://github.com/torressalinas/repositorio-de-guiones/blob/master/RedCoautores.PNG)
+* Selecciona con criterios objetivos a tu equipo, determina su función, justifica su participación. 
+* [Cómo IP debe ser el centro del proyecto](https://github.com/torressalinas/repositorio-de-guiones/blob/master/RedCoautores.PNG). Utiliza tus coautores
 * [Presume de tu equipo de investigación con un resumen](https://drive.google.com/file/d/1fpdUYL5OLY0hNX-nwSXCtCbzxdHbM5OZ/view?usp=sharing)
 * [… o utiliza un mapa](https://drive.google.com/file/d/1MgfUL7jr8mlWRhOXVrL_hfjUVojaDxL0/view?usp=sharing)
 
