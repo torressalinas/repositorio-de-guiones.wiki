@@ -10,6 +10,8 @@ El objetivo de toda revisión sistemática de la literatura es identificar, eval
 
 ***
 ## #Bibliometrix
+### Manual de referencia
+* Para los dos siguientes apartados [utilizaremos este pequeño manual](https://zenodo.org/record/4327614#.X9o5rdhKhEY)
 
 ### Introducción y primeros pasos
 * Características generales
