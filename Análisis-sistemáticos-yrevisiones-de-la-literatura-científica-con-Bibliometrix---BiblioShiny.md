@@ -37,10 +37,19 @@
 * Quiero revisar la literatura científica internacional más reciente sobre altmétricas
 * Buscaré en la base de datos Web of Science Core Collection (recuerda que cada base de datos es un universo diferente)
 * Define bien los parámetros de búsqueda: palabras, índice de citas, período cronológico,..
-* Esta es mi búsqueda: TOPIC: (altmetrics), Timespan: Last 5 years. Indexes: SCI-EXPANDED, SSCI, A&HCI, CCR-EXPANDED, IC.
+* Ésta es mi búsqueda: TOPIC: (altmetrics), Timespan: Last 5 years. Indexes: SCI-EXPANDED, SSCI, A&HCI, CCR-EXPANDED, IC.
 * La Web of Science me devuelve a 16/12/2020 un total de 429 registros
 
+### Paso 2: Descargo mis registros 
+* Seleccionamos exportar - other files format 
+* A continuación seleccionar: Full records and cited references y Plain Text
+* Lo guardamos en nuestro escritorio con el nombre 'Altmetrics'
 
+### Paso 3: Cargo mis registros en Biblometrix - Biblioshiny
+* Recuerda [en este manual](https://zenodo.org/record/4327614#.X9o5rdhKhEY) te explicamos como instalarlo
+* Ejecutamos R-Studio en nuestro PC
+* Escribe los comandos básicos en la consola de r-studio: Library(bibliometrix) y biblioshiny()
+* Verás que biblioshiny se te abre en una pestaña del nav
 
 
 ****
