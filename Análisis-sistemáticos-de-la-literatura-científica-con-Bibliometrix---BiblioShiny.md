@@ -1,4 +1,4 @@
-![](https://github.com/torressalinas/repositorio-de-guiones/blob/master/scan0271-short3vii-small-web-copy_1.png)
+![](https://github.com/torressalinas/repositorio-de-guiones/blob/master/scan2.PNG)
 ## #Introducción básica a los análisis sistemáticos
 ### Subepígrafe 1.1.
 * List 1
