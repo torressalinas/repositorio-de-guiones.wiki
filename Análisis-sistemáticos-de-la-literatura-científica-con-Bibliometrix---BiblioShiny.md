@@ -5,8 +5,8 @@ El objetivo de toda revisión sistemática de la literatura es identificar, eval
 ### Subepígrafe 1.1.
 * Definición de 
 * Tipos de revisiones: [Revisión / estado de la cuestión, revisiones sistemáticas y metanálisis.](https://github.com/torressalinas/repositorio-de-guiones/blob/master/RA1.PNG) [fuente](https://libguides.uwf.edu/c.php?g=215270&p=3955780) 
-* List 3
-* List 4
+* Fases de una revisión sistemática
+* Ejemplos de Flujo de trabajo: [Robles, 2013](https://www.researchgate.net/figure/Figura-1-Diagrama-de-flujo-de-la-revision-sistematica-realizada_fig1_268811454)
 
 ***
 ## #epigrafe general 2
