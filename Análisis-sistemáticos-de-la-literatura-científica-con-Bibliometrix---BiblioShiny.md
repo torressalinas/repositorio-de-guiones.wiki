@@ -4,7 +4,7 @@ El objetivo de toda revisión sistemática de la literatura es identificar, eval
 ## #Introducción básica a los análisis sistemáticos
 ### Subepígrafe 1.1.
 * Definición de 
-* Tipos de revisiones: [Revisión / estado de la cuestión, revisiones sistemáticas y metanálisis](https://github.com/torressalinas/repositorio-de-guiones/blob/master/RA1.PNG) [fuente] (https://libguides.uwf.edu/c.php?g=215270&p=3955780) 
+* Tipos de revisiones: [Revisión / estado de la cuestión, revisiones sistemáticas y metanálisis.](https://github.com/torressalinas/repositorio-de-guiones/blob/master/RA1.PNG) [fuente](https://libguides.uwf.edu/c.php?g=215270&p=3955780) 
 * List 3
 * List 4
 
