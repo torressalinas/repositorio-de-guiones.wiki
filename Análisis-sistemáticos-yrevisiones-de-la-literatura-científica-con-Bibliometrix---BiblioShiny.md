@@ -45,11 +45,27 @@
 * A continuación seleccionar: Full records and cited references y Plain Text
 * Lo guardamos en nuestro escritorio con el nombre 'Altmetrics'
 
-### Paso 3: Cargo mis registros en Biblometrix - Biblioshiny
+### Paso 3: Arrancamos Bibliometrix - Biblioshiny
 * Recuerda [en este manual](https://zenodo.org/record/4327614#.X9o5rdhKhEY) te explicamos como instalarlo
 * Ejecutamos R-Studio en nuestro PC
 * Escribe los comandos básicos en la consola de r-studio: Library(bibliometrix) y biblioshiny()
-* Verás que biblioshiny se te abre en una pestaña del nav
+* Verás que biblioshiny se te abre en una pestaña del navegador
+
+### Paso 4: Cargamos los datos en biblioshiny
+* Nos vamos a la pestaña Import Load
+* En el menú de la izquierda seleccionamos Import Raw Files, la base de datos (web of science) y el formato (plain text)
+* Seleccionamos el archivo, una cargado pulsamos start
+* Verifica en conversion results que todo ha ido bien
+* En la pestaña Filter y Dataset ya podemos ver algunas cositas de nuestro dataset a nivel general
+* YA PODEMOS PONERNOS A TRABAJAR
+
+### Paso 5: Analizando Fuentes, Autores y Documentos
+* 
+* 
+* 
+* 
+* 
+### Paso 5: Analizando las estructuras
 
 
 ****
