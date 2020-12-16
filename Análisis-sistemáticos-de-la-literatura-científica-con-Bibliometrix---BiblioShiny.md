@@ -1,4 +1,5 @@
 El objetivo de toda revisión sistemática de la literatura es identificar, evaluar, interpretar y resumir todas las investigaciones existentes y relevantes en un tema de interés particular. De esta forma el investigador tendrá una visión clara sobre un tema científico, un aspecto fundamental para realizar contribuciones científicas de interés. Uno de los problemas principales de los AS es el gran volumen de publicaciones que hacen difícil su lectura y análisis, por ello es necesario utilizar software de apoyo. En nuestro curso introduciremos al uso del software Bibliometrix a través de BiblioShiny APP para realizar AS de la literatura científica efectivas, especialmente en el caso de nuestra tesis.
+
 ![](https://github.com/torressalinas/repositorio-de-guiones/blob/master/scan2.PNG)
 ## #Introducción básica a los análisis sistemáticos
 ### Subepígrafe 1.1.
