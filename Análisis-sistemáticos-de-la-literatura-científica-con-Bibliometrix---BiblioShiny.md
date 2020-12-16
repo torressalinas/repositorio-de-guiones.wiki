@@ -2,19 +2,31 @@ El objetivo de toda revisión sistemática de la literatura es identificar, eval
 
 ![](https://github.com/torressalinas/repositorio-de-guiones/blob/master/scan2.PNG)
 ## #Introducción básica a los análisis sistemáticos
-### Subepígrafe 1.1.
+### Algunas nociones generales
 * Definición de 
 * Tipos de revisiones: [Revisión / estado de la cuestión, revisiones sistemáticas y metanálisis.](https://github.com/torressalinas/repositorio-de-guiones/blob/master/RA1.PNG) [fuente](https://libguides.uwf.edu/c.php?g=215270&p=3955780) 
 * Fases de una revisión sistemática
-* Ejemplos de Flujo de trabajo: [Robles, 2013](https://www.researchgate.net/figure/Figura-1-Diagrama-de-flujo-de-la-revision-sistematica-realizada_fig1_268811454)
+* Ejemplos de Flujo de trabajo: [(Robles, 2013)](https://www.researchgate.net/figure/Figura-1-Diagrama-de-flujo-de-la-revision-sistematica-realizada_fig1_268811454)
 
 ***
-## #epigrafe general 2
-### Subepígrafe 2.1.
-* List 1
-* List 2
-* List 3
-* List 4
+## #Bibliometrix
+
+### Introducción y primeros pasos
+* Características generales
+* Los creadores
+* Tipos y niveles de análisis
+* Niveles estructurales
+* Instalación de Biblioshiny App
+
+### Descarga y carga de referencias
+* Formatos bibliográficos
+* Descarga de bases de datos
+* Carga de datos en Biblioshiny APp
+
+
+
+
+
 
 ****
 Historia del guión
