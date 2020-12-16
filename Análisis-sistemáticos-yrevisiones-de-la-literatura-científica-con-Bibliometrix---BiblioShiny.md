@@ -32,13 +32,14 @@
 * Descarga de bases de datos
 * Carga de datos en Biblioshiny APp
 ***
-## #Ejemplos prácticos
+## #Caso práctico paso a paso
+### Paso 1: Defino sobre que quiero buscar y la base de datos
+* Quiero revisar la literatura científica internacional más reciente sobre altmétricas
+* Buscaré en la base de datos Web of Science Core Collection (recuerda que cada base de datos es un universo diferente)
+* Define bien los parámetros de búsqueda: palabras, índice de citas, período cronológico,..
+* Esta es mi búsqueda: TOPIC: (altmetrics), Timespan: Last 5 years. Indexes: SCI-EXPANDED, SSCI, A&HCI, CCR-EXPANDED, IC.
+* La Web of Science me devuelve a 16/12/2020 un total de 429 registros
 
-### Manual de referencia
-* Para los dos siguientes apartados
-
-### Manual de referencia
-* 1) Descargamos 
 
 
 
