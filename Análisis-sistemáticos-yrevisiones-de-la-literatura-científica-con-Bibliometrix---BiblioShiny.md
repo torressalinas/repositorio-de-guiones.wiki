@@ -7,7 +7,6 @@
 
 ## #Introducción básica a los análisis sistemáticos
 ### Algunas nociones generales
-* Definición de 
 * Tipos de revisiones: [Revisión / estado de la cuestión, revisiones sistemáticas y metanálisis.](https://github.com/torressalinas/repositorio-de-guiones/blob/master/RA1.PNG) [fuente](https://libguides.uwf.edu/c.php?g=215270&p=3955780) 
 * Fases de una revisión sistemática
 * Ejemplos de Flujo de trabajo: [(Robles, 2013)](https://www.researchgate.net/figure/Figura-1-Diagrama-de-flujo-de-la-revision-sistematica-realizada_fig1_268811454)
