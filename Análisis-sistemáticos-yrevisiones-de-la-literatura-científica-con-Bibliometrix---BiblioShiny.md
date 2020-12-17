@@ -18,6 +18,7 @@
 
 ### ¿Cómo me puede bibliometrix ayudar en mi tesis?
 * Tener un visión general de la literatura, me ayuda a familiarizarme
+* Identificar el core de una literatura con técnicas objetivas. [Véase este paper del uso de la biblometría en las revisiones](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8481746)
 * Realizar un estado de la cuestión e incluso un first paper 
 * OJO no sustituye a la lectura de los documentos
 * Nos es para realizar anotaciones
