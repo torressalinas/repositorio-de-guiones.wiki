@@ -19,6 +19,7 @@
 ### ¿Cómo me puede ayudar en mi tesis?
 * Tener un visión general de la literatura
 * Realizar un estado de la cuestión 
+* 
 
 ### Introducción y primeros pasos
 * Características generales
@@ -56,17 +57,23 @@
 * En el menú de la izquierda seleccionamos Import Raw Files, la base de datos (web of science) y el formato (plain text)
 * Seleccionamos el archivo, una cargado pulsamos start
 * Verifica en conversión results que todo ha ido bien
-* La pestaña Filter es interesante no permite trabajar con determinados registros en función de tipo documental, citas o año
-* La pestaña Dataset nos ofrece un primer report y visión cuantitativa de las referencias
+* La pestaña 'Filter'** (mola mucho) es interesante no permite trabajar con determinados registros en función de tipo documental, citas o año 
+* La pestaña 'Dataset' nos ofrece un primer report y visión cuantitativa de las referencias
 * YA PODEMOS PONERNOS A TRABAJAR
 
 ### Paso 5: Analizando Fuentes, Autores y Documentos
-* 
-* 
+* A continuación iremos señalando las opciones más interesantes desde el punto de vista de las revisiones
+* Pestaña 'Sources': 'Source Impact' en su vista de 'Table'
+* Pestaña 'Authors': todas las opciones del submenú 'Authors'
 * 
 * 
 * 
 ### Paso 5: Analizando las estructuras
+
+### Algunas cuestiones misceláneas
+* Puede trabajar con mi software de referencias bibliográficas > exportación BIBTEX
+
+
 
 
 ****
