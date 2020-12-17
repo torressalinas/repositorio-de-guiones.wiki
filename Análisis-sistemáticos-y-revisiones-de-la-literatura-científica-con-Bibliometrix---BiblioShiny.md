@@ -8,7 +8,7 @@
 ## #Introducción básica a los análisis sistemáticos
 ### Algunas nociones generales
 * Tipos de revisiones: [Revisión / estado de la cuestión, revisiones sistemáticas y metanálisis.](https://github.com/torressalinas/repositorio-de-guiones/blob/master/RA1.PNG) [fuente](https://libguides.uwf.edu/c.php?g=215270&p=3955780) 
-* Os recuerdo un poco: ]Protocolo PRISMA](https://fcsalud.ua.es/es/portal-de-investigacion/documentos/herramientas-para-la-busqueda-bibliografica/declaracion-prisma.pdf) y [Ejemplo flujo (Robles, 2013)](https://www.researchgate.net/figure/Figura-1-Diagrama-de-flujo-de-la-revision-sistematica-realizada_fig1_268811454)
+* Os recuerdo un poco: [Protocolo PRISMA](https://fcsalud.ua.es/es/portal-de-investigacion/documentos/herramientas-para-la-busqueda-bibliografica/declaracion-prisma.pdf) y [Ejemplo flujo (Robles, 2013)](https://www.researchgate.net/figure/Figura-1-Diagrama-de-flujo-de-la-revision-sistematica-realizada_fig1_268811454)
 * Tipos de software: gestión de referencias (ejm. Zotero), investigación cualitativa (ejm. Nvivo) o análisis cuantitativo / estructural (ejm. VoSviewer)
 ***
 ## #Bibliometrix
