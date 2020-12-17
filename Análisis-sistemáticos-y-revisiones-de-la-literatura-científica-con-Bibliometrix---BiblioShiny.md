@@ -20,7 +20,7 @@
 * Tener un visión general de la literatura, me ayuda a familiarizarme. Estado de la cuestión o first paper 
 * OJO no sustituye a la lectura de los documentos
 * No es un software para realizar anotaciones, se puede utilizar en combinación con otros
-* En definitiva creo que Bibiliometrix os puede ayudar a responder las [preguntas fundamentales de una revisión](https://github.com/torressalinas/repositorio-de-guiones/blob/master/Captura.PNG). [Fuente imagen](file:///C:/Users/34657/Desktop/GuiraoGoris.pdf)
+* En definitiva creo que Bibiliometrix os puede ayudar a responder las [preguntas fundamentales de una revisión](https://github.com/torressalinas/repositorio-de-guiones/blob/master/Captura.PNG). [Fuente imagen](https://www.researchgate.net/publication/281449479_Utilidad_y_tipos_de_revision_de_la_literatura)
 
 ### Introducción y primeros pasos
 * Características generales
