@@ -15,12 +15,12 @@
 ### Manual de referencia
 * Para los siguientes apartados [utilizaremos este pequeño manual](https://zenodo.org/record/4327614#.X9o5rdhKhEY)
 
-### ¿Cómo me puede bibliometrix ayudar en mi tesis?
-* Tener un visión general de la literatura, me ayuda a familiarizarme
-* Identificar el core de una literatura con técnicas objetivas. [Véase este paper del uso de la biblometría en las revisiones](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8481746)
-* Realizar un estado de la cuestión e incluso un first paper 
+### ¿Cómo me puede ayudar bibliometrix ayudar en mi tesis?
+* Identificar y explorar el core de una literatura con técnicas objetivas. [Véase este paper del uso de la biblometría en las revisiones](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8481746)
+* Tener un visión general de la literatura, me ayuda a familiarizarme. Estado de la cuestión o first paper 
 * OJO no sustituye a la lectura de los documentos
-* Nos es para realizar anotaciones
+* No es un software para realizar anotaciones, se puede utilizar en combinación con otros
+* En definitiva creo que Bibiliometrix os puede ayudar a responder las [preguntas fundamentales de una revisión](https://github.com/torressalinas/repositorio-de-guiones/blob/master/Captura.PNG). [Fuente imagen](file:///C:/Users/34657/Desktop/GuiraoGoris.pdf)
 
 ### Introducción y primeros pasos
 * Características generales
