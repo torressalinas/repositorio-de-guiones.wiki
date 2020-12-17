@@ -64,9 +64,9 @@
 ### Paso 5: Analizando Fuentes, Autores y Documentos
 * A continuación iremos señalando las opciones más interesantes desde el punto de vista de las revisiones
 * Pestaña 'Sources': 'Source Impact' en su vista de 'Table'
-* Pestaña 'Authors': todas las opciones del submenú 'Authors'
-* 
-* 
+* Pestaña 'Authors' > authors: todas las opciones del submenú 'Authors'
+* Pestaña 'Documents'> documents: 'Most Local Cited Documents' en su vista table
+* Pestaña 'Documents'> words: todas las opciones del submenú 'words'
 * 
 ### Paso 5: Analizando las estructuras
 
