@@ -51,12 +51,13 @@
 * Escribe los comandos básicos en la consola de r-studio: Library(bibliometrix) y biblioshiny()
 * Verás que biblioshiny se te abre en una pestaña del navegador
 
-### Paso 4: Cargamos los datos en biblioshiny
+### Paso 4: Cargar, filtrar y tener una visión general
 * Nos vamos a la pestaña Import Load
 * En el menú de la izquierda seleccionamos Import Raw Files, la base de datos (web of science) y el formato (plain text)
 * Seleccionamos el archivo, una cargado pulsamos start
-* Verifica en conversion results que todo ha ido bien
-* En la pestaña Filter y Dataset ya podemos ver algunas cositas de nuestro dataset a nivel general
+* Verifica en conversión results que todo ha ido bien
+* La pestaña Filter es interesante no permite trabajar con determinados registros en función de tipo documental, citas o año
+* La pestaña Dataset nos ofrece un primer report y visión cuantitativa de las referencias
 * YA PODEMOS PONERNOS A TRABAJAR
 
 ### Paso 5: Analizando Fuentes, Autores y Documentos
