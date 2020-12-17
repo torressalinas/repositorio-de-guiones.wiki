@@ -16,10 +16,11 @@
 ### Manual de referencia
 * Para los siguientes apartados [utilizaremos este pequeño manual](https://zenodo.org/record/4327614#.X9o5rdhKhEY)
 
-### ¿Cómo me puede ayudar en mi tesis?
-* Tener un visión general de la literatura
-* Realizar un estado de la cuestión 
-* 
+### ¿Cómo me puede bibliometrix ayudar en mi tesis?
+* Tener un visión general de la literatura, me ayuda a familiarizarme
+* Realizar un estado de la cuestión e incluso un first paper 
+* OJO no sustituye a la lectura de los documentos
+* Nos es para realizar anotaciones
 
 ### Introducción y primeros pasos
 * Características generales
