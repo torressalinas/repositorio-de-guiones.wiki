@@ -74,14 +74,11 @@
 * Señalamos las opciones más interesantes para una revisión: 
 * Pestaña 'Conceptual structure'> network approach: 'Thematic Map'(ojo con el field de origen). Significado (Q1=Motor, Q2=Periferia, Q3=Emergentes, Q4=Transversales). [Ejemplo](https://revista.profesionaldelainformacion.com/index.php/EPI/article/view/epi.2019.jul.17/44889)
 * Pestaña 'Conceptual structure'> factorial approach: 'Factorial Analysis' Genial!!!
-
-
-
+* Pestaña 'Intellectual structure': 'Historiograph', ver también la versión tabla
+* Pestaña 'Social structure': 'Collaboration Network', complejidad en las opciones
 
 ### Algunas cuestiones misceláneas
 * Puede trabajar con mi software de referencias bibliográficas > exportación BIBTEX
-
-
 
 ****
 Historia del guión
