@@ -83,5 +83,5 @@
 
 ****
 Historia del guión
-* Versión 1.  Presentada en: Análisis sistemáticos de la literatura científica con Bibliometrix - BiblioShiny App. 17 de Diciembre 2020, Universidad de Granada, Vicerrectorado de Investigación y Transferencia y Escuela Internacional de Posgrado
+* Versión 1.  Presentada en: Análisis sistemáticos de la literatura científica con Bibliometrix - BiblioShiny App. 17 de Diciembre 2020, Universidad de Granada, Vicerrectorado de Investigación y Transferencia y Escuela Internacional de Posgrado. [Enlace a la sesión en Youtube](https://www.youtube.com/watch?v=nGalqId6vG4&feature=youtu.be)
 ****
