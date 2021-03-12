@@ -5,6 +5,10 @@
 
 ## #Cuestiones generales 
 
+### Una idea muchos proyectos
+* No entiendas nunca la petición de un proyecto vinculada exclusivamente a una convocatoria
+* Coge tu proyecto y durante un período de tiempo ve presentándolo a diferentes convocatorias
+
 ### ¿Qué tienes que demostrar en tu proyecto?
 * Cuando eres IP te pareces más a un productor que a un actor de reparto (NO es un paper!!)
 * Siéntete como Coppola, [vas a producir tu propia película](https://drive.google.com/file/d/1xwnaJUHdZPl4c4MyQZMa39-YZSujEvY3/view?usp=sharing)
