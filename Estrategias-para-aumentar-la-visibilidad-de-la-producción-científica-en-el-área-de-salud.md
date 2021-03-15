@@ -1,4 +1,4 @@
-![](https://github.com/torressalinas/repositorio-de-guiones/blob/master/Banner-final.png)
+![](https://github.com/torressalinas/repositorio-de-guiones/blob/master/banner1.PNG)
 ### Algunas cuestiones generales
 * Qué podemos compartir: deja de pensar en papers
 * Nuestro cuartel general virtual: Página web personal y/o grupo
