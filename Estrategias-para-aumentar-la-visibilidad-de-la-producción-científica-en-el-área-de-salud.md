@@ -1,3 +1,7 @@
+### Algunas cuestiones generales
+* ¿Qué podemos compartir ejemplos?
+* Página web personal y página web de grupo
+
 ### Las altmétricas
 * [Cuestiones generales sobre las altmétricas](https://zenodo.org/record/4028307#.YE8a751KiMo)
 * El Altmetric Attention Score nos da pista sobre qué se evalúa 
@@ -5,13 +9,7 @@
 * Productos que concentran la visibilidad
 * Cómo busca Altmetric.com nos pistas de qué es importante: **identificadores y ORCID** (cuídenlos!!!!)
 * Ejm. búsqueda en scholar identifiers de un [preprint con DOI](https://www.biorxiv.org/content/10.1101/2020.04.23.057307v1)
-
-
-### Algunas cuestiones generales
-* ¿Qué podemos compartir ejemplos?
-* Utilización correcta del DOI
-* Página web personal y página web de grupo
-* Cuestiones generales
+* Ejm. búsqueda de un perfil en Orcid: [perfil sin actualizar](https://orcid.org/0000-0001-8790-3314), [perfil actualizado](https://orcid.org/0000-0002-0585-7359)
 
 ### Herramientas de difusión académica tradicionales
 * (1) Los repositorios: Institucionales / Temáticos / Gubernamentales / Otros: datos
