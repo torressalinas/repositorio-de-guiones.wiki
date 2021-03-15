@@ -1,6 +1,8 @@
 ![](https://github.com/torressalinas/repositorio-de-guiones/blob/master/banner1.PNG)
 ### Algunas cuestiones generales
-* Qué podemos compartir: deja de pensar en papers
+* Deja de pensar en [papers tradicionales](https://www.google.com/search?q=the+end+of+scientific+paper&tbm=isch&ved=2ahUKEwiPxeHknbLvAhUKixoKHY70D9UQ2-cCegQIABAA&oq=the+end+of+scientific+paper&gs_lcp=CgNpbWcQAzoCCAA6BQgAELEDOgQIABBDOgQIABAeOgQIABATOggIABAIEB4QE1CDiwJY7KoCYNisAmgAcAB4AoABpgSIAYEdkgEKMjUuMS40LTEuMpgBAKABAaoBC2d3cy13aXotaW1nwAEB&sclient=img&ei=HEpPYI_HGoqWao7pv6gN&bih=694&biw=1396&rlz=1C1CHBD_esES930ES930#imgrc=RX82cin_-q2hXM&imgdii=UQelO4zn28eiHM)
+* Qué entendemos por producción científica: datos, artículos?
+* fragmenta, corta, pega, embebe, ...
 * Nuestro cuartel general virtual: Página web personal y/o grupo
 ***
 ### Las altmétricas
