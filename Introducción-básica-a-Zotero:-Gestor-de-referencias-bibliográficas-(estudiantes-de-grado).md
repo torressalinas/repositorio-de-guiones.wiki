@@ -6,7 +6,7 @@
 # Ingresando nuevos elementos
 * Añadiendo nuevos elementos - Tipos documentales
 * Añadir manualmente: [Añade enciclopedia](https://es.wikipedia.org/wiki/James_Joyce), [Añade Libro](https://www.worldcat.org/title/james-joyce-la-vita-le-lettere/oclc/799999116&referer=brief_results) y [añade artículo](https://muse.jhu.edu/article/736677/pdf)
-* Añadir elementos por identificador (botón varita): [Añadir por ISBN](https://tinyurl.com/y7q7uac4), [Añadir por DOI](https://tinyurl.com/y7z39kfo)
+* Añadir elementos por identificador (botón varita): [Añadir por ISBN](https://granatensis.ugr.es/discovery/fulldisplay?docid=alma991014329986704990&context=L&vid=34CBUA_UGR:VU1&lang=es&search_scope=MyInstitution&adaptor=Local%20Search%20Engine&tab=Granada&query=any,contains,translation&offset=0), [Añadir por DOI](https://tinyurl.com/y7z39kfo)
 * Añadir elementos locales - arrastrando
 * Almacenamiento local
 
