@@ -42,7 +42,7 @@
 ### Fichero de trabajos Incites
 * Cómo descargar un fichero de incites con todos 
 * [Un fichero con publicaciones a nivel de autor y los indicadores normalizados](https://docs.google.com/spreadsheets/d/15K0T88h-fkFRoexy2e2WYoHD4jEtQSPauTfZ6pfr4hI/edit#gid=2018026444)
-* Análisis comparativos (con nuestra área con nuestra institución)
+* Análisis comparativos: comparando resultados con instituciones, áreas y páises
 ## #Aplicación a nivel institucional
 * Cálculo en Incites y Scival
 * Normalización de los nombres de institutos
