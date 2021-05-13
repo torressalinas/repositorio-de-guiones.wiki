@@ -20,12 +20,16 @@
 ### Las convocatorias Severo Ochoa y María de Maetzu
 * Historia de la convocatoria
 * Cálculo del indicador
-* ...
+* Ejemplos prácticos
 ***
 ## #¿Cómo obtenerlo en diferentes bases de datos?
 ### Clarivate Analytics - Incites
-* Epígrafe (1): text here
-* Epígrafe (2): text here
+* Nos buscamos directamente en Web of Science - Web of Science Core Collection por cualquier método (Nombre o Identificadores)
+* Exportamos los resultados a Incites y abrimos Incites
+* Dentro de Incites recomiendo ir a Research Areas, selecciona el dataset que has exportado
+* Importante debes seleccionar el indicador Category Normalized Citation Impact
+* Aprende a crear baselines para ver tu indicador a) Baseline for all items y b) Baseline por Pinned Items
+
 * ...
 ### Clarivate Analytics - Scival
 * Epígrafe (1): text here
@@ -36,12 +40,13 @@
 ### Fichero de trabajos Incites
 * Análisis a nivel individual del currículum
 * Análisis agregado para el seguimiento de grupos
-* Análisis comparativos
+* Análisis comparativos (con nuestra área con nuestra institución)
 ## #Aplicación a nivel institucional
 * Cálculo en Incites y Scival
 * Normalización de los nombres de institutos
 ***
-
+### Cómo conseguir baselines de referencia
+* Text here
 
 
 
