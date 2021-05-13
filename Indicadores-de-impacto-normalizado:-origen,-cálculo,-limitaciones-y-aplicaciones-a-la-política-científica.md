@@ -35,9 +35,8 @@
 * Diferentes operaciones para visualizar los datos
 
 ### Elsevier - Scopus
-* Epígrafe (1): text here
-* Epígrafe (2): text here
-* ...
+* [En Scopus podemos ver el FWCI](https://drive.google.com/file/d/1Yz7NC0ffsqG0cEerxWsw-unlu5ba_Mjz/view?usp=sharing)
+* Solamente tenemos que hace una consulta de nuestros trabajos
 ***
 ## #Aplicaciones prácticas a nivel individual y de grupo
 ### Fichero de trabajos Incites
