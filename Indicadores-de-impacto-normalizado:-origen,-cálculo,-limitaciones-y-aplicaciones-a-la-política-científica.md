@@ -37,9 +37,11 @@
 ### Elsevier - Scopus
 * [En Scopus podemos ver el FWCI](https://drive.google.com/file/d/1Yz7NC0ffsqG0cEerxWsw-unlu5ba_Mjz/view?usp=sharing)
 * Solamente tenemos que hace una consulta de nuestros trabajos
-### Elsevier - Scopus
-* [En Scopus podemos ver el FWCI](https://drive.google.com/file/d/1Yz7NC0ffsqG0cEerxWsw-unlu5ba_Mjz/view?usp=sharing)
-* Solamente tenemos que hace una consulta de nuestros trabajos
+### Elsevier - Scival
+* Iremos a la plataforma Scival opción Benchmarking
+* Ir a la opción de Researchers and Groups
+* Introducir investigadores 
+* Seleccionar el indicador FWCI y ver en la opción tabla
 
 ***
 ## #Aplicaciones prácticas a nivel de publicación
