@@ -16,7 +16,7 @@
 * Epígrafe (2): text here
 * ...
 ### Nombres en las bases de datos bibliométricas
-* [Incites - Category Normalized Citation Impact (CNCI)] (http://help.prod-incites.com/inCites2Live/indicatorsGroup/aboutHandbook/usingCitationIndicatorsWisely/normalizedCitationImpact.html)
+* [Incites - Category Normalized Citation Impact (CNCI)](http://help.prod-incites.com/inCites2Live/indicatorsGroup/aboutHandbook/usingCitationIndicatorsWisely/normalizedCitationImpact.html)
 * [Field-weighted Citation Impact (FWCI)](https://service.elsevier.com/app/answers/detail/a_id/14894/supporthub/scopus/~/what-is-field-weighted-citation-impact-%28fwci%29%3F/)
 ***
 ## #Versión española
