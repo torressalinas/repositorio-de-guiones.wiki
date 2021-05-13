@@ -48,8 +48,8 @@
 ### Fichero de trabajos Incites
 * Cómo descargar un fichero de incites con todas las publicaciones
 * [Un fichero con publicaciones a nivel de autor y los indicadores normalizados INCITES](https://docs.google.com/spreadsheets/d/15K0T88h-fkFRoexy2e2WYoHD4jEtQSPauTfZ6pfr4hI/edit#gid=2018026444)
-* [Un fichero con publicaciones a nivel de autor y los indicadores normalizados SCIVAL](https://docs.google.com/spreadsheets/d/15K0T88h-fkFRoexy2e2WYoHD4jEtQSPauTfZ6pfr4hI/edit#gid=1838043607)
 * Cómo descargar un fichero scival con todas las publicaciones
+* [Un fichero con publicaciones a nivel de autor y los indicadores normalizados SCIVAL](https://docs.google.com/spreadsheets/d/15K0T88h-fkFRoexy2e2WYoHD4jEtQSPauTfZ6pfr4hI/edit#gid=1838043607)
 ### Cómo construir baselines que me permitan comparar mis resultados
 * Volveremos a trabajar en este caso con Incites
 * Análisis por áreas científicas
