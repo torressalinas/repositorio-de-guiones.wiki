@@ -1,15 +1,54 @@
 
-Resumen
-Los indicadores de Impacto Normalizado son adecuados para monitorizar, contextualizar y comparar el impacto de nuestro currículum y artículos científicos. También para analizar la trayectoria de un grupo de investigación… Se pueden utilizar como indicio de calidad en las solicitudes de ANECA, CNEAI, Ramón y Cajal, en la defensa de plazas de profesorado, etc. Estos indicadores se han popularizado ampliamente en España por las convocatorias Apoyo y acreditación de Centros de Excelencia Severo Ochoa y Unidades de Excelencia María de Maeztu. Desde el punto de vista bibliométrico uno de los criterios de evaluación más llamativos es la necesidad de que los investigadores garantes tengan un Impacto Normalizado de, como mínimo, 1,5. En este Seminario, Daniel-Torres Salinas, director de la Unidad de evaluación científica de la Universidad de Granada, analiza críticamente el origen de los indicadores de impacto normalizado de citación, como por ejemplo Crown Indicator, Category Normalized Citation Impact (Incites) o Field Weighted Citation Impact (SciVal). Y muestra cómo se calculan sus diferentes versiones, así como sus ventajas y limitaciones.
+## #Resumen de la charla
+* Los indicadores de Impacto Normalizado son adecuados para monitorizar, contextualizar y comparar el impacto de nuestro currículum y artículos científicos. También para analizar la trayectoria de un grupo de investigación… Se pueden utilizar como indicio de calidad en las solicitudes de ANECA, CNEAI, Ramón y Cajal, en la defensa de plazas de profesorado, etc. Estos indicadores se han popularizado ampliamente en España por las convocatorias Apoyo y acreditación de Centros de Excelencia Severo Ochoa y Unidades de Excelencia María de Maeztu. Desde el punto de vista bibliométrico uno de los criterios de evaluación más llamativos es la necesidad de que los investigadores garantes tengan un Impacto Normalizado de, como mínimo, 1,5. En este Seminario, Daniel-Torres Salinas, director de la Unidad de evaluación científica de la Universidad de Granada, analiza críticamente el origen de los indicadores de impacto normalizado de citación, como por ejemplo Crown Indicator, Category Normalized Citation Impact (Incites) o Field Weighted Citation Impact (SciVal). Y muestra cómo se calculan sus diferentes versiones, así como sus ventajas y limitaciones.
 
 ***
-## #NoMBRE DEL APARTADO
+## #Origen de los indicadores
 ### SECCIÓN
 * Epígrafe (1): text here
 * Epígrafe (2): text here
 * ...
 
 ***
+
+## #Versiones y cálculo 
+### SECCIÓN
+* Epígrafe (1): text here
+* Epígrafe (2): text here
+* ...
+
+***
+## #¿Cómo obtenerlo en diferentes bases de datos?
+### Clarivate Analytics - Incites
+* Epígrafe (1): text here
+* Epígrafe (2): text here
+* ...
+### Clarivate Analytics - Scival
+* Epígrafe (1): text here
+* Epígrafe (2): text here
+* ...
+***
+## #Aplicaciones prácticas a nivel individual y de grupo
+### Fichero de trabajos Incites
+* Análisis a nivel individual del currículum
+* Análisis agregado para el seguimiento de grupos
+* Análisis comparativos
+## #Aplicación a nivel institucional
+* Cálculo en Incites y Scival
+* Normalización de los nombres de institutos
+***
+
+
+
+
+
+
+## #Recomendaciones
+### SECCIÓN
+* Epígrafe (1): text here
+* Epígrafe (2): text here
+* ...
+
 
 
 ***
