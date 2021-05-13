@@ -37,23 +37,21 @@
 ### Elsevier - Scopus
 * [En Scopus podemos ver el FWCI](https://drive.google.com/file/d/1Yz7NC0ffsqG0cEerxWsw-unlu5ba_Mjz/view?usp=sharing)
 * Solamente tenemos que hace una consulta de nuestros trabajos
+### Elsevier - Scopus
+* [En Scopus podemos ver el FWCI](https://drive.google.com/file/d/1Yz7NC0ffsqG0cEerxWsw-unlu5ba_Mjz/view?usp=sharing)
+* Solamente tenemos que hace una consulta de nuestros trabajos
+
 ***
-## #Aplicaciones prácticas a nivel individual y de grupo
+## #Aplicaciones prácticas a nivel de publicación
 ### Fichero de trabajos Incites
 * Cómo descargar un fichero de incites con todos 
 * [Un fichero con publicaciones a nivel de autor y los indicadores normalizados](https://docs.google.com/spreadsheets/d/15K0T88h-fkFRoexy2e2WYoHD4jEtQSPauTfZ6pfr4hI/edit#gid=2018026444)
-* Análisis comparativos: comparando resultados con instituciones, áreas y páises
-## #Aplicación a nivel institucional
-* Cálculo en Incites y Scival
-* Normalización de los nombres de institutos
+### Cómo construir baselines que me permitan comparar mis resultados
+* Volveremos a trabajar en este caso con Incites
+* Análisis por áreas científicas
+* Análisis por instituciones
+* Análisis por países
 ***
-### Cómo conseguir baselines de referencia
-* Text here
-
-
-
-
-
 ## #Recomendaciones
 ### SECCIÓN
 * Epígrafe (1): text here
