@@ -11,10 +11,13 @@
 
 ***
 ## #Versiones clásicas bibliométricas
-### SECCIÓN
+### Los clásicos
 * Epígrafe (1): text here
 * Epígrafe (2): text here
 * ...
+### Nombres en las bases de datos bibliométricas
+* [Incites - Category Normalized Citation Impact (CNCI)] (http://help.prod-incites.com/inCites2Live/indicatorsGroup/aboutHandbook/usingCitationIndicatorsWisely/normalizedCitationImpact.html)
+* [Field-weighted Citation Impact (FWCI)](https://service.elsevier.com/app/answers/detail/a_id/14894/supporthub/scopus/~/what-is-field-weighted-citation-impact-%28fwci%29%3F/)
 ***
 ## #Versión española
 ### Las convocatorias Severo Ochoa y María de Maetzu
@@ -29,9 +32,9 @@
 * Dentro de Incites recomiendo ir a Research Areas, selecciona el dataset que has exportado
 * Importante debes seleccionar el indicador Category Normalized Citation Impact
 * Aprende a crear baselines para ver tu indicador a) Baseline for all items y b) Baseline por Pinned Items
+* Diferentes operaciones para visualizar los datos
 
-* ...
-### Clarivate Analytics - Scival
+### Elsevier - Scopus
 * Epígrafe (1): text here
 * Epígrafe (2): text here
 * ...
