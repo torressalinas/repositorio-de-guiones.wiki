@@ -10,13 +10,17 @@
 * ...
 
 ***
-
-## #Versiones y cálculo 
+## #Versiones clásicas bibliométricas
 ### SECCIÓN
 * Epígrafe (1): text here
 * Epígrafe (2): text here
 * ...
-
+***
+## #Versión española
+### Las convocatorias Severo Ochoa y María de Maetzu
+* Historia de la convocatoria
+* Cálculo del indicador
+* ...
 ***
 ## #¿Cómo obtenerlo en diferentes bases de datos?
 ### Clarivate Analytics - Incites
