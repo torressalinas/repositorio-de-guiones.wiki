@@ -4,7 +4,7 @@
 
 ***
 ## #Origen de los indicadores
-### SECCIÓN
+### Introducción
 * Las diferencias disciplinares - [Ejemplo UGR](https://docs.google.com/spreadsheets/d/15K0T88h-fkFRoexy2e2WYoHD4jEtQSPauTfZ6pfr4hI/edit#gid=0)
 * Los conceptos de impacto esperado Vs Impacto observado - [[Ejemplo]](https://docs.google.com/spreadsheets/d/15K0T88h-fkFRoexy2e2WYoHD4jEtQSPauTfZ6pfr4hI/edit#gid=2091762882)
 * ...
