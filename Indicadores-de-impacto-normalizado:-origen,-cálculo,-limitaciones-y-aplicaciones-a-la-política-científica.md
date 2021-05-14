@@ -6,6 +6,8 @@
 ## #Origen de los indicadores
 ### Introducción
 * Las diferencias disciplinares - [Ejemplo UGR](https://docs.google.com/spreadsheets/d/15K0T88h-fkFRoexy2e2WYoHD4jEtQSPauTfZ6pfr4hI/edit#gid=0)
+* También existen diferencias de citación entre las tipologías documentales (por ejemplo las revisiones son muchos más citadas que los artículos) y evidentemente las citas depende del año de publicación, los artículos más recientes son menos citados
+* De manera que estos indicadores consideran que las citas de un trabajo deben ser comparados con las citas medias mundiales pero siempre considerándose las categorías en las que han sido publicados, el tipo documental y el año de publicación. 
 * Los conceptos de impacto esperado Vs Impacto observado - [[Ejemplo]](https://docs.google.com/spreadsheets/d/15K0T88h-fkFRoexy2e2WYoHD4jEtQSPauTfZ6pfr4hI/edit#gid=2091762882)
 * ...
 
