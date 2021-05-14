@@ -23,7 +23,7 @@
 ### Las convocatorias Severo Ochoa y María de Maetzu
 * [Apoyo y acreditación de Centros de Excelencia «Severo Ochoa» y a Unidades de Excelencia «María de Maeztu»](https://www.ciencia.gob.es/portal/site/MICINN/menuitem.7eeac5cd345b4f34f09dfd1001432ea0/?vgnextoid=cba733a6368c2310VgnVCM1000001d04140aRCRD)
 * investigadores garantes... se mantiene la opción de ser garante cumpliendo el requisito de producción científica (igual o superior a 1,50) y ser investigador responsable de un proyecto.
-* Ejemplos prácticos
+* Instrucciones para el cálculo del impacto normalizado [Enlace](https://www.ciencia.gob.es/stfls/MICINN/Ayudas/PE_2017_2020/PE_Generacion_Conocimiento_Fortalecimiento_Cientifico_Tecnologico/Subprograma_Fortalecimiento_Institucional/FICHEROS/Severo_Ochoa_Maria_Maeztu/Calculo_IN_2020_v4_ncm_imm.pdf)
 ***
 ## #¿Cómo obtenerlo en diferentes bases de datos?
 ### Clarivate Analytics - Incites
