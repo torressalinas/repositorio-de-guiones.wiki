@@ -30,9 +30,11 @@
 * Evidentemente el kit de la cuestión está en conocer las citas medias mundiales para lo que ponen a disposición tanto para WoS como para Scopus las tablas de las citas mundiales [Enlace](https://www.recursoscientificos.fecyt.es/servicios/indices-de-impacto)
 * El otro aspecto a considerar a qué categoría asignamos nuestro trabajo que aparece especificado en la normativo [Enlace](https://www.recursoscientificos.fecyt.es/sites/default/files/citation_publication_areas-ar-2011_2018_0.pdf)
 
-
 ***
-## #¿Cómo obtenerlo en diferentes bases de datos?
+## #¿Cómo obtener nuestro impacto normalizado en diferentes bases de datos?
+### En primer lugar ¿Para qué puedo utilizarlo?
+* A  nivel individual para tener un indicador de nuestra carrera investigadora que contextualiza nuestro impacto, es un complemento perfecto para indicadores como el índice H. Útil por tanto en convocatorias altamente competitivas como Ramón y Cajal, I3. Puede ser de utilidad para cuando tengamos que redactar nuestro resumen en las diferentes acreditaciones, plazas, etc, etc, etc
+* Como se puede obtener el indicador a nivel de publicación indudablemente es un indicio de calidad consistente y convincente (siempre que sea positivo claro) para incluirlo en las convocatoria de sexenios de investigación o bien en los indicios de las acreditaciones
 ### Clarivate Analytics - Incites
 * Nos buscamos directamente en Web of Science - Web of Science Core Collection por cualquier método (Nombre o Identificadores)
 * Exportamos los resultados a Incites y abrimos Incites
