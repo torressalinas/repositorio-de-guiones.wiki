@@ -5,18 +5,21 @@
 ***
 ## #Origen de los indicadores
 ### Introducción
+*  La idea de base de los indicadores de citación normalizada es obtener un valor que permita realizar comparativas entre individuos, instituciones o áreas de investigación
 * Las diferencias disciplinares - [Ejemplo UGR](https://docs.google.com/spreadsheets/d/15K0T88h-fkFRoexy2e2WYoHD4jEtQSPauTfZ6pfr4hI/edit#gid=0)
 * También existen diferencias de citación entre las tipologías documentales (por ejemplo las revisiones son muchos más citadas que los artículos) y evidentemente las citas depende del año de publicación, los artículos más recientes son menos citados
 * De manera que estos indicadores consideran que las citas de un trabajo deben ser comparados con las citas medias mundiales pero siempre considerándose las categorías en las que han sido publicados, el tipo documental y el año de publicación. 
 * Los conceptos de impacto esperado Vs Impacto observado - [[Ejemplo]](https://docs.google.com/spreadsheets/d/15K0T88h-fkFRoexy2e2WYoHD4jEtQSPauTfZ6pfr4hI/edit#gid=2091762882)
-* ...
+* De la división entre el impacto observado y el esperado se obtiene el impacto normalizado de un trabajo científico, cuyo valor será menor a 1 cuando se encuentre por debajo de la media mundial, igual a 1 cuando esté en la media mundial, o superior a 1 cuando sea mayor que la media. 
+* Uno de los principales problemas surge a la hora de agregar documentos para obtener las líneas base (baselines) sobre las que se establece la comparativa ya que necesitamos toda la producción científica, que implica tener acceso completo a bases de datos bibliométricas como Web
+of Science o Scopus (actualmente con Incites y Scival ya nos es un problema)
 
 ***
 ## #Versiones clásicas bibliométricas
 ### Los clásicos
-* Epígrafe (1): text here
-* Epígrafe (2): text here
-* ...
+* Las primeras tentativas para crear un indicador normalizado datan de los ochenta cuando Schubert, Glänzel y Braun (1983) y Vinkler (1986)
+* Los investigadores del CWTS (De-Bruin et al., 1993; Moed; De-Bruin; Van-Leeuwen, 1995) fueron los primeros en sugerir un indicador de impacto normalizado denominado CPP/FCSM (citas por publicación entre promedio de citas en el área temática).
+* El CPP/FCSM o Indicador Crown, como fue renombrado por Van-Raan (1999), posteriormente hasta la actualidad se ha seguido mejorando, modificando, etc.. Pero veamos un ejemplo del cálculo clásico - [Enlace](https://drive.google.com/file/d/1CZyCtR8B8ATV94wAxEdidJXFHiSnHHCQ/view?usp=sharing)
 ### Nombres en las bases de datos bibliométricas
 * [Incites - Category Normalized Citation Impact (CNCI)](http://help.prod-incites.com/inCites2Live/indicatorsGroup/aboutHandbook/usingCitationIndicatorsWisely/normalizedCitationImpact.html)
 * [Field-weighted Citation Impact (FWCI)](https://service.elsevier.com/app/answers/detail/a_id/14894/supporthub/scopus/~/what-is-field-weighted-citation-impact-%28fwci%29%3F/)
