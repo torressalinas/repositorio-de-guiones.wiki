@@ -58,18 +58,10 @@
 * Cómo descargar un fichero scival con todas las publicaciones
 * [Un fichero con publicaciones a nivel de autor y los indicadores normalizados SCIVAL](https://docs.google.com/spreadsheets/d/15K0T88h-fkFRoexy2e2WYoHD4jEtQSPauTfZ6pfr4hI/edit#gid=1838043607)
 ### Cómo construir baselines que me permitan comparar mis resultados
-* Volveremos a trabajar en este caso con Incites
+* Volveremos a trabajar en este caso con Incites, pero igualmente los podemos sacar Scival, veremos los siguientes ejemplos:
 * Análisis por áreas científicas
 * Análisis por instituciones
 * Análisis por países
-***
-## #Recomendaciones
-### SECCIÓN
-* Epígrafe (1): text here
-* Epígrafe (2): text here
-* ...
-
-
 
 ***
 Versión: charla impactada en el CIMCYC - Universidad de Granada - Viernes 14 de Mayo, 12 horas
