@@ -27,6 +27,7 @@
 * Se pueden calcular las bases de datos Web of Science y Scopus, pero ojo se realizan buscando la producción a partir de los códigos científicos de las mismas que deben estar pertinentemente actualizado
 * Los cálculos los realizan a partir del [Scopus ID](https://www.scopus.com/authid/detail.uri?authorId=55665562600) y del [Research ID](https://www.researcherid.com/#rid-for-researchers)
 * Ejemplo de cálculo del indicador [- enlace](https://docs.google.com/spreadsheets/d/15K0T88h-fkFRoexy2e2WYoHD4jEtQSPauTfZ6pfr4hI/edit#gid=642881740)
+* Evidentemente el kit de la cuestión está en conocer las citas medias mundiales para lo que ponen a disposición tanto para WoS como para Scopus las tablas de las citas mundiales ([Enlace](https://www.recursoscientificos.fecyt.es/servicios/indices-de-impacto)
 
 
 ***
