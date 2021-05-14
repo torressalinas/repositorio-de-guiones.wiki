@@ -22,7 +22,7 @@
 ## #Versión española
 ### Las convocatorias Severo Ochoa y María de Maetzu
 * [Apoyo y acreditación de Centros de Excelencia «Severo Ochoa» y a Unidades de Excelencia «María de Maeztu»](https://www.ciencia.gob.es/portal/site/MICINN/menuitem.7eeac5cd345b4f34f09dfd1001432ea0/?vgnextoid=cba733a6368c2310VgnVCM1000001d04140aRCRD)
-* Cálculo del indicador
+* investigadores garantes... se mantiene la opción de ser garante cumpliendo el requisito de producción científica (Impacto Normalizado igual o superior a 1,50) y ser investigador responsable de un proyecto.
 * Ejemplos prácticos
 ***
 ## #¿Cómo obtenerlo en diferentes bases de datos?
