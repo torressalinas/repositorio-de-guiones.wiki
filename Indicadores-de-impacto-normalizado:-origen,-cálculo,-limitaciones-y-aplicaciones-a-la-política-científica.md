@@ -24,6 +24,10 @@
 * [Apoyo y acreditación de Centros de Excelencia «Severo Ochoa» y a Unidades de Excelencia «María de Maeztu»](https://www.ciencia.gob.es/portal/site/MICINN/menuitem.7eeac5cd345b4f34f09dfd1001432ea0/?vgnextoid=cba733a6368c2310VgnVCM1000001d04140aRCRD)
 * investigadores garantes... se mantiene la opción de ser garante cumpliendo el requisito de producción científica (igual o superior a 1,50) y ser investigador responsable de un proyecto.
 * Instrucciones para el cálculo del impacto normalizado [Enlace](https://www.ciencia.gob.es/stfls/MICINN/Ayudas/PE_2017_2020/PE_Generacion_Conocimiento_Fortalecimiento_Cientifico_Tecnologico/Subprograma_Fortalecimiento_Institucional/FICHEROS/Severo_Ochoa_Maria_Maeztu/Calculo_IN_2020_v4_ncm_imm.pdf). Algunas interesantes: 3 trabajos en cuatros años en todas las áreas excepto en humanidades 2 trabajos. Se consideran artículos, revisiones y/o proceedings. Se considera toda la producción científica del investigador garante (no se realiza un cálculo selectivo de publicaciones, implica estrategia de publicación del investigador de cara al futuro)
+* Se pueden calcular las bases de datos Web of Science y Scopus, pero ojo se realizan buscando la producción a partir de los códigos científicos de las mismas que deben estar pertinentemente actualizado
+* Los cálculos los realizan a partir del [Scopus ID](https://www.scopus.com/authid/detail.uri?authorId=55665562600) y del [Research ID](https://www.researcherid.com/#rid-for-researchers)
+
+
 ***
 ## #¿Cómo obtenerlo en diferentes bases de datos?
 ### Clarivate Analytics - Incites
