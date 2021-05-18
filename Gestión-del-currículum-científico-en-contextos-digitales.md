@@ -1,7 +1,14 @@
 ***
 ## #Formatos de CV científicos
 ### Formato CVA
-*  (1)
-*  (2)
-*  (3)
+*  Descripción
+*  Campos
+*  Indicadores
+### Formato CVN
+*  Descripción
+*  Campos
+*  Indicadores
 ***
+## #Formatos de CV científicos
+### Formato CVA
+*  Descripción
