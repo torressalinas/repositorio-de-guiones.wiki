@@ -34,7 +34,8 @@
 * Los cálculos los realizan a partir del [Scopus ID](https://www.scopus.com/authid/detail.uri?authorId=55665562600) y del [Research ID](https://www.researcherid.com/#rid-for-researchers)
 * Ejemplo de cálculo del indicador [- enlace](https://docs.google.com/spreadsheets/d/15K0T88h-fkFRoexy2e2WYoHD4jEtQSPauTfZ6pfr4hI/edit#gid=642881740)
 * Evidentemente el kit de la cuestión está en conocer las citas medias mundiales para lo que ponen a disposición tanto para WoS como para Scopus las tablas de las citas mundiales [Enlace](https://www.recursoscientificos.fecyt.es/servicios/indices-de-impacto)
-* El otro aspecto a considerar a qué categoría asignamos nuestro trabajo que aparece especificado en la normativo [Enlace](https://www.recursoscientificos.fecyt.es/sites/default/files/citation_publication_areas-ar-2011_2018_0.pdf)
+* El otro aspecto a considerar a qué categoría asignamos nuestro trabajo que aparece especificado en la normativa [Enlace](https://www.recursoscientificos.fecyt.es/sites/default/files/citation_publication_areas-ar-2011_2018_0.pdf)
+* Limitaciones: **(A)** No se distingue entre los tipos documentales en los baselines de forma individualizada **(B)** La asignación de las categorías no es indivualizada, se escoge la categoría donde más se publica cada año  **(C)**  Calcular el impacto normalizado a través de WoS o Scopus puede generar resultados muy diferentes - [[Ejemplo]](https://drive.google.com/file/d/1FnrSRCtBg8075fcHv7zU-v7AXhYrcQNa/view?usp=sharing)
 
 ***
 ## #¿Cómo obtener nuestro impacto normalizado en diferentes bases de datos?
