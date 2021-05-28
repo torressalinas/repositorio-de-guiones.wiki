@@ -73,4 +73,5 @@
 * Análisis por países
 
 ***
-Versión: charla impactada en el CIMCYC - Universidad de Granada - Viernes 14 de Mayo, 12 horas
+charla impartida en el CIMCYC - Universidad de Granada - Viernes 14 de Mayo, 2021
+Charla impartida en la UNIR - Jueves 27 de Mayo, 2021
