@@ -4,6 +4,8 @@
 
 * Torres-Salinas, Daniel; Robinson-García, Nicolás; Herrera-Viedma, Enrique; Jiménez-Contreras, Evaristo (2018). **“Consideraciones metodológicas sobre uso del impacto normalizado en convocatorias Severo Ochoa y María de Maetzu”**. El profesional de la información, v. 27, n. 2, pp. 367-37 -[[Descargar]](https://zenodo.org/record/1216785#.YK9HvKgzaMr)
 
+* [**Vídeo de la Charla (27 de Mayo UNIR)**](https://www.youtube.com/watch?v=a_rC3AyCVAw)
+
 ***
 ## #Origen de los indicadores
 ### Introducción
@@ -73,5 +75,5 @@
 * Análisis por países
 
 ***
-charla impartida en el CIMCYC - Universidad de Granada - Viernes 14 de Mayo, 2021
+charla impartida en el CIMCYC - Universidad de Granada - Viernes 14 de Mayo, 2021 //
 Charla impartida en la UNIR - Jueves 27 de Mayo, 2021
