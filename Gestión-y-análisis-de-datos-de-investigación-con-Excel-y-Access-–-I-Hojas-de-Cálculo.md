@@ -10,7 +10,7 @@
 
 
 ***
-## #Datos (Importación)
+## #Datos primeras operaciones
 
 ### Importar datos y nuestras primeras operaciones de normalización
 * Recordando los formatos mas habituales con [ejemplo del INE](https://www.ine.es/jaxi/Datos.htm?tpx=32992), en la opción de descargar podemos los formatos más habituales (XLS, XLSx, CSV, CSV, Texto plano...)
@@ -24,19 +24,23 @@
 * Análisis de datos (sólo indicar que existe y hacer análisis descriptivo)
 
 ***
-
-## #Funciones (Procesamiento de datos)
-
+## #Visualización de nuestros datos
+### Formato condicional
+* 1
+* 2
+### Tablas dinámicas
+* 1
+* 2
+### Minigráficos
+* 1
+* 2
+***
+## #Intro funciones: procesamiento avanzado y cálculo 
 ### Funciones de texto
 * EXTRAE y EXTRAEB (funciones EXTRAE y EXTRAEB)
 * 2
 
 ***
-
-## #Insertar (Visualización de datos)
-### Subsección
-* 1
-* 2
 
 ***
 
