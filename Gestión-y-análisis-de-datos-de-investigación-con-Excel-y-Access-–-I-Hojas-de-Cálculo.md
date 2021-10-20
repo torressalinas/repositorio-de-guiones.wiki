@@ -29,19 +29,22 @@
 * 1
 * 2
 ### Tablas dinámicas
-* 1
-* 2
-### Minigráficos
-* 1
-* 2
+* Creación de una tabla dinámica (ejemplo Publications)
+* Mostrar grupos, cálculos, agregar, filtros, etc... (ejm. idem)
+* Evoluciones temporales > convertirlo en Gráfico Dinámico (ejm. idem)
+* Opción segmentación de campos (poner áreas, año y segmentar por idioma y documento)
+### Minigráficos y los análisis de tendencias
+* Gráficos de líneas (ejemplo con count minigraph)
+* Gráficos de barras (ejm. idem)
+* Editando las barras, marcando el punto más alto, etc.. (ejm. idem)
 ***
-## #Intro funciones: procesamiento avanzado y cálculo 
-### Funciones de texto
+## #Intro funciones: procesamiento de texto y búsqueda
+### Funciones de texto ilustrativas
 * EXTRAE y EXTRAEB (funciones EXTRAE y EXTRAEB)
 * 2
-
-***
-
+### Funciones de texto búsqueda
+* EXTRAE y EXTRAEB (funciones EXTRAE y EXTRAEB)
+* 2
 ***
 
 ## #Otras cuestiones y curiosidades
