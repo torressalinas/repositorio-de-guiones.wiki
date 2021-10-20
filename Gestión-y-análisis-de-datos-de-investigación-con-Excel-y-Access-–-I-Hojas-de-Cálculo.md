@@ -3,7 +3,7 @@
 [El día que te dijeron que excel es de parguelas](https://excelunusual.com/)
 
 ## #Introduccón
-### Apartado opciones
+* [IMPORTANT: Especificaciones y limitaciones de Excel](https://support.microsoft.com/es-es/office/especificaciones-y-l%C3%ADmites-de-excel-1672b34d-7043-467e-8e27-269d656771c3)
 * Ver decimales
 * Ver complementos
 
