@@ -2,11 +2,22 @@
 
 [El día que te dijeron que excel es de parguelas](https://excelunusual.com/)
 
-## #Funciones
+## #Introduccón
+### Apartado opciones
+* Ver decimales
+* Ver complementos
 
-### Subsección
-* 1
-* Consolidación de datos
+
+### xxxxx
+* xxxxx
+* xxxxx
+
+***
+## #Datos
+
+### Recordando los diferentes
+* CSV
+* ...
 
 ***
 ## #Funciones
