@@ -12,9 +12,10 @@
 ***
 ## #Datos (Importanción)
 
-### Recordando los diferentes
-* CSV
-* ...
+### Importar datos
+* Recordando los formatos mas habituales
+* Importar datos en CSV
+* Editor de Power Query
 
 ***
 
