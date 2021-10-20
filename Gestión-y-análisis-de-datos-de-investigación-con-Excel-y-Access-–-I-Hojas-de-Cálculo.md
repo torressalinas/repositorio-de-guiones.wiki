@@ -41,10 +41,12 @@
 ## #Intro funciones: procesamiento de texto y búsqueda
 ### Funciones de texto ilustrativas
 * EXTRAE y EXTRAEB (funciones EXTRAE y EXTRAEB)
-* 2
+* LARGO - Cuenta caracteres (por ejemplo verificación de campos iguales)
+* IGUAL - Nos compara los campos
 ### Funciones de texto búsqueda
-* EXTRAE y EXTRAEB (funciones EXTRAE y EXTRAEB)
-* 2
+* BUSCAR
+* BUSCARV
+* 
 ***
 
 ## #Otras cuestiones y curiosidades
