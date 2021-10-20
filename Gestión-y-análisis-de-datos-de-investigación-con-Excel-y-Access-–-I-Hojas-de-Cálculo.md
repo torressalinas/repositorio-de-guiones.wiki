@@ -42,7 +42,7 @@
 
 ## #Otras cuestiones y curiosidades
 ### Subsección
-* 1
-* 2
+* En Revisar búsqueda inteligente
+* En Revisar traducir
 
 
