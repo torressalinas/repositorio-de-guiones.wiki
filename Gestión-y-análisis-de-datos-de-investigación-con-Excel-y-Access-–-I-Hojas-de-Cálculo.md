@@ -8,37 +8,34 @@
 * Ver complementos
 
 
-### xxxxx
-* xxxxx
-* xxxxx
 
 ***
-## #Datos
+## #Datos (Importanción)
 
 ### Recordando los diferentes
 * CSV
 * ...
 
 ***
-## #Funciones
+
+## #Funciones (Procesamiento de datos)
 
 ### Funciones de texto
 * EXTRAE y EXTRAEB (funciones EXTRAE y EXTRAEB)
 * 2
 
 ***
-## #Funciones
 
+## #Insertar (Visualización de datos)
 ### Subsección
 * 1
 * 2
 
 ***
-## #Formulas
 
+## #Otras cuestiones y curiosidades
 ### Subsección
 * 1
 * 2
-
 
 
