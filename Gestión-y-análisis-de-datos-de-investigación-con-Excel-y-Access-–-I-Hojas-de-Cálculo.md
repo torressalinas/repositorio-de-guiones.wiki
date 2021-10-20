@@ -1,9 +1,15 @@
-`Es genial trabajar con ordenadores. No discuten, lo recuerdan todo y no se beben tu cerveza.Paul Leary
+![d](https://github.com/torressalinas/repositorio-de-guiones/blob/master/descarga.jfif)
 
 [El día que te dijeron que excel es de parguelas](https://excelunusual.com/)
 
+## #Funciones
+
+### Subsección
+* 1
+* Consolidación de datos
+
 ***
-## #Datos
+## #Funciones
 
 ### Funciones de texto
 * EXTRAE y EXTRAEB (funciones EXTRAE y EXTRAEB)
