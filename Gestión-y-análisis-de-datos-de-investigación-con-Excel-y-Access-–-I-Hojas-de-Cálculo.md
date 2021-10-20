@@ -13,9 +13,11 @@
 ## #Datos (Importanción)
 
 ### Importar datos
-* Recordando los formatos mas habituales
-* Importar datos en CSV
-* Editor de Power Query
+* Recordando los formatos mas habituales con [ejemplo del INE](https://www.ine.es/jaxi/Datos.htm?tpx=32992), en la opción de descargar podemos los formatos más habituales (XLS, XLSx, CSV, CSV, Texto plano...)
+* Importar datos en CSV (poner ejemplo cortazar csv)
+* Editor de Power Query (cortazar csv)
+* Lo básico: ordenar y filtrar
+* Texto en Columnas 
 
 ***
 
