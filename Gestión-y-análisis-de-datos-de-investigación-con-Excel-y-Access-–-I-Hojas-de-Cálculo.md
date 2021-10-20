@@ -10,14 +10,18 @@
 
 
 ***
-## #Datos (Importanción)
+## #Datos (Importación)
 
-### Importar datos
+### Importar datos y nuestras primeras operaciones de normalización
 * Recordando los formatos mas habituales con [ejemplo del INE](https://www.ine.es/jaxi/Datos.htm?tpx=32992), en la opción de descargar podemos los formatos más habituales (XLS, XLSx, CSV, CSV, Texto plano...)
 * Importar datos en CSV (poner ejemplo cortazar csv)
 * Editor de Power Query (cortazar csv)
 * Lo básico: ordenar y filtrar
-* Texto en Columnas 
+* Texto en Columnas (ejemplo con los autores y campo OA de H_Publications)
+* Quitar duplicados (ejemplo con H_Pub Dup)
+* Nuestra primera pequeña aplicación!!!!!!! la Validación de Datos
+* Consolidar datos (unir columnas) (ejemplo con H_Countries Year)
+* Análisis de datos (sólo indicar que existe y hacer análisis descriptivo)
 
 ***
 
