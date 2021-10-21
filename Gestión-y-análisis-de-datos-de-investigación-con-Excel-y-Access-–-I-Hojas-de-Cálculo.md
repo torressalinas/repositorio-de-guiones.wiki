@@ -38,6 +38,9 @@ Muchas veces los investigadores nos vemos abrumados por la cantidad de datos que
 * Gráficos de líneas (ejemplo con count minigraph)
 * Gráficos de barras (ejm. idem)
 * Editando las barras, marcando el punto más alto, etc.. (ejm. idem)
+### Datos geográficos
+* Mapas en 2D
+* Mapas en 3D
 ***
 ## #Intro funciones: procesamiento de texto y búsqueda
 * EXTRAE (ejemplo con Publications / DOI)
@@ -48,7 +51,7 @@ Muchas veces los investigadores nos vemos abrumados por la cantidad de datos que
 * DIAS, MES, DIASEM (ejemplo con fechas)
 * IZQUIERDA Y DERECHA (ejemplo con publications / code)
 * ALEATORIO.ENTRW (Ejemplo en Twitter con Handle)
-* CONTAR.SI (Ejemplo Pulication, So, Contar Lancet)
+* CONTAR.SI (Ejemplo Publication, So, Contar Lancet)
 
 ***
 ## #Otras cuestiones y curiosidades
@@ -63,6 +66,7 @@ Muchas veces los investigadores nos vemos abrumados por la cantidad de datos que
 * El complemento estadístico
 * El complemento power pivot
 * Otros complementos
+* Captura de datos de internet
 ***
 [Curso impartido en yosigopublicando](https://yosigopublicando.ugr.es/courses/gestion-y-analisis-de-datos-de-investigacion-con-excel-y-access-i-hojas-de-calculo/)
 
