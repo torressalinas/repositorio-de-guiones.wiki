@@ -67,6 +67,7 @@ Muchas veces los investigadores nos vemos abrumados por la cantidad de datos que
 * El complemento power pivot
 * Otros complementos
 * Captura de datos de internet
+* Cómo hacer predicciones
 * [excelunusual](https://excelunusual.com/)
 ***
 [Curso impartido en yosigopublicando](https://yosigopublicando.ugr.es/courses/gestion-y-analisis-de-datos-de-investigacion-con-excel-y-access-i-hojas-de-calculo/)
