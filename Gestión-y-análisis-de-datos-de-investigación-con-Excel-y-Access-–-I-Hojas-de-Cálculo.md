@@ -40,13 +40,14 @@
 ***
 ## #Intro funciones: procesamiento de texto y búsqueda
 ### Funciones de texto ilustrativas
-* EXTRAE y EXTRAEB (funciones EXTRAE y EXTRAEB)
-* LARGO - Cuenta caracteres (por ejemplo verificación de campos iguales)
-* IGUAL - Nos compara los campos
+* EXTRAE (ejemplo con Publications / DOI)
+* LARGO (ejemplo con Journals / ISSN)
+* IGUAL - Nos compara los campos (Ejemplo con Twitter Wikipedia)
+* CONCATENAR Ejemplo con Publications (también método estándar)
 ### Funciones de texto búsqueda
 * BUSCAR
 * BUSCARV
-* 
+
 ***
 
 ## #Otras cuestiones y curiosidades
