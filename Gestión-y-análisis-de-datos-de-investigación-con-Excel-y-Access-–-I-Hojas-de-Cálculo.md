@@ -15,7 +15,6 @@ Muchas veces los investigadores nos vemos abrumados por la cantidad de datos que
 ### Importar datos y nuestras primeras operaciones de normalización
 * Recordando los formatos mas habituales con [ejemplo del INE](https://www.ine.es/jaxi/Datos.htm?tpx=32992), en la opción de descargar podemos los formatos más habituales (XLS, XLSx, CSV, CSV, Texto plano...)
 * Importar datos en CSV (poner ejemplo cortazar csv)
-* Editor de Power Query (cortazar csv)
 * Lo básico: ordenar y filtrar
 * Texto en Columnas (ejemplo con los autores y campo OA de H_Publications)
 * Quitar duplicados (ejemplo con H_Pub Dup)
@@ -52,12 +51,18 @@ Muchas veces los investigadores nos vemos abrumados por la cantidad de datos que
 * CONTAR.SI (Ejemplo Pulication, So, Contar Lancet)
 
 ***
-
 ## #Otras cuestiones y curiosidades
 * ¿Cómo protegemos nuestros datos?
+* Las plantillas
 * En Revisar búsqueda inteligente
 * En Revisar traducir
 * [excelunusual](https://excelunusual.com/)
+***
+## #Para otros cursos
+* Editor de Power Query (cortazar csv)
+* El complemento estadístico
+* El complemento power pivot
+* Otros complementos
 ***
 [Curso impartido en yosigopublicando](https://yosigopublicando.ugr.es/courses/gestion-y-analisis-de-datos-de-investigacion-con-excel-y-access-i-hojas-de-calculo/)
 
