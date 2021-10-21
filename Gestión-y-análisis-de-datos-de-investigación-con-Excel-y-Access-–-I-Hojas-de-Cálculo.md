@@ -52,21 +52,22 @@ Muchas veces los investigadores nos vemos abrumados por la cantidad de datos que
 * IZQUIERDA Y DERECHA (ejemplo con publications / code)
 * ALEATORIO.ENTRW (Ejemplo en Twitter con Handle)
 * CONTAR.SI (Ejemplo Publication, So, Contar Lancet)
-
+* Búsqueda inteligente (en revisar, ejemplo countries)
+* Traducir (en revisar, ejemplo twitter)
 ***
-## #Otras cuestiones y curiosidades
-* ¿Cómo protegemos nuestros datos?
-* Las plantillas
-* En Revisar búsqueda inteligente
-* En Revisar traducir
-* [excelunusual](https://excelunusual.com/)
+## #Seguridad y protección de datos
+* ¿Cómo cifrar mi libro con contraseña?
+* ¿Cómo proteger una hoja?
+* ¿Cómo firmar un documento?
 ***
 ## #Para otros cursos
+* Las plantillas
 * Editor de Power Query (cortazar csv)
 * El complemento estadístico
 * El complemento power pivot
 * Otros complementos
 * Captura de datos de internet
+* [excelunusual](https://excelunusual.com/)
 ***
 [Curso impartido en yosigopublicando](https://yosigopublicando.ugr.es/courses/gestion-y-analisis-de-datos-de-investigacion-con-excel-y-access-i-hojas-de-calculo/)
 
