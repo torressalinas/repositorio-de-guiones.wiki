@@ -7,7 +7,7 @@ Muchas veces los investigadores nos vemos abrumados por la cantidad de datos que
 
 ## #Introduccón
 * [IMPORTANT: Especificaciones y limitaciones de Excel](https://support.microsoft.com/es-es/office/especificaciones-y-l%C3%ADmites-de-excel-1672b34d-7043-467e-8e27-269d656771c3)
-* [https://csirc.ugr.es/informacion/servicios/office365#title0](¿Cómo conseguir Microsoft 365 en la UGR?)
+* [¿Cómo conseguir Microsoft 365 en la UGR?](https://csirc.ugr.es/informacion/servicios/office365#title0)
 * Ver decimales (Puntuación US/EU)
 * Ver complementos (Más opciones de excel)
 * [Nuestro fichero de trabajo para el curso](https://github.com/torressalinas/repositorio-de-guiones/blob/master/Ejemplo%20para%20curso.xlsx)
