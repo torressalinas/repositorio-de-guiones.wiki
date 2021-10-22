@@ -8,20 +8,21 @@ Muchas veces los investigadores nos vemos abrumados por la cantidad de datos que
 ## #Introduccón
 * [IMPORTANT: Especificaciones y limitaciones de Excel](https://support.microsoft.com/es-es/office/especificaciones-y-l%C3%ADmites-de-excel-1672b34d-7043-467e-8e27-269d656771c3)
 * [¿Cómo conseguir Microsoft 365 en la UGR?](https://csirc.ugr.es/informacion/servicios/office365#title0)
-* Ver decimales (Puntuación US/EU)
-* Ver complementos (Más opciones de excel)
+* Opciones: Guardar y autorrecuperación
+* Opciones: decimales (Puntuación US/EU)
+* Opciones: Ver complementos (Más opciones de excel)
 * [Nuestro fichero de trabajo para el curso](https://github.com/torressalinas/repositorio-de-guiones/blob/master/Ejemplo%20para%20curso.xlsx)
 ***
 ## #Datos primeras operaciones
 ### Importar datos y nuestras primeras operaciones de normalización
 * Recordando los formatos mas habituales con [ejemplo del INE](https://www.ine.es/jaxi/Datos.htm?tpx=32992), en la opción de descargar podemos los formatos más habituales (XLS, XLSx, CSV, CSV, Texto plano...)
-* Importar datos en CSV (poner ejemplo cortazar csv)
+* Importar datos en CSV (poner ejemplo cortazar csv). Hay que tener cuidado ya que los ficheros si no están en formato xls no se abren bien, tenemos que irnos a datos e indicar el tipo. Very important esto. 
 * Lo básico: ordenar y filtrar
 * Texto en Columnas (ejemplo con los autores y campo OA de H_Publications)
 * Quitar duplicados (ejemplo con H_Pub Dup)
 * Nuestra primera pequeña aplicación!!!!!!! la Validación de Datos
 * Consolidar datos (unir columnas) (ejemplo con H_Countries Year)
-* Análisis de datos (sólo indicar que existe y hacer análisis descriptivo)
+* Análisis de datos (sólo indicar que existe y hacer análisis descriptivo con country year 1 / country year2)
 ***
 ## #Visualización de nuestros datos
 ### Formato condicional 
@@ -39,9 +40,6 @@ Muchas veces los investigadores nos vemos abrumados por la cantidad de datos que
 * Gráficos de líneas (ejemplo con count minigraph)
 * Gráficos de barras (ejm. idem)
 * Editando las barras, marcando el punto más alto, etc.. (ejm. idem)
-### Datos geográficos
-* Mapas en 2D
-* Mapas en 3D
 ***
 ## #Intro funciones: procesamiento de texto y búsqueda
 * EXTRAE (ejemplo con Publications / DOI)
@@ -61,7 +59,9 @@ Muchas veces los investigadores nos vemos abrumados por la cantidad de datos que
 * ¿Cómo proteger una hoja?
 * ¿Cómo firmar un documento?
 ***
-## #Para otros cursos
+## #En próximas ediciones
+### Datos geográficos
+* Mapas en 2D y Mapas en 3D
 * Las plantillas
 * Editor de Power Query (cortazar csv)
 * El complemento estadístico
