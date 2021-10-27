@@ -11,10 +11,10 @@
 * Del authorship al contributorship, ya no puedes solo, ni siquiera tu equipo
 * Colaboración a veces no es igual internacionalización, pero debería ser así
 * Múltiples facetas de la colaboración (publicaciones, congresos, proyectos, visitings, cursos, ...)
-* ... a vuestra un único resultado necesario
+* ... para vosotros un único resultado posible: the paper
 ### Importancia de la colaboración (publicaciones)
 * Pertenezco a una comunidad científica
-* Aprendo a trabajar en equipo, si aprendes esto estás muerto 
+* Aprendo a trabajar en equipo, si no aprendes esto estás muerto 
 * Aumento producción científica / aumento del impacto = acceso a otros niveles
 * Consigo nuevas ideas, métodos, recursos, …
 * Voy independizándome lentamente de mis mentores, sin acritud, con respeto y alegría
@@ -31,17 +31,20 @@
 * Contacta con el investigador, ¿Cómo piensas hacerlo? (informal > formal)
 * Presenta en tu mail un plan riguroso, adaptado a las líneas del host (win-win)
 * [Mira cómo hacerlo - cortesía de Nicolás Robinson](https://docs.google.com/presentation/d/1vaRpRTCNPAWS4M4gfOOuuv6J_B1cdui7tt7JthpFV0M/edit#slide=id.gfb61b9f454_1_207)
+* Duración recomendable de la estancia
+* Coordinada bien tu agenda con la gente del centro (perdón, te vas en Agosto de estancia, ya ya)
 * Mírate lo del inglés
 ### Cuando llegues
-* Planea bien tus primeros días: primera reunión + trabajo administrativo
+* Planea bien tus primeros días: primera reunión + trabajo administrativo (mail, pc, office, ...)
 * Probablemente tengas que dar una charla de presentación (y al final otra)
 * Interés por todos los miembros - Proactivo Vs Solitario - Coffe Breaks
 * Adáptate a nuevas formas de trabajo e interacción
 ### Consejos generales
-* Céntrate en tu estancias - no dejes cuestiones abiertas en España
+* Céntrate en tu estancia - no dejes cuestiones abiertas en España
 * Busca oportunidades (consejos, colegas, convocatorias,...) útiles para el futuro
 * Colabora en aquello que te hace especial, dónde estés cómodo.
-* Get the paper
+* La firma del artículo: you the first, corresponding author tu anfitrión y en medio los artistas invitados
+* Get the paper, agradece
 ***
 ## #LA PASTA
 * Convocatorias específicas del contrato [FPU](https://www.educacionyfp.gob.es/gl/servicios-al-ciudadano/catalogo/estudiantes/becas-ayudas/movilidad/universitarios/fpu-estancias-traslados.html)
