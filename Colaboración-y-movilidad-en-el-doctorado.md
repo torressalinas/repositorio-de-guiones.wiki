@@ -23,13 +23,20 @@
 * Mira dónde trabajan, por ejemplo en ranking, mira Shanghai, mira Scimago
 * Paséate por los coffe break de los congresos, observa y ataca a algún IP extranjero 
 * Lleva tu presentación / 15 pulgadas listo para enseñarlo (siempre tu web con publicaciones)
-* 
-
-### B
-
-### C
-***
+* La movilidad como máxima expresión
 ## #MOVILIDAD
+### Primeros pasos
+* Contacta con el investigar, ¿Quién te introduce?
+* Presenta en tu mail un plan riguroso, adaptado a las líneas del host (win-win)
+* [Mira cómo hacerlo - cortesía de Nicolás Robinson](https://docs.google.com/presentation/d/1vaRpRTCNPAWS4M4gfOOuuv6J_B1cdui7tt7JthpFV0M/edit#slide=id.gfb61b9f454_1_207)
+* Mírate lo del inglés
+### Cuando llegues
+* Planea bien tus primeros días: primera reunión + trabajo administrativo
+* Interés por todo los miembros - Proactivo Vs Solitario - Coffe Breaks
+* Adáptate a nuevas formas de trabajo e interacción
+### Consejos generales
+* Céntrate en tu estancias - no hagas otras cuestiones
+* Busca oportunidades (consejos, colegas, convocatorias,...) útiles para el futuro
 
 
 
