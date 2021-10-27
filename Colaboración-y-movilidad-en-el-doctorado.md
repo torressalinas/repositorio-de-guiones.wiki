@@ -1,3 +1,4 @@
+# [#yosigopublicando](https://yosigopublicando.ugr.es/)
 ***
 ## #FASES DE LA CARRERRA
 * 1 - Publicaciones - Aprender a publicar - Predoc
@@ -37,8 +38,12 @@
 ### Consejos generales
 * Céntrate en tu estancias - no hagas otras cuestiones
 * Busca oportunidades (consejos, colegas, convocatorias,...) útiles para el futuro
-
-
-
 ***
-## #MÁS INFORMACIÓN
+## #LA PASTA
+* Convocatorias específicas del contrato FPI
+* Convocatorias Internas
+* Convocatorias privadas
+* Convocatorias de los centros
+* Proyectos del grupo
+* Marie Curie y esas cosas
+***
