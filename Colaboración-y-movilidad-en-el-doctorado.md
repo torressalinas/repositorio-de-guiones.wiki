@@ -44,12 +44,11 @@
 * Get the paper
 ***
 ## #LA PASTA
-* Convocatorias específicas del contrato FPI
-* Convocatorias Internas
-* Convocatorias privadas
-* Convocatorias de los centros
-* Proyectos del grupo
-* Marie Curie y esas cosas
+* Convocatorias específicas del contrato [FPU](https://www.educacionyfp.gob.es/gl/servicios-al-ciudadano/catalogo/estudiantes/becas-ayudas/movilidad/universitarios/fpu-estancias-traslados.html)
+* Convocatorias Internas de los centros y universidades [como este caso UGR](https://internacional.ugr.es/pages/%5B%5Bmovilidad/estudiantes/salientes/posgrado/doctorado/programa-movilidad-internacional)
+* Convocatorias privadas, [como esta del Santader](https://campusiberoamerica.net/es/ayudas-santander-upm-para-personal-investigador-en-formaci%C3%B3n-predoctoral-2021). (suelen ser muy limitadas, asociadas a centros, ...)
+* Marie Curie o [Fulbright](https://fulbright.es/programas-y-becas/becas-para-espanoles/)
+* Más ejemplos: [Esto pasa en la UGR](https://escuelaposgrado.ugr.es/pages/internacional/cotutela-internacional-de-la-tesis-doctoral/cotutela#__doku_posibles_fuentes_de_financiacion) y [esto pasa en Sevilla](https://investigacion.us.es/docs/convocatorias/2018/1177/solo_convocatoria_eebb_fpi_micu_16_17_18_19_y_20_fdo.pdf)
 ***
 * Charla impartida en: III Edición de la Jornada para Doctorand@s del CSIC - 28 de octubre de 2021
 * Agradecimientos: a Nicolás Robinson que compartió conmigo "How to prepare and successfully face an international research stay?"
