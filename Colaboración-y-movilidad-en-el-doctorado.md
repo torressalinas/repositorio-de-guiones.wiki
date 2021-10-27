@@ -38,6 +38,7 @@
 ### Consejos generales
 * Céntrate en tu estancias - no hagas otras cuestiones
 * Busca oportunidades (consejos, colegas, convocatorias,...) útiles para el futuro
+* Colabora en aquello que eres te hace especial, dónde estés cómodo
 * Get the paper
 ***
 ## #LA PASTA
@@ -47,5 +48,8 @@
 * Convocatorias de los centros
 * Proyectos del grupo
 * Marie Curie y esas cosas
+***
+* Charla impartida en: III Edición de la Jornada para Doctorand@s del CSIC - 28 de octubre de 2021
+* Agradecimientos: a Nicolás Robinson que compartió conmigo "How to prepare and successfully face an international research stay?"
 ***
 # [#yosigopublicando](https://yosigopublicando.ugr.es/)
