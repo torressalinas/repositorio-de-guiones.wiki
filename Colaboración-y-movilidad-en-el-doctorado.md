@@ -33,11 +33,12 @@
 * Mírate lo del inglés
 ### Cuando llegues
 * Planea bien tus primeros días: primera reunión + trabajo administrativo
-* Interés por todo los miembros - Proactivo Vs Solitario - Coffe Breaks
+* Interés por todos los miembros - Proactivo Vs Solitario - Coffe Breaks
 * Adáptate a nuevas formas de trabajo e interacción
 ### Consejos generales
 * Céntrate en tu estancias - no hagas otras cuestiones
 * Busca oportunidades (consejos, colegas, convocatorias,...) útiles para el futuro
+* Get the paper
 ***
 ## #LA PASTA
 * Convocatorias específicas del contrato FPI
@@ -47,3 +48,4 @@
 * Proyectos del grupo
 * Marie Curie y esas cosas
 ***
+# [#yosigopublicando](https://yosigopublicando.ugr.es/)
