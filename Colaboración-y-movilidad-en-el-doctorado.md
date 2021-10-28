@@ -31,13 +31,16 @@
 * Contacta con el investigador, ¿Cómo piensas hacerlo? (informal > formal)
 * Presenta en tu mail un plan riguroso, adaptado a las líneas del host (win-win)
 * [Mira cómo hacerlo - cortesía de Nicolás Robinson](https://docs.google.com/presentation/d/1vaRpRTCNPAWS4M4gfOOuuv6J_B1cdui7tt7JthpFV0M/edit#slide=id.gfb61b9f454_1_207)
-* Duración recomendable de la estancia
+* Duración recomendable de la estancia (90 días) y formato híbrido i.e. virtual
 * Coordinada bien tu agenda con la gente del centro (perdón, te vas en Agosto de estancia, ya ya)
 * Mírate lo del inglés
 ### Cuando llegues
-* Planea bien tus primeros días: primera reunión + trabajo administrativo (mail, pc, office, ...)
+* Busca quick wins, QW
+* Planea bien tus primeros días: primera reunión + trabajo administrativo (mail, pc, office, biblioteca ...)
 * Probablemente tengas que dar una charla de presentación (y al final otra)
-* Interés por todos los miembros - Proactivo Vs Solitario - Coffe Breaks
+* Por eso lleva tu presentación básica (quién eres, de dónde vienes y a qué vienes)
+* Interés por todos los miembros del centro / grupo. Mira los key papers de la gente
+* Tipos de perfiles en las estancias: Proactivo Vs Solitario - Coffe Breaks
 * Adáptate a nuevas formas de trabajo e interacción
 ### Consejos generales
 * Céntrate en tu estancia - no dejes cuestiones abiertas en España
