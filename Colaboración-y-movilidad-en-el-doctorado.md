@@ -9,14 +9,14 @@
 ## #COLABORACIÓN
 ### Apuntes misceláneos
 * Del authorship al contributorship, ya no puedes solo, ni siquiera tu equipo
-* Colaboración a veces no es igual internacionalización, pero debería ser así
-* Múltiples facetas de la colaboración (publicaciones, congresos, proyectos, visitings, cursos, ...)
-* ... para vosotros un único resultado posible: the paper
+* Colaboración a veces no es igual a internacionalización, pero debería ser así. Deberías intentar que tus actividades de investigación se concentren en un escenario internacional
+* Múltiples facetas de la colaboración (publicaciones, participación en congresos, proyectos, visitings, cursos, ...)
+* ... actualmente para vosotros un único resultado posible, hacer publicaciones o intentar ser incluidos en algún proyecto
 ### Importancia de la colaboración (publicaciones)
 * Pertenezco a una comunidad científica
 * Aprendo a trabajar en equipo, si no aprendes esto estás muerto 
 * Aumento producción científica / aumento del impacto = acceso a otros niveles
-* Consigo nuevas ideas, métodos, recursos, …
+* Consigo nuevas ideas, métodos, recursos, formas de trabajo, ...
 * Voy independizándome lentamente de mis mentores, sin acritud, con respeto y alegría
 * Puedo acceder a nuevas disciplinas
 ### ¿Con quién y cómo colaboro?
