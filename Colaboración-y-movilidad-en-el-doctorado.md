@@ -35,7 +35,7 @@
 * Coordinada bien tu agenda con la gente del centro (perdón, te vas en Agosto de estancia, ya ya)
 * Mírate lo del inglés
 ### Cuando llegues
-* Busca quick wins, QW
+* Busca [quick wins](https://www.aci.health.nsw.gov.au/__data/assets/pdf_file/0008/486782/Solutions_QUICK-WINS.pdf), QW
 * Planea bien tus primeros días: primera reunión + trabajo administrativo (mail, pc, office, biblioteca ...)
 * Probablemente tengas que dar una charla de presentación (y al final otra)
 * Por eso lleva tu presentación básica (quién eres, de dónde vienes y a qué vienes)
