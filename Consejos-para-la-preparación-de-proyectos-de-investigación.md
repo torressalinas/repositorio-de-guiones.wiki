@@ -47,6 +47,8 @@
 * Diagrama con la metodología: [Ejemplo metodología 1](https://drive.google.com/file/d/1Cf-uk-PxOCI9OlmtZuYb1SsvwnGv3T7N/view?usp=sharing), [Ejemplo metodología 2](https://drive.google.com/file/d/15NWoWFoXH68Y5X_buBCmrmbPdFNBX_SR/view?usp=sharing), 
 * Esquema con los tipos de Análisis: [Esquema con los tipos de Análisis](https://drive.google.com/file/d/17wFq9WVrynX1o4PK-sArOF1Z1uTWHI4G/view?usp=sharing)
 * Ejemplo esquema análisis: Marcadores textuales (parece obvio, usadlos!) Negritas, cursivas, listas...
+* Utiliza cajas 
+* Utiliza listas, enumera, rankea, ordena
 ***
 ## #Ofrecer sensación de una planificación absoluta y precisa
 ### ¿Puedo satisfacer realmente los objetivos?
@@ -69,7 +71,11 @@
 * [Detalla y explica cada concepto](https://drive.google.com/file/d/15Y4vdvK6xo7N9TVGunTDhJeHk8xswiFn/view). 
 * [Más ejemplos de como elaborar un presupuesto](https://github.com/torressalinas/repositorio-de-guiones/blob/master/ejemplosjustifacion.PNG)
 ***
-## #Tenemos un plan 
+## #Los planes dentro del plan
+### Plan de Contingencia
+* 
+* 
+
 ### Plan de Difusión
 * Préstale más caso a tu plan de difusión (no sólo científico)
 * Bichea páginas web tipo proyectos europeos
