@@ -8,8 +8,10 @@ Muchas veces los investigadores nos vemos abrumados por la cantidad de datos que
 * En un sistema de base de datos relacional, es decir almacenamos la información en tablas que se relacionan [Vamos a ver este ejemplo](http://www.accessyexcel.com/concepto-de-bases-de-datos-relacionales/)
 * Aunque no siempre es así, podemos utilizar para almacenar cualquier información de un proyecto pero también puede tener usos puntuales para analizar y tratar datos e información científicos 
 ## #Elementos fundamentales
-* 
-* 
+* Tablas 
+* formularios
+* consultas
+* reportes
 ***
 ## #Creación y descripción de tablas
 ### Creación de una tabla desde 0
