@@ -1,0 +1,30 @@
+***
+
+**Resumen**:
+Muchas veces los investigadores nos vemos abrumados por la cantidad de datos que tenemos que gestionar y analizar, además nos encontramos con múltiples y complejos programas estadísticos. Esta situación es aún más dramática para los que somos de ciencias sociales y humanidades. Sin embargo muchas veces la solución para trabajar con nuestros datos es más rápida y está en nuestros ordenadores por defecto: Microsoft Excel y Access. En esta épica trilogía aprenderemos a exprimir estos programas ofimáticos con propósitos científicos. *** Segunda parte de la trilogía: sin duda Access es una de nuestras aplicaciones más queridas de Microsoft, con access podrás crear bases de datos de toda la vida de forma rápida. Podrás dar solución al almacenamiento de datos de forma rápida segura. En este curso tenemos tres objetivos claros 1) Aprender que es una base de datos relacional y como diseñarla 2) Crear tablas, describirlas y conectarlas … 3) Aprender a realizar consultas y analizar tus datos 
+
+## #Introduccón
+* 
+* 
+* 
+* 
+* 
+* 
+***
+## #Creación y descripción de tablas
+### Creación de una tabla desde 0
+* 
+* 
+* 
+* 
+* 
+* 
+### Importación de datos
+* 
+* 
+* 
+* 
+* 
+* 
+## #Creación de consultas
+### 
