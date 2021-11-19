@@ -32,11 +32,12 @@ Muchas veces los investigadores nos vemos abrumados por la cantidad de datos que
 ### Combinar los datos
 * Obtener una visión general de los datos con la herramienta relaciones
 * Buscar el campo que nos permita vincular las tablas, en nuestro caso el DOI
-* 
+* Obtener un informe de relaciones 
 ### Consultas y cálculos
-* 
-* 
-* 
+* Quiero ver cuantas de las publicaciones recopiladas (a) tiene indicadores (b) (c) (combinación de diferentes tablas)
+* Quiero guardar la consulta anterior como tabla para reutilizarla (consulta de creación de tabla)
+* Quiero conocer cuántas publicaciones están indexadas en Web of Science (a) (d) (consulta de selección)
+* Quiero guardar la consulta anterior y ver si esos trabajos tienen resumen disponible (f) (comando is not null)
 ### Exportar los datos
 * Exportar: nos sirve como herramienta para transformar datos, por ejemplo pasar de un excel a un xml sin dramas
 * Exportar: podemos exportar tablas y consultas
