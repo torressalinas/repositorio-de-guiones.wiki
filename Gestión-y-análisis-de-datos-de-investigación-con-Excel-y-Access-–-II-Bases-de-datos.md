@@ -44,6 +44,6 @@ Muchas veces los investigadores nos vemos abrumados por la cantidad de datos que
 * Exportar: nos sirve como herramienta para transformar datos, por ejemplo pasar de un excel a un xml sin dramas
 * Exportar: podemos exportar tablas y consultas
 ***
-## #Elementos fundamentales (II)
-* Formularios
-* Informes
+## #Elementos fundamentales (II) - Introducción básica
+* Formularios - Formulario de navegación
+* Informes - Impresión de informes
