@@ -6,15 +6,16 @@ Muchas veces los investigadores nos vemos abrumados por la cantidad de datos que
 ## #Introduccón
 * Access es un sistema de administración de base de datos. Permite por tanto almacenar, buscar datos, organizarlos
 * En un sistema de base de datos relacional, es decir almacenamos la información en tablas que se relacionan [Vamos a ver este ejemplo](http://www.accessyexcel.com/concepto-de-bases-de-datos-relacionales/)
-* Aunque no siempre es así, podemos utilizar para almacenar cualquier información de un proyecto pero también puede tener usos puntuales para analizar y tratar datos e información científicos 
+* Aunque no siempre es así, podemos utilizar para almacenar cualquier información de un proyecto pero también puede tener usos puntuales para analizar y tratar datos e información científica (este curso de hoy va más en este sentido, [Ejemplo](https://github.com/torressalinas/repositorio-de-guiones/blob/master/Access%20data.PNG))
 ## #Elementos fundamentales
 * Tablas 
+* Consultas
 * formularios
-* consultas
-* reportes
+* Informes
+* Programación VBA
 ***
 ## #Creación y descripción de tablas
-### Creación de una tabla desde 0
+### Conceptos
 * 
 * 
 * 
