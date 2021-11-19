@@ -38,7 +38,10 @@ Muchas veces los investigadores nos vemos abrumados por la cantidad de datos que
 * Quiero guardar la consulta anterior como tabla para reutilizarla (consulta de creación de tabla)
 * Quiero conocer cuántas publicaciones están indexadas en Web of Science (a) (d) (consulta de selección)
 * Quiero guardar la consulta anterior y ver si esos trabajos tienen resumen disponible (f) (comando is not null)
+* Los totales: quiero conocer cuantos artículos (a) hay en cada categoría (e) 
+* Quiero conocer los indicadores principales (b) para cada categoría (e) (consulta guardada), sus sumas totales, promedios y desviaciones estandar
+* Quiero crear una  tabla que me diga cuantos artículos hay por revista (a) y los sumatorios de sus indicadores principales (b). Quiero crear una tabla con esa consulta y además renombrar el nombre de las columnas, vamos a llamar a esta tabla P
+* Quiero hacer operaciones con las diferentes columnas de la tabla P
 ### Exportar los datos
 * Exportar: nos sirve como herramienta para transformar datos, por ejemplo pasar de un excel a un xml sin dramas
 * Exportar: podemos exportar tablas y consultas
-* 
