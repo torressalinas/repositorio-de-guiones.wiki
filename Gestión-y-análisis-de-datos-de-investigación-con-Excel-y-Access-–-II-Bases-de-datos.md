@@ -27,7 +27,7 @@ Muchas veces los investigadores nos vemos abrumados por la cantidad de datos que
 * Edición del tipo de datos en una tabla y operaciones básicas en una tabla (filtros, búsqueda, reemplazamientos, eliminar, introducir..)
 * Importación del fichero CSV "b-indicadores principales" como "tabla vinculada"
 * Importación del fichero accdb "c-indicadores secundarios" como "nueva tabla"
-* Importación de los ficheros XLS "d-Base de datos" y "e-Categoria" como "tabla vinculada"
+* Importación de los ficheros XLS "d-Base de datos" y "e-Categoria" como "tabla vinculada" (Renombrar al importar)
 * Importación de los ficheros XML "f-resumen" como "nueva vinculada"
 ### Combinar los datos
 * 
