@@ -3,31 +3,37 @@
 **Resumen**:
 Muchas veces los investigadores nos vemos abrumados por la cantidad de datos que tenemos que gestionar y analizar, además nos encontramos con múltiples y complejos programas estadísticos. Esta situación es aún más dramática para los que somos de ciencias sociales y humanidades. Sin embargo muchas veces la solución para trabajar con nuestros datos es más rápida y está en nuestros ordenadores por defecto: Microsoft Excel y Access. En esta épica trilogía aprenderemos a exprimir estos programas ofimáticos con propósitos científicos. *** Segunda parte de la trilogía: sin duda Access es una de nuestras aplicaciones más queridas de Microsoft, con access podrás crear bases de datos de toda la vida de forma rápida. Podrás dar solución al almacenamiento de datos de forma rápida segura. En este curso tenemos tres objetivos claros 1) Aprender que es una base de datos relacional y como diseñarla 2) Crear tablas, describirlas y conectarlas … 3) Aprender a realizar consultas y analizar tus datos 
 
-## #Introduccón
+## #Introducción
 * Access es un sistema de administración de base de datos. Permite por tanto almacenar, buscar datos, organizarlos
 * En un sistema de base de datos relacional, es decir almacenamos la información en tablas que se relacionan [Vamos a ver este ejemplo](http://www.accessyexcel.com/concepto-de-bases-de-datos-relacionales/)
 * Aunque no siempre es así, podemos utilizar para almacenar cualquier información de un proyecto pero también puede tener usos puntuales para analizar y tratar datos e información científica (este curso de hoy va más en este sentido, [Ejemplo](https://github.com/torressalinas/repositorio-de-guiones/blob/master/Access%20data.PNG))
 ## #Elementos fundamentales
 * Tablas 
 * Consultas
-* formularios
+* formularios 
 * Informes
 * Programación VBA
 ***
-## #Creación y descripción de tablas
-### Conceptos
+## #Tablas y consultas
+### Tablas 
 * 
 * 
 * 
 * 
 * 
 * 
-### Importación de datos
+### Consultas
 * 
 * 
 * 
 * 
 * 
 * 
-## #Creación de consultas
+## #Caso práctico
 ### 
+* Descripción de mi conjunto de datos
+* 
+* 
+* 
+* 
+* 
