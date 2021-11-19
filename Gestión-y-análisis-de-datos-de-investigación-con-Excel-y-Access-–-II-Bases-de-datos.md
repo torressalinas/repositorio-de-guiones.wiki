@@ -32,7 +32,7 @@ Muchas veces los investigadores nos vemos abrumados por la cantidad de datos que
 ## #Caso práctico
 ### 
 * Descripción de mi conjunto de datos: trabajo en un proyecto de investigación y cada investigador ha estado recopilando datos por su cuenta, debemos combinar esos datos para visualizarlos de manera conjunta. Además como son tan simpáticos cada uno nos ha mandado los datos en un formato diferente
-* Descripción del set con el que vamos a trabajar. Son publicaciones científicas con datos repartidos en ficheros XLS, CSV, XML, ACCDB, 
+* Descripción del set con el que vamos a trabajar. Son publicaciones científicas con datos repartidos en ficheros XLS, CSV, XML, ACCDB. (si quieres [puedes descargar los datos que vamos a usar)](https://github.com/torressalinas/repositorio-de-guiones/blob/master/Access%20Data.rar) 
 * Nuestro objetivo final saber la información completa que se ha recopilado para cada publicación científica. Además queremos calcular una serie de indicadores finales sobre las revistas científicas. Tanto las publicaciones completas como los indicadores a nivel de revistas que son los que tengo que enviar al IP en un formato excel (XLS)
 * Importar datos: hay dos formas de conectar los 
 * Combinar y relacionar los datos
