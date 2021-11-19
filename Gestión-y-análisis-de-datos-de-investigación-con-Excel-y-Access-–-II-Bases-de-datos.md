@@ -32,8 +32,8 @@ Muchas veces los investigadores nos vemos abrumados por la cantidad de datos que
 ## #Caso práctico
 ### 
 * Descripción de mi conjunto de datos
-* 
-* 
-* 
-* 
+* Importar los datos
+* Combinar y relacionar los datos
+* Cálculos con los datos 
+* Exportar los datos
 * 
