@@ -31,7 +31,8 @@ Muchas veces los investigadores nos vemos abrumados por la cantidad de datos que
 * 
 ## #Caso práctico
 ### 
-* Descripción de mi conjunto de datos
+* Descripción de mi conjunto de datos: trabajo en un proyecto de investigación y cada investigador ha estado recopilando datos por su cuenta, debemos combinar esos datos para visualizarlos de manera conjunta. Además como son tan simpáticos cada uno nos ha mandado los datos en un formato diferente
+* Descripción del set con el que vamos a trabajar. Son publicaciones científicas con datos repartidos en ficheros XLS, CSV, XML, ACCDB, 
 * Importar los datos
 * Combinar y relacionar los datos
 * Cálculos con los datos 
