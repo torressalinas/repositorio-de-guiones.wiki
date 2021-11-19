@@ -35,5 +35,6 @@ Muchas veces los investigadores nos vemos abrumados por la cantidad de datos que
 * Importar los datos
 * Combinar y relacionar los datos
 * Cálculos con los datos 
-* Exportar los datos
+* Exportar: nos sirve como herramienta para transformar datos, por ejemplo pasar de un excel a un xml sin dramas
+* Exportar: podemos exportar tablas y consultas
 * 
