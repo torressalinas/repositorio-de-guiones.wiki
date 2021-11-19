@@ -22,9 +22,9 @@ Muchas veces los investigadores nos vemos abrumados por la cantidad de datos que
 * Evidentemente lo primero que tendremos que hacer es crear una base de datos en blanco
 ### Importar los datos
 * Hay que utilizar el menú de "Datos Externos"
-** Importación del fichero CSV "a-publicaciones" como "nueva tabla"
-** Elementos del asistente de importación
-** Edición del tipo de datos en una tabla y operaciones básicas en una tabla (filtros, búsqueda, reemplazamientos, eliminar, introducir..)
+* Importación del fichero CSV "a-publicaciones" como "nueva tabla"
+* Elementos del asistente de importación
+* Edición del tipo de datos en una tabla y operaciones básicas en una tabla (filtros, búsqueda, reemplazamientos, eliminar, introducir..)
 ### Combinar los datos
 * 
 * 
