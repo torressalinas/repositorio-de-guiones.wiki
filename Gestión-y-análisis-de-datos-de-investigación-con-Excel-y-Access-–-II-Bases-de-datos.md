@@ -30,8 +30,8 @@ Muchas veces los investigadores nos vemos abrumados por la cantidad de datos que
 * Importación de los ficheros XLS "d-Base de datos" y "e-Categoria" como "tabla vinculada" (renombrar al importar)
 * Importación de los ficheros XML "f-resumen" como "nueva tabla" (renombrar al importar)
 ### Combinar los datos
-* 
-* 
+* Obtener una visión general de los datos con la herramienta relaciones
+* Buscar el campo que nos permita vincular las tablas, en nuestro caso el DOI
 * 
 ### Consultas y cálculos
 * 
