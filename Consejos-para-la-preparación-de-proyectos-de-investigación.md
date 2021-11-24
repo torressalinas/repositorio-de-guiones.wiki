@@ -82,11 +82,12 @@
 
 ### Plan de Difusión
 * Préstale más caso a tu plan de difusión (no sólo científico)
-* Bichea páginas web tipo proyectos europeos
+* Bichea páginas de proyectos europeos [por ejemplo archaide](http://www.archaide.eu/) o bien proyectos nacionales ([http://www.culturacientificaempresarial.es/](por ejemplo CCE). ([por ejemplo Influscience](https://influscience.eu/)
 * Acceso abierto a las publicaciones marcado y subrayado, indícalo específicamente incluyendo repositorios (DIGIBUG, ZENODO)
 * Otra opción muy interesante las comunidades de ZENODO. [Proyecto Concha](https://zenodo.org/communities/concha/?page=1&size=20)
-* Resultados en forma de plataformas
+* Puedes introducir resultados en forma de plataformas
 * [Dale un vistazo a nuestro curso sobre planes de difusión](https://zenodo.org/record/1443340#.XZcGJEYzaMp)
+* [Dale un vistazo al servicio que se presta en SI2](https://difusioncientifica.si2soluciones.es/)
 
 ### Plan de Gestión de Datos
 * Es fundamental incorporarlo a tus proyectos
