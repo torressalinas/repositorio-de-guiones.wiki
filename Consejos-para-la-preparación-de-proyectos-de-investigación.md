@@ -92,7 +92,7 @@
 ### Plan de Gestión de Datos
 * Es fundamental incorporarlo a tus proyectos, no es demasiado
 * [Esta guía de los proyectos europeos](https://ec.europa.eu/research/participants/data/ref/h2020/grants_manual/hi/oa_pilot/h2020-hi-oa-data-mgt_en.pdf) te ayudará a entenderlo (Página 7. Data Summary)
-* Decide qué datos puedes compartir de tu proyecto
+* Muy Básicamente decide qué datos puedes compartir de tu proyecto, decide cómo es mejor compartirlos (formato, etc...) y finalmente decide dónde:
 * Habilita espacios de descargas en la web de tu proyecto [(por ejemplo en influscience lo haremos así)](https://influscience.eu/descargas/)o bien....
 * utiliza un repositorio como [Figshare](https://figshare.com/) o también como [Github](https://github.com/) [Mira este ejemplo de un proyecto](https://figshare.com/projects/Automatic_3D_behaviour_analysis_for_confined_animals/14525) con diferentes tipos de datos 
 ***
