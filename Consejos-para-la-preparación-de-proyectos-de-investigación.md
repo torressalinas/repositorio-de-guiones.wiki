@@ -74,8 +74,11 @@
 ***
 ## #Los planes dentro del plan
 ### Plan de Contingencia
-* 
-* 
+* Aquí tienes que ser práctico y detectar cuáles son los elementos fundamentales para alcanzar los resultados; piensa cuáles son los recursos mínimos (personas y dinero) para hacer viable tu proyecto
+* Por ejemplo subida de precios de los materiales de investigación o falta de suministros
+* Por ejemplo cómo afectaría nuevos confinamientos
+* Por ejemplo cambio de proveedores
+* Por ejemplo pérdida de un miembro esencial (tenemos más en el banquillo?)
 
 ### Plan de Difusión
 * Préstale más caso a tu plan de difusión (no sólo científico)
