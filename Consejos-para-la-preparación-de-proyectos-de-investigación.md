@@ -11,12 +11,12 @@
 
 ### ¿Qué tienes que demostrar en tu proyecto?
 * Cuando eres IP te pareces más a un productor que a un actor de reparto (NO es un paper!!)
-* Siéntete como Coppola, [vas a producir tu propia película](https://drive.google.com/file/d/1xwnaJUHdZPl4c4MyQZMa39-YZSujEvY3/view?usp=sharing)
+* [¿Qué narices hace un productor?](https://drive.google.com/file/d/1xwnaJUHdZPl4c4MyQZMa39-YZSujEvY3/view?usp=sharing)
 * Tienes que demostrar: identificas problemas [sociales] y qué tienes buenas soluciones
 * Tienes que demostrar: eres capaz de trazar un plan complejo y de exponerlo
 * Tienes que demostrar: tienes capacidad para coordinar equipos y personas (personas, talento, ...)
 * Tienes que demostrar: cuentas con capital simbólico (papers) y capital social (red científica)
-* En definitiva es un mix: creatividad + gestión 
+* En definitiva la preparación de un proyecto es un mix: creatividad + gestión 
 
 ### ¿Porqué quieres solicitar un proyecto? 
 * Consolidar una línea de investigación existente
@@ -27,7 +27,7 @@
 ***
 ## #Tener clara cuál es la contribución al área científica 
 ### Comprueba si se está financiando el tema: 
-* Chequea títulos financiados en otras convocatorias, comprobarás se existe interés político/social por el tema 
+* Chequea títulos financiados en otras convocatorias, comprobarás si existe interés ¿político/social? por el tema 
 * Dale un repaso a la base de datos proyectos europeos Cordis. Te puede ayudar incluso a tomar ideas y enfocarlas
 * [Ejemplo en Cordis del frente de las altmetricas](https://cordis.europa.eu/search?q=%27altmetrics%27&p=1&num=10&srt=Relevance:decreasing)
 
@@ -39,16 +39,16 @@
 ### Los evaluadores no siempre son expertos de tu área
 * Ayúdales a ver el valor de la propuesta, se solidario con ellos
 * Preguntáte: ¿Cuánto minutos le debe dedicar un experto a mí propuesta para entenderla y valorarla?
-* Emplea un lenguaje no altamente especializado
+* Emplea un lenguaje especializado, pero no seas excesivo puede haber evaluadores afines pero no especializados
 
 ### Proyecto visualmente atractivo
 * ¿Puede entender el proyecto sin leerlo?  intenta reforzar con diagramas, esquemas, fotografías, … Elementos que deberías resumir visualmente:
 * Diagrama resumen de objetivos: [Ejemplo de un esquema de objetivos](https://drive.google.com/file/d/1T-Ldbt8Z_QRX96rTr2TDZOgv8AT6i2Ae/view?usp=sharing), [Ejemplo objetivos + paquetes de trabajo](https://drive.google.com/file/d/1aJtoeAT3m9lT7waRVta_MaqqNVUReRBU/view?usp=sharing)
 * Diagrama con la metodología: [Ejemplo metodología 1](https://drive.google.com/file/d/1Cf-uk-PxOCI9OlmtZuYb1SsvwnGv3T7N/view?usp=sharing), [Ejemplo metodología 2](https://drive.google.com/file/d/15NWoWFoXH68Y5X_buBCmrmbPdFNBX_SR/view?usp=sharing), 
 * Esquema con los tipos de Análisis: [Esquema con los tipos de Análisis](https://drive.google.com/file/d/17wFq9WVrynX1o4PK-sArOF1Z1uTWHI4G/view?usp=sharing)
-* Ejemplo esquema análisis: Marcadores textuales (parece obvio, usadlos!) Negritas, cursivas, listas...
-* Utiliza cajas 
-* Utiliza listas, enumera, rankea, ordena
+* Utiliza marcadores textuales como la negritas y cursiva (parece obvio, usadlos!) 
+* Utiliza cajas para presentar la información, simplemente es una tabla ([presentación de características y objetivos en tablas](https://drive.google.com/file/d/1RbAxv3F-XQkOvLM0zZpUJO2zWr9-EPoV/view?usp=sharing))
+* Enumera y ordena constantemente (nuestros 5 objetivos, se prevéen al menos 3 resultados relevantes, los 11 miembros del equipo, ...)
 ***
 ## #Ofrecer sensación de una planificación absoluta y precisa
 ### ¿Puedo satisfacer realmente los objetivos?
@@ -64,6 +64,7 @@
 * muy bien: [Ghant que promete un gran proyecto](https://drive.google.com/file/d/1vkiKzkRQ7we4UkBCnAYweAxUlE5G0wuY/view?usp=sharing)
 * [… y mejor añade paquetes de trabajo](https://drive.google.com/file/d/18XU0wKLsQRRONnLtUcy5YqNonTjrarl8/view?usp=sharing)
 * Así vinculo mis paquetes a mi crono: [packages](https://github.com/torressalinas/repositorio-de-guiones/blob/master/Paquetes1.PNG), [crono](https://github.com/torressalinas/repositorio-de-guiones/blob/master/Paquetes2.PNG)
+* No me complico la vida demasiado, hago el cronograma como una tabla
 
 ### Gestiona el dinero como si fuera tuyo
 * Todos los ordenadores no valen 2500 euros. [ejemplo justificación inventariable](https://github.com/torressalinas/repositorio-de-guiones/blob/master/ordenador.PNG)
