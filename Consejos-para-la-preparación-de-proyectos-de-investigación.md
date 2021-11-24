@@ -82,7 +82,7 @@
 
 ### Plan de Difusión
 * Préstale más caso a tu plan de difusión (no sólo científico)
-* Bichea páginas de proyectos europeos [por ejemplo archaide](http://www.archaide.eu/) o bien proyectos nacionales ([http://www.culturacientificaempresarial.es/](por ejemplo CCE). ([por ejemplo Influscience](https://influscience.eu/)
+* Bichea páginas de proyectos europeos [por ejemplo archaide](http://www.archaide.eu/) o bien proyectos nacionales [http://www.culturacientificaempresarial.es/](por ejemplo CCE). ([por ejemplo Influscience](https://influscience.eu/)
 * Acceso abierto a las publicaciones marcado y subrayado, indícalo específicamente incluyendo repositorios (DIGIBUG, ZENODO)
 * Otra opción muy interesante las comunidades de ZENODO. [Proyecto Concha](https://zenodo.org/communities/concha/?page=1&size=20)
 * Puedes introducir resultados en forma de plataformas
@@ -90,10 +90,10 @@
 * [Dale un vistazo al servicio que se presta en SI2](https://difusioncientifica.si2soluciones.es/)
 
 ### Plan de Gestión de Datos
-* Es fundamental incorporarlo a tus proyectos
+* Es fundamental incorporarlo a tus proyectos, no es demasiado
 * [Esta guía de los proyectos europeos](https://ec.europa.eu/research/participants/data/ref/h2020/grants_manual/hi/oa_pilot/h2020-hi-oa-data-mgt_en.pdf) te ayudará a entenderlo (Página 7. Data Summary)
 * Decide qué datos puedes compartir de tu proyecto
-* Habilita espacios de descargas en la web de tu proyecto o bien....
+* Habilita espacios de descargas en la web de tu proyecto [(por ejemplo en influscience lo haremos así)](https://influscience.eu/descargas/)o bien....
 * utiliza un repositorio como [Figshare](https://figshare.com/) o también como [Github](https://github.com/) [Mira este ejemplo de un proyecto](https://figshare.com/projects/Automatic_3D_behaviour_analysis_for_confined_animals/14525) con diferentes tipos de datos 
 ***
 ## #Cuestiones específicas del Plan Nacional
