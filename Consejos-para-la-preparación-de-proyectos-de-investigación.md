@@ -42,13 +42,14 @@
 * Emplea un lenguaje especializado, pero no seas excesivo puede haber evaluadores afines pero no especializados
 
 ### Proyecto visualmente atractivo
+* Antes de ponerte a redactar ten claro, muy claro cuanto vas a dedicar a cada una de las partes [(puedes hacer algo así, esto de mi PN)](https://github.com/torressalinas/repositorio-de-guiones/blob/master/P%C3%A1ginas.PNG)  
 * ¿Puede entender el proyecto sin leerlo?  intenta reforzar con diagramas, esquemas, fotografías, … Elementos que deberías resumir visualmente:
 * Diagrama resumen de objetivos: [Ejemplo de un esquema de objetivos](https://drive.google.com/file/d/1T-Ldbt8Z_QRX96rTr2TDZOgv8AT6i2Ae/view?usp=sharing), [Ejemplo objetivos + paquetes de trabajo](https://drive.google.com/file/d/1aJtoeAT3m9lT7waRVta_MaqqNVUReRBU/view?usp=sharing)
 * Diagrama con la metodología: [Ejemplo metodología 1](https://drive.google.com/file/d/1Cf-uk-PxOCI9OlmtZuYb1SsvwnGv3T7N/view?usp=sharing), [Ejemplo metodología 2](https://drive.google.com/file/d/15NWoWFoXH68Y5X_buBCmrmbPdFNBX_SR/view?usp=sharing), 
 * Esquema con los tipos de Análisis: [Esquema con los tipos de Análisis](https://drive.google.com/file/d/17wFq9WVrynX1o4PK-sArOF1Z1uTWHI4G/view?usp=sharing)
-* Utiliza marcadores textuales como la negritas y cursiva (parece obvio, usadlos!) 
+* Utiliza marcadores textuales como la negritas, cursiva o [los hiperenlaces](https://github.com/torressalinas/repositorio-de-guiones/blob/master/hiperlinks.PNG)(parece obvio, usadlos!) 
 * Utiliza cajas para presentar la información, simplemente es una tabla ([presentación de características y objetivos en tablas](https://drive.google.com/file/d/1RbAxv3F-XQkOvLM0zZpUJO2zWr9-EPoV/view?usp=sharing))
-* Enumera y ordena constantemente (nuestros 5 objetivos, se prevéen al menos 3 resultados relevantes, los 11 miembros del equipo, ...)
+* Enumera y ordena constantemente (nuestros 5 objetivos, se prevén al menos 3 resultados relevantes, los 11 miembros del equipo, ...)
 ***
 ## #Ofrecer sensación de una planificación absoluta y precisa
 ### ¿Puedo satisfacer realmente los objetivos?
@@ -105,7 +106,7 @@
 
 
 ## #Mi solicitud al Plan Nacional 
-* Veamos un poco todo lo que hemos explicado como quedaría montado en mi proyecto [Influciencia](https://drive.google.com/drive/u/0/folders/1VyIqaoQNrl8-xFHFDRYGCCjELhfekybE) (is not open, sorry)
+* Veamos un poco todo lo que hemos explicado como quedaría montado en mi proyecto [Influciencia](https://drive.google.com/file/d/1MCK_9qPY0wkn2qVmPwa7ry-N0St1Iv4S/view) (OPEN OPEN)
 
 
 
