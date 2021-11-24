@@ -1,3 +1,4 @@
+# ¿Cómo preparar un Proyecto de Investigación del Plan Estatal? : La perspectiva del investigador (ed. 2021)
 ![](https://github.com/torressalinas/repositorio-de-guiones/blob/master/coppola%202.PNG)
 
 `Creo que el cine, como, probablemente, lo es todo, es un juego que debes jugar con todas tus cartas, todos tus dados y todo lo que tengas. Cada vez que hago una película, le doy todo lo que tengo. Creo que todos deberían hacer todo lo que hacen de esa manera.`
