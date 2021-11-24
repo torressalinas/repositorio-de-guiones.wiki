@@ -82,7 +82,7 @@
 
 ### Plan de Difusión
 * Préstale más caso a tu plan de difusión (no sólo científico)
-* Bichea páginas de proyectos europeos [por ejemplo archaide](http://www.archaide.eu/) o bien proyectos nacionales [http://www.culturacientificaempresarial.es/](por ejemplo CCE). ([por ejemplo Influscience](https://influscience.eu/)
+* Bichea páginas de proyectos europeos [por ejemplo archaide](http://www.archaide.eu/) o bien proyectos nacionales [http://www.culturacientificaempresarial.es/](por ejemplo CCE). [por ejemplo Influscience](https://influscience.eu/)
 * Acceso abierto a las publicaciones marcado y subrayado, indícalo específicamente incluyendo repositorios (DIGIBUG, ZENODO)
 * Otra opción muy interesante las comunidades de ZENODO. [Proyecto Concha](https://zenodo.org/communities/concha/?page=1&size=20)
 * Puedes introducir resultados en forma de plataformas
@@ -92,8 +92,8 @@
 ### Plan de Gestión de Datos
 * Es fundamental incorporarlo a tus proyectos, no es demasiado
 * [Esta guía de los proyectos europeos](https://ec.europa.eu/research/participants/data/ref/h2020/grants_manual/hi/oa_pilot/h2020-hi-oa-data-mgt_en.pdf) te ayudará a entenderlo (Página 7. Data Summary)
-* Muy Básicamente decide qué datos puedes compartir de tu proyecto, decide cómo es mejor compartirlos (formato, etc...) y finalmente decide dónde:
-* Habilita espacios de descargas en la web de tu proyecto [(por ejemplo en influscience lo haremos así)](https://influscience.eu/descargas/)o bien....
+* Muy Básicamente decide qué datos (A) puedes compartir de tu proyecto, decide el mejor (B) formato para compartirlos (formato, etc...) y finalmente (C) decide dónde compartirlos:
+* Habilita espacios de descargas en la web de tu proyecto [(por ejemplo en Influscience lo haremos así)](https://influscience.eu/descargas/)o bien....
 * utiliza un repositorio como [Figshare](https://figshare.com/) o también como [Github](https://github.com/) [Mira este ejemplo de un proyecto](https://figshare.com/projects/Automatic_3D_behaviour_analysis_for_confined_animals/14525) con diferentes tipos de datos 
 ***
 ## #Cuestiones específicas del Plan Nacional
@@ -121,6 +121,7 @@
 Historia del guión
 * Versión 1. 3 de Octubre de 2019. Presentada en: Preparación de propuestas de la convocatoria 2020 de Proyectos de Investigación del Plan Estatal. 27 de Noviembre 2020, Universidad de Granada, Vicerrectorado de Investigación y Transferencia. [(enlace)](https://digibug.ugr.es/handle/10481/57213)
 * Versión 2. 27 de Noviembre de 2020. Presentada en: Preparación de propuestas de la convocatoria 2020 de Proyectos de Investigación del Plan Estatal. 27 de Noviembre 2020, Universidad de Granada, Vicerrectorado de Investigación y Transferencia.
+* Versión 3. 14 de Noviembre de 2021. Presentada en: Preparación de propuestas de la convocatoria 2021 de Proyectos de Investigación del Plan Estatal. 14 de Noviembre 2021, Universidad de Granada, Vicerrectorado de Investigación y Transferencia.
 ****
 Ten cuidado no acabes con tu proyecto como [Coppola en apocalypse now](https://www.youtube.com/watch?v=G3L3QuFGXdE)
 
