@@ -13,6 +13,9 @@ Muchas veces los investigadores nos vemos abrumados por la cantidad de datos que
 ### Introducción
 * Importar datos desde internet. Ejemplo desde el [Scimago Journal Rank](https://www.scimagojr.com/journalrank.php?category=1402)
 * Importar datos desde internet. Ejemplo con la [Wikipedia](https://en.wikipedia.org/wiki/List_of_ISO_3166_country_codes)
+* Consulta de tipo de datos con Wolfram (ejemplo con countries utilizando ubicaciones e información geográfica)
+* Consulta de tipo de datos con Wofram (descargar estas pelis de [Wikipedia](https://en.wikipedia.org/wiki/List_of_Academy_Award-winning_films) y seleccionar el último para consultar director y género de la películas)
+* Consulta de tipo de datos con Wofram (ejemplo con enfermedades)
 ***
 ## #funciones
 ### Introducción
