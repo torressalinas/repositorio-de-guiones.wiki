@@ -11,6 +11,7 @@ Muchas veces los investigadores nos vemos abrumados por la cantidad de datos que
 ***
 ## #Opciones de datos
 ### Introducción
+* Importar datos desde internet. Ejemplo desde el [Scimago Journal Rank](https://www.scimagojr.com/journalrank.php?category=1402)
 ***
 ## #funciones
 ### Introducción
