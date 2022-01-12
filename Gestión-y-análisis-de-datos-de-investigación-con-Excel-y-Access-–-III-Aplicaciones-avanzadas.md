@@ -9,16 +9,25 @@ Muchas veces los investigadores nos vemos abrumados por la cantidad de datos que
 
 * [Nuestro fichero de trabajo para el curso](https://github.com/torressalinas/repositorio-de-guiones/blob/master/Ejemplo%20para%20curso.xlsx)
 ***
-## #funciones: procesamiento de texto y búsqueda
+## #Opciones de datos
+### Introducción
+***
+## #funciones
+### Introducción
+* ¿Qué son las funciones?
+* ¿Qué tipo de funciones podemos encontrar?
+### procesamiento de texto y búsqueda
 * EXTRAE (ejemplo con Publications / DOI)
 * LARGO (ejemplo con Journals / ISSN)
 * IGUAL - Nos compara los campos (Ejemplo con Twitter Wikipedia)
 * CONCATENAR Ejemplo con Publications (también método estándar)
-* BUSCARH (ejemplo con countries T)
 * DIAS, MES, DIASEM (ejemplo con fechas)
 * IZQUIERDA Y DERECHA (ejemplo con publications / code)
 * ALEATORIO.ENTRW (Ejemplo en Twitter con Handle)
-* CONTAR.SI (Ejemplo Publication, So, Contar Lancet)
+
+
+***
+## #Algunas funciones de revisión
 * Búsqueda inteligente (en revisar, ejemplo countries)
 * Traducir (en revisar, ejemplo twitter)
 ***
