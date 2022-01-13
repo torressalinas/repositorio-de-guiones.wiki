@@ -16,11 +16,14 @@ Muchas veces los investigadores nos vemos abrumados por la cantidad de datos que
 * Consulta de tipo de datos con Wolfram (ejemplo con countries utilizando ubicaciones e información geográfica)
 * Consulta de tipo de datos con Wofram (descargar estas pelis de [Wikipedia](https://en.wikipedia.org/wiki/List_of_Academy_Award-winning_films) y seleccionar el último para consultar director y género de la películas)
 * Consulta de tipo de datos con Wofram (ejemplo con enfermedades)
-### Herramienta de datos
 
+### Herramienta de datos
 * Procesamiento de datos rápido: texto en columnas (Ejemplo en Hoja Columnas extraer id Twitter, extraer un año)
 * Rellenar rápidamente unas columnas con un patrón
 * Quitar duplicados verificando previamente si existen (opción 1 - Tabla dinámica; opción 2 formato condicional)
+* Validación de datos (útil si tenemos a terceros encargados de introducir datos delicados y también útil para comprobar errores, utilizar como ejemplo el campo PY de Duplicados)
+* Previsión de datos (utilizar hoja pronósticos)
+* Análisis de datos para ver características de los datos básicas (ojo requiere instalación a través archivo, opciones, complementos, ir)
 ***
 ## #funciones
 ### Introducción
