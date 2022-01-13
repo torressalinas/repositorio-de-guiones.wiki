@@ -18,13 +18,17 @@ Muchas veces los investigadores nos vemos abrumados por la cantidad de datos que
 * Consulta de tipo de datos con Wofram (ejemplo con enfermedades)
 
 ### Herramienta de datos
+* Visualización de datos rápida para entender nuestro set - Analizar Datos (inicio) - Ejemplo con las revistas. Es una herramienta complementario de nuestras tablas dinámicas
 * Procesamiento de datos rápido: texto en columnas (Ejemplo en Hoja Columnas extraer id Twitter, extraer un año)
 * Rellenar rápidamente unas columnas con un patrón
 * Quitar duplicados verificando previamente si existen (opción 1 - Tabla dinámica; opción 2 formato condicional)
+* Editor de Power Query (cortazar csv)
 * Validación de datos (útil si tenemos a terceros encargados de introducir datos delicados y también útil para comprobar errores, utilizar como ejemplo el campo PY de Duplicados)
 * Previsión de datos (utilizar hoja pronósticos)
 * Análisis de datos para ver características de los datos básicas (ojo requiere instalación a través archivo, opciones, complementos, ir)
 * Presentación de datos y hojas con las opciones de esquema
+* Análisis de datos geográficos (con hoja countries): Mapas en 2D
+* Análisis de datos geográficos (con hoja countries): Mapas en 3D
 ***
 ## #funciones
 ### Introducción
@@ -39,23 +43,15 @@ Muchas veces los investigadores nos vemos abrumados por la cantidad de datos que
 * IZQUIERDA Y DERECHA (ejemplo con publications / code)
 * ALEATORIO.ENTRW (Ejemplo en Twitter con Handle)
 
-
 ***
+
 ## #Algunas funciones de revisión
 * Búsqueda inteligente (en revisar, ejemplo countries)
 * Traducir (en revisar, ejemplo twitter)
 ***
 
-## #En próximas ediciones
-### Miscelánea
-* Mapas en 2D y Mapas en 3D
+## #Miscelánea
 * Las plantillas
-* Editor de Power Query (cortazar csv)
-* El complemento estadístico
-* El complemento power pivot
-* Otros complementos
-* Captura de datos de internet
-* Cómo hacer predicciones
 * [excelunusual](https://excelunusual.com/)
 ***
 [Curso impartido en yosigopublicando](https://yosigopublicando.ugr.es/courses/gestion-y-analisis-de-datos-de-investigacion-con-excel-y-access-i-hojas-de-calculo/)
