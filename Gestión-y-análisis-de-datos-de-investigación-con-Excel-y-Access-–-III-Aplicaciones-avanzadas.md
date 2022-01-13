@@ -24,6 +24,7 @@ Muchas veces los investigadores nos vemos abrumados por la cantidad de datos que
 * Validación de datos (útil si tenemos a terceros encargados de introducir datos delicados y también útil para comprobar errores, utilizar como ejemplo el campo PY de Duplicados)
 * Previsión de datos (utilizar hoja pronósticos)
 * Análisis de datos para ver características de los datos básicas (ojo requiere instalación a través archivo, opciones, complementos, ir)
+* Presentación de datos y hojas con las opciones de esquema
 ***
 ## #funciones
 ### Introducción
