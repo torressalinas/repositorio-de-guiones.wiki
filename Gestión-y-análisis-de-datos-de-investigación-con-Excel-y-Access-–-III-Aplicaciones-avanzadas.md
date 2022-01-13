@@ -18,7 +18,9 @@ Muchas veces los investigadores nos vemos abrumados por la cantidad de datos que
 * Consulta de tipo de datos con Wofram (ejemplo con enfermedades)
 ### Herramienta de datos
 
-* Procesamiento de datos rápido: texto en columnas (Hoja Columnas extraer id Twitter, 
+* Procesamiento de datos rápido: texto en columnas (Ejemplo en Hoja Columnas extraer id Twitter, extraer un año)
+* Rellenar rápidamente unas columnas con un patrón
+* Quitar duplicados verificando previamente si existen (opción 1 - Tabla dinámica; opción 2 formato condicional)
 ***
 ## #funciones
 ### Introducción
