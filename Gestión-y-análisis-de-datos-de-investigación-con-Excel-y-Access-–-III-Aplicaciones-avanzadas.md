@@ -22,7 +22,6 @@ Muchas veces los investigadores nos vemos abrumados por la cantidad de datos que
 * Procesamiento de datos rápido: texto en columnas (Ejemplo en Hoja Columnas extraer id Twitter, extraer un año)
 * Rellenar rápidamente unas columnas con un patrón
 * Quitar duplicados verificando previamente si existen (opción 1 - Tabla dinámica; opción 2 formato condicional)
-* Editor de Power Query (cortazar csv)
 * Validación de datos (útil si tenemos a terceros encargados de introducir datos delicados y también útil para comprobar errores, utilizar como ejemplo el campo PY de Duplicados)
 * Previsión de datos (utilizar hoja pronósticos)
 * Análisis de datos para ver características de los datos básicas (ojo requiere instalación a través archivo, opciones, complementos, ir)
