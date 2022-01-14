@@ -32,8 +32,9 @@ Muchas veces los investigadores nos vemos abrumados por la cantidad de datos que
 ***
 ## #funciones
 ### Introducción
-* ¿Qué son las funciones?
-* ¿Qué tipo de funciones podemos encontrar?
+* ¿Qué son las funciones?. Las funciones permiten automatizar cálculos y nos ayudan a que filas, columnas y celdas interaccionen entre sí ahorrándonos trabajo por ejemplo en el procesamiento y depuración de los datos. Nos permiten buscar, localizar, pulir y transformar datos. 
+* ¿Qué tipo de funciones podemos encontrar?. **Definidas por el usuario** = son creadas con macros o VBA, y pueden ser empleadas desde las hojas de Excel de la misma forma que las funciones predefinidas. **Predefinidas** = las funciones predefinidas son las que vienen por defecto al instalar Excel, tienen diversas categorías (financieras, estadísticas, Funciones de Texto en Excel, etc.).
+
 ### procesamiento de texto y búsqueda
 * EXTRAE (ejemplo con Publications / DOI)
 * LARGO (ejemplo con Journals / ISSN)
