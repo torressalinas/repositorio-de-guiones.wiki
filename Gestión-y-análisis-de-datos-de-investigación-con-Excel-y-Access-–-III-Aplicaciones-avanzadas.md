@@ -7,7 +7,7 @@ Muchas veces los investigadores nos vemos abrumados por la cantidad de datos que
 
 ## #Introduccón
 
-* [Nuestro fichero de trabajo para el curso](https://github.com/torressalinas/repositorio-de-guiones/blob/master/Ejemplo%20para%20curso.xlsx)
+* [Nuestro fichero de trabajo para el curso](https://docs.google.com/spreadsheets/d/1lFD0jWoHWRSgphrGi8_G33Kv6yERMA-o/edit?usp=sharing&ouid=115157181632482848350&rtpof=true&sd=true)
 ***
 ## #Opciones de datos
 ### Introducción
@@ -34,15 +34,21 @@ Muchas veces los investigadores nos vemos abrumados por la cantidad de datos que
 ### Introducción
 * ¿Qué son las funciones?. Las funciones permiten automatizar cálculos y nos ayudan a que filas, columnas y celdas interaccionen entre sí ahorrándonos trabajo por ejemplo en el procesamiento y depuración de los datos. Nos permiten buscar, localizar, pulir y transformar datos. 
 * ¿Qué tipo de funciones podemos encontrar?. **Definidas por el usuario** = son creadas con macros o VBA, y pueden ser empleadas desde las hojas de Excel de la misma forma que las funciones predefinidas. **Predefinidas** = las funciones predefinidas son las que vienen por defecto al instalar Excel, tienen diversas categorías (financieras, estadísticas, Funciones de Texto en Excel, etc.).
+* Opciones de fórmulas
+* El asistente de funciones en insertar función
+* [Tutorial de funciones de excel](https://docs.google.com/spreadsheets/d/1hxn_8kc3Oe7yY2ttSrPb0kNm49oUqsDG/edit?usp=sharing&ouid=115157181632482848350&rtpof=true&sd=true)
 
-### procesamiento de texto y búsqueda
-* EXTRAE (ejemplo con Publications / DOI)
-* LARGO (ejemplo con Journals / ISSN)
-* IGUAL - Nos compara los campos (Ejemplo con Twitter Wikipedia)
-* CONCATENAR Ejemplo con Publications (también método estándar)
-* DIAS, MES, DIASEM (ejemplo con fechas)
-* IZQUIERDA Y DERECHA (ejemplo con publications / code)
-* ALEATORIO.ENTRW (Ejemplo en Twitter con Handle)
+### Ejemplo de algunas funciones de procesamiento de texto y búsqueda
+* EXTRAE (ejemplo con Publications / DOI) - Nos permite extraer una cadena de texto específica
+* IZQUIERDA Y DERECHA (ejemplo con publications / code). Nos permite extraer texto
+* LARGO (ejemplo con Journals / ISSN) - Nos permite saber el número de caracteres, es útil para la verificación de los datos
+* IGUAL - Nos compara los campos (Ejemplo Twitter comparando names). Nos permiten conocer campos iguales
+* CONCATENAR - Ejemplo con Publications (también método estándar). Permiten unir diferentes celdas en una única celda
+* DIAS, MES, DIASEM (ejemplo con fechas). Permite realiza cálculos con las fechas
+* SI. - Ejemplo en Publications con un indicador. Responde preguntas concretas. Si el resultado corresponde con un valor concreto, obtendrás la respuesta  configurada.
+* MAYUSCULA: Ejemplo con publicaciones, permite poner todo en mayúsculas
+* NOMPROPIO: Ejemplo con SO en Publicaciones. Pone mayúsculas y minúsculas
+
 
 ***
 
