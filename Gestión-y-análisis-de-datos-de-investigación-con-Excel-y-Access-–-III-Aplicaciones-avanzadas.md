@@ -2,12 +2,12 @@
 **Resumen**:
 Muchas veces los investigadores nos vemos abrumados por la cantidad de datos que tenemos que gestionar y analizar, además nos encontramos con múltiples y complejos programas estadísticos. Esta situación es aún más dramática para los que somos de ciencias sociales y humanidades. Sin embargo muchas veces la solución para trabajar con nuestros datos es más rápida y está en nuestros ordenadores por defecto: Microsoft Excel y Access. En esta épica trilogía aprenderemos a exprimir estos programas ofimáticos con propósitos científicos. *** Tercera parte: si has conseguido llegar a la tercera entrega de la trilogía estás de enhorabuena. Ahora viene lo mejor, vamos a descubrir el potencial real de estas herramientas, los objetivos son los siguientes: 1) Cómo realizar informes y aplicaciones con Access 2) Como leer y conectar tus datos excel desde access 3) EL maravilloso mundo de las plantillas 4) Otras cositas guapas: complementos, macros, etc..
 
-## #Datos de internet y Wolfram
+## #Fichero
 
 * [Nuestro fichero de trabajo para el curso](https://docs.google.com/spreadsheets/d/1lFD0jWoHWRSgphrGi8_G33Kv6yERMA-o/edit?usp=sharing&ouid=115157181632482848350&rtpof=true&sd=true)
 ***
 ## #Opciones de datos
-### Introducción
+### Datos de internet y Wolfram
 * Importar datos desde internet. Ejemplo desde el [Scimago Journal Rank](https://www.scimagojr.com/journalrank.php?category=1402)
 * Importar datos desde internet. Ejemplo con la [Wikipedia](https://en.wikipedia.org/wiki/List_of_ISO_3166_country_codes)
 * Consulta de tipo de datos con Wolfram (ejemplo con countries utilizando ubicaciones e información geográfica)
